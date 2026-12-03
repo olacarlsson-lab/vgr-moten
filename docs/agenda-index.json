@@ -1,5 +1,929 @@
 {
   "meetings": {
+    "222298|2026-12-09": {
+      "meetingId": "3245758",
+      "items": [
+        {
+          "agendaId": "375156",
+          "title": "1 - Ekonomisk lägesrapport för operativa hälso- och sjukvårdsnämnden den 9 december 2026",
+          "documents": [
+            {
+              "title": "Ekonomisk lägesrapport för operativa hälso- och sjukvårdsnämnden den 9 december 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4752451.PDF?fileName=Ekonomisk%20l%C3%A4gesrapport%20f%C3%B6r%20operativa%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mnden%20den%209%20december%202026&fileSize=84357",
+              "category": "Tjänsteutlåtande"
+            }
+          ]
+        },
+        {
+          "agendaId": "374417",
+          "title": "2 - Detaljbudget 2027 med utblick 2028-2029 för operativa hälso- och sjukvårdsnämnden",
+          "documents": [
+            {
+              "title": "Detaljbudget 2027 med utblick 2028-2029 för operativa hälso- och sjukvårdsnämnden",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4736601.PDF?fileName=Detaljbudget%202027%20med%20utblick%202028-2029%20f%C3%B6r%20operativa%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mnden&fileSize=109867",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Detaljbudget 2027, operativa hälso- och sjukvårdsnämnden",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4760898.PDF?fileName=Detaljbudget%202027%2C%20operativa%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mnden&fileSize=835094",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "374390",
+          "title": "3 - Inriktningsbeslut för fortsatta arbete för ersättningsmodell i egen regi",
+          "documents": [
+            {
+              "title": "Inriktningsbeslut för fortsatta arbete för ersättningsmodell i egen regi",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4736004.PDF?fileName=Inriktningsbeslut%20f%C3%B6r%20fortsatta%20arbete%20f%C3%B6r%20ers%C3%A4ttningsmodell%20i%20egen%20regi&fileSize=115630",
+              "category": "Tjänsteutlåtande"
+            }
+          ]
+        },
+        {
+          "agendaId": "374416",
+          "title": "4 - Lägesrapport vårdvalen - december 2026",
+          "documents": [
+            {
+              "title": "Lägesrapport vårdvalen - december 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4736468.PDF?fileName=L%C3%A4gesrapport%20v%C3%A5rdvalen%20-%20december%202026&fileSize=84988",
+              "category": "Tjänsteutlåtande"
+            }
+          ]
+        },
+        {
+          "agendaId": "374656",
+          "title": "5 - Utökat uppdrag för En väg in – regional ingång till vård för barn och unga med psykisk ohälsa",
+          "documents": [
+            {
+              "title": "Utökat uppdrag för En väg in – regional ingång till vård för barn och unga med psykisk ohälsa",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4738975.PDF?fileName=Ut%C3%B6kat%20uppdrag%20f%C3%B6r%20En%20v%C3%A4g%20in%20%E2%80%93%20regional%20ing%C3%A5ng%20till%20v%C3%A5rd%20f%C3%B6r%20barn%20och%20unga%20med%20psykisk%20oh%C3%A4lsa&fileSize=138990",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Rapport - förslag till utökat uppdrag för En väg in",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4702222.PDF?fileName=Rapport%20-%20f%C3%B6rslag%20till%20ut%C3%B6kat%20uppdrag%20f%C3%B6r%20En%20v%C3%A4g%20in&fileSize=765297",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "371838",
+          "title": "6 - Skyddad: Se kommentar i ärendet.",
+          "documents": [
+            {
+              "title": "Lägesrapport regionövergripande verksamheter - december 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4670625.PDF?fileName=L%C3%A4gesrapport%20region%C3%B6vergripande%20verksamheter%20-%20december%202026&fileSize=85639",
+              "category": "Tjänsteutlåtande"
+            }
+          ]
+        },
+        {
+          "agendaId": "369252",
+          "title": "7 - Lägesrapport regionövergripande verksamheter - december 2026",
+          "documents": [
+            {
+              "title": "Uppdatering av ersättningslista och regler för särskilt tandvårdsstöd 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4564050.PDF?fileName=Uppdatering%20av%20ers%C3%A4ttningslista%20och%20regler%20f%C3%B6r%20s%C3%A4rskilt%20tandv%C3%A5rdsst%C3%B6d%202027&fileSize=140102",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Regler för särskilt tandvårdsstöd i Västra Götalandsregion 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4722293.PDF?fileName=Regler%20f%C3%B6r%20s%C3%A4rskilt%20tandv%C3%A5rdsst%C3%B6d%20i%20V%C3%A4stra%20G%C3%B6talandsregion%202027&fileSize=609687",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Ersättningslista för särskilt tandvårdsstöd i Västra Götalandsregion 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4722295.PDF?fileName=Ers%C3%A4ttningslista%20f%C3%B6r%20s%C3%A4rskilt%20tandv%C3%A5rdsst%C3%B6d%20i%20V%C3%A4stra%20G%C3%B6talandsregion%202027&fileSize=366451",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "373406",
+          "title": "8 - Uppdatering av ersättningslista och regler för särskilt tandvårdstöd 2027",
+          "documents": [
+            {
+              "title": "Lägesrapport sjukhus i egen regi - december 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4713910.PDF?fileName=L%C3%A4gesrapport%20sjukhus%20i%20egen%20regi%20-%20december%202026&fileSize=88494",
+              "category": "Tjänsteutlåtande"
+            }
+          ]
+        },
+        {
+          "agendaId": "374397",
+          "title": "9 - Lägesrapport sjukhus i egen regi - december 2026",
+          "documents": [
+            {
+              "title": "Status i arbetet med uppdrag om heldygnsvård inom barn- och ungdomspsykiatri, november 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4602462.PDF?fileName=Status%20i%20arbetet%20med%20uppdrag%20om%20heldygnsv%C3%A5rd%20inom%20barn-%20och%20ungdomspsykiatri%2C%20november%202026&fileSize=176419",
+              "category": "Tjänsteutlåtande"
+            }
+          ]
+        },
+        {
+          "agendaId": "373723",
+          "title": "10 - Status i arbetet med uppdrag om heldygnsvård inom barn- och ungdomspsykiatri, november 2026",
+          "documents": [
+            {
+              "title": "Uppföljning av vuxenpsykiatrisk vård för patienter i Öckerö kommun",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4722843.PDF?fileName=Uppf%C3%B6ljning%20av%20vuxenpsykiatrisk%20v%C3%A5rd%20f%C3%B6r%20patienter%20i%20%C3%96cker%C3%B6%20kommun&fileSize=122688",
+              "category": "Tjänsteutlåtande"
+            }
+          ]
+        },
+        {
+          "agendaId": "375374",
+          "title": "11 - Uppföljning av vuxenpsykiatrisk vård för patienter i Öckerö kommun",
+          "documents": [
+            {
+              "title": "Förslag till bemanning i vårdval barn- och ungdomspsykiatrin",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4754893.PDF?fileName=F%C3%B6rslag%20till%20bemanning%20i%20v%C3%A5rdval%20barn-%20och%20ungdomspsykiatrin&fileSize=218018",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Förslag till bemanning i vårdval barn- och ungdomspsykiatri",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4722540.PDF?fileName=F%C3%B6rslag%20till%20bemanning%20i%20v%C3%A5rdval%20barn-%20och%20ungdomspsykiatri&fileSize=203522",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Vårdval BUP – risk och konsekvensanalys av fem modeller för läkarbemanning",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4736606.PDF?fileName=V%C3%A5rdval%20BUP%20%E2%80%93%20risk%20och%20konsekvensanalys%20av%20fem%20modeller%20f%C3%B6r%20l%C3%A4karbemanning&fileSize=517673",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Risk och konsekvensanalys fem modeller för läkarbemanning",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4736607.PDF?fileName=Risk%20och%20konsekvensanalys%20fem%20modeller%20f%C3%B6r%20l%C3%A4karbemanning&fileSize=151837",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Protokollsanteckning Fysioterapeuterna 23 november 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4751308.PDF?fileName=Protokollsanteckning%20Fysioterapeuterna%2023%20november%202026&fileSize=280656",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Protokollsanteckning Sveriges psykologförbund 25 november 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753739.PDF?fileName=Protokollsanteckning%20Sveriges%20psykologf%C3%B6rbund%2025%20november%202026&fileSize=75654",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Protokollsanteckning RS MBL 23 november 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4747696.PDF?fileName=Protokollsanteckning%20RS%20MBL%2023%20november%202026&fileSize=46760",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "374386",
+          "title": "12 - Förslag till bemanning i vårdval barn- och ungdomspsykiatrin",
+          "documents": [
+            {
+              "title": "Revidering viktlistan ålder och kön för Vårdval vårdcentral",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4723534.PDF?fileName=Revidering%20viktlistan%20%C3%A5lder%20och%20k%C3%B6n%20f%C3%B6r%20V%C3%A5rdval%20v%C3%A5rdcentral&fileSize=96159",
+              "category": "Tjänsteutlåtande"
+            }
+          ]
+        },
+        {
+          "agendaId": "374372",
+          "title": "13 - Revidering viktlistan ålder och kön för Vårdval vårdcentral",
+          "documents": [
+            {
+              "title": "Omhändertagande av rekommendationer från översyn av rutiner och dokumentation för utbetalningsprocesser inom vårdvalen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4714775.PDF?fileName=Omh%C3%A4ndertagande%20av%20rekommendationer%20fr%C3%A5n%20%C3%B6versyn%20av%20rutiner%20och%20dokumentation%20f%C3%B6r%20utbetalningsprocesser%20inom%20v%C3%A5rdvalen&fileSize=126085",
+              "category": "Tjänsteutlåtande"
+            }
+          ]
+        },
+        {
+          "agendaId": "373725",
+          "title": "14 - Omhändertagande av rekommendationer från översyn av rutiner och dokumentation för utbetalningsprocesser inom vårdvalen",
+          "documents": [
+            {
+              "title": "Yttrande över remiss gällande motion av Pär Johnson (L) och Richard Brodd (L) om att låta habiliteringen följa personer med autism oavsett ålder",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4724087.PDF?fileName=Yttrande%20%C3%B6ver%20remiss%20g%C3%A4llande%20motion%20av%20P%C3%A4r%20Johnson%20(L)%20och%20Richard%20Brodd%20(L)%20om%20att%20l%C3%A5ta%20habiliteringen%20f%C3%B6lja%20personer%20med%20autism%20oavsett%20%C3%A5lder&fileSize=176334",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Motion av Pär Johnson (L) och Richard Brodd (L) om att låta habiliteringen följa personer med autism oavsett ålder",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4577848.PDF?fileName=Motion%20av%20P%C3%A4r%20Johnson%20(L)%20och%20Richard%20Brodd%20(L)%20om%20att%20l%C3%A5ta%20habiliteringen%20f%C3%B6lja%20personer%20med%20autism%20oavsett%20%C3%A5lder&fileSize=104388",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "374373",
+          "title": "15 - Yttrande över remiss gällande motion av Pär Johnson (L) och Richard Brodd (L) om att låta habiliteringen följa personer med autism oavsett ålder",
+          "documents": [
+            {
+              "title": "Omhändertagande av yrkande om uppdrag om regionövergripande åtgärder för en jämställd och behovsstyrd akutsjukvård",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4716341.PDF?fileName=Omh%C3%A4ndertagande%20av%20yrkande%20om%20uppdrag%20om%20region%C3%B6vergripande%20%C3%A5tg%C3%A4rder%20f%C3%B6r%20en%20j%C3%A4mst%C3%A4lld%20och%20behovsstyrd%20akutsjukv%C3%A5rd&fileSize=111600",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Yrkande om uppdrag om regionövergripande åtgärder för en jämställd och behovsstyrd akutsjukvård",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4643123.PDF?fileName=Yrkande%20om%20uppdrag%20om%20region%C3%B6vergripande%20%C3%A5tg%C3%A4rder%20f%C3%B6r%20en%20j%C3%A4mst%C3%A4lld%20och%20behovsstyrd%20akutsjukv%C3%A5rd&fileSize=140672",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375336",
+          "title": "16 - Omhändertagande av yrkande om uppdrag om regionövergripande åtgärder för en jämställd och behovsstyrd akutsjukvård",
+          "documents": [
+            {
+              "title": "Uppmaning om följsamhet till produktionsuppdrag utifrån uppföljning per oktober 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4752121.PDF?fileName=Uppmaning%20om%20f%C3%B6ljsamhet%20till%20produktionsuppdrag%20utifr%C3%A5n%20uppf%C3%B6ljning%20per%20oktober%202026&fileSize=125691",
+              "category": "Tjänsteutlåtande"
+            }
+          ]
+        },
+        {
+          "agendaId": "374347",
+          "title": "17 - Uppmaning om följsamhet till produktionsuppdrag utifrån uppföljning per oktober 2026",
+          "documents": [
+            {
+              "title": "Återrapport uppföljning av barnlogopedi",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4730165.PDF?fileName=%C3%85terrapport%20uppf%C3%B6ljning%20av%20barnlogopedi&fileSize=158321",
+              "category": "Tjänsteutlåtande"
+            }
+          ]
+        },
+        {
+          "agendaId": "369251",
+          "title": "18 - Återrapport uppföljning av barnlogopedi",
+          "documents": [
+            {
+              "title": "Uppföljning av tillgängligheten vid könsidentitetsmottagningen Sahlgrenska Universitetssjukhuset, per november 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4576480.PDF?fileName=Uppf%C3%B6ljning%20av%20tillg%C3%A4ngligheten%20vid%20k%C3%B6nsidentitetsmottagningen%20Sahlgrenska%20Universitetssjukhuset%2C%20per%20november%202026&fileSize=142663",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Uppföljning av tillgängligheten vid könsidentitetsmottagningen Sahlgrenska Universitetssjukhuset, november 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4759016.PDF?fileName=Uppf%C3%B6ljning%20av%20tillg%C3%A4ngligheten%20vid%20k%C3%B6nsidentitetsmottagningen%20Sahlgrenska%20Universitetssjukhuset%2C%20november%202026&fileSize=118104",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375275",
+          "title": "19 - Uppföljning av tillgängligheten vid könsidentitetsmottagningen Sahlgrenska Universitetssjukhuset, per november 2026",
+          "documents": [
+            {
+              "title": "Lägesrapport - behovsöversyner, upphandlingar och avtal december 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4754914.PDF?fileName=L%C3%A4gesrapport%20-%20behovs%C3%B6versyner%2C%20upphandlingar%20och%20avtal%20december%202026&fileSize=102451",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Kvartalsrapport behovsöversyner upphandlingar och avtal (december)",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4755042.PDF?fileName=Kvartalsrapport%20behovs%C3%B6versyner%20upphandlingar%20och%20avtal%20(december)&fileSize=788867",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "374772",
+          "title": "20 - Lägesrapport - behovsöversyner, upphandlingar och avtal december 2026",
+          "documents": [
+            {
+              "title": "Upphandling av vaccinationstjänster",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4748787.PDF?fileName=Upphandling%20av%20vaccinationstj%C3%A4nster&fileSize=117857",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375573",
+          "title": "21 - Upphandling av vaccinationstjänster",
+          "documents": [
+            {
+              "title": "Upphandling av psykologisk behandling för barn och ungdom 6 - 18 år",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4761825.PDF?fileName=Upphandling%20av%20psykologisk%20behandling%20f%C3%B6r%20barn%20och%20ungdom%206%20-%2018%20%C3%A5r&fileSize=132481",
+              "category": "Tjänsteutlåtande"
+            }
+          ]
+        },
+        {
+          "agendaId": "373408",
+          "title": "22 - Upphandling av psykologisk behandling för barn och ungdom 6 - 18 år",
+          "documents": [
+            {
+              "title": "Avtal med Göteborgs Stad om Mini-Maria Göteborg",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4272117.PDF?fileName=Avtal%20med%20G%C3%B6teborgs%20Stad%20om%20Mini-Maria%20G%C3%B6teborg&fileSize=125277",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Avtal Mini-Maria Göteborg 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4739216.PDF?fileName=Avtal%20Mini-Maria%20G%C3%B6teborg%202027&fileSize=306303",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "373412",
+          "title": "23 - Avtal med Göteborgs Stad om Mini-Maria Göteborg",
+          "documents": [
+            {
+              "title": "Samverkansavtal mellan Region Värmland och Västra Götalandsregionen om högspecialiserad vård för barn och ungdomar vid Drottning Silvias barn- och ungdomssjukhus",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4718518.PDF?fileName=Samverkansavtal%20mellan%20Region%20V%C3%A4rmland%20och%20V%C3%A4stra%20G%C3%B6talandsregionen%20om%20h%C3%B6gspecialiserad%20v%C3%A5rd%20f%C3%B6r%20barn%20och%20ungdomar%20vid%20Drottning%20Silvias%20barn-%20och%20ungdomssjukhus&fileSize=135899",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Samverkansavtal VGR och Region Värmland Vård vid DSBS",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4742597.PDF?fileName=Samverkansavtal%20VGR%20och%20Region%20V%C3%A4rmland%20V%C3%A5rd%20vid%20DSBS&fileSize=195008",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "374374",
+          "title": "24 - Samverkansavtal mellan Region Värmland och Västra Götalandsregionen om högspecialiserad vård för barn och ungdomar vid Drottning Silvias barn- och ungdomssjukhus",
+          "documents": [
+            {
+              "title": "Idéburet offentligt partnerskap (IOP) mellan Västra Götalandsregionen och Svenska Röda Korset avseende samverkan kring vård och rehabilitering vid tortyr-, krigs- och flyktrelaterad ohälsa",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4696074.PDF?fileName=Id%C3%A9buret%20offentligt%20partnerskap%20(IOP)%20mellan%20V%C3%A4stra%20G%C3%B6talandsregionen%20och%20Svenska%20R%C3%B6da%20Korset%20avseende%20samverkan%20kring%20v%C3%A5rd%20och%20rehabilitering%20vid%20tortyr-%2C%20krigs-%20och%20flyktrelaterad%20oh%C3%A4lsa&fileSize=132616",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "IOP mellan VGR och Svenska Röda Korset 261117",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4740775.PDF?fileName=IOP%20mellan%20VGR%20och%20Svenska%20R%C3%B6da%20Korset%20261117&fileSize=229481",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "373724",
+          "title": "25 - Idéburet offentligt partnerskap (IOP) mellan Västra Götalandsregionen och Svenska Röda Korset avseende samverkan kring vård och rehabilitering vid tortyr-, krigs- och flyktrelaterad ohälsa",
+          "documents": [
+            {
+              "title": "Förnyad och gemensam överenskommelse om idéburet offentligt partnerskap (IOP) med Ågrenska avseende familje- och vuxenvistelser",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4720722.PDF?fileName=F%C3%B6rnyad%20och%20gemensam%20%C3%B6verenskommelse%20om%20id%C3%A9buret%20offentligt%20partnerskap%20(IOP)%20med%20%C3%85grenska%20avseende%20familje-%20och%20vuxenvistelser&fileSize=142429",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "IOP mellan VGR och Ågrenska gällande vistelser för personer med sällsynta hälsotillstånd och deras familjer",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4738947.PDF?fileName=IOP%20mellan%20VGR%20och%20%C3%85grenska%20g%C3%A4llande%20vistelser%20f%C3%B6r%20personer%20med%20s%C3%A4llsynta%20h%C3%A4lsotillst%C3%A5nd%20och%20deras%20familjer&fileSize=242281",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Initiativ om idéburet offentligt partnerskap (IOP) mellan Ågrenska och Västra Götalandsregionen (VGR) gällande vuxenvistelser för personer med sällsynta hälsotillstånd_diagnoser",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4760462.PDF?fileName=Initiativ%20om%20id%C3%A9buret%20offentligt%20partnerskap%20(IOP)%20mellan%20%C3%85grenska%20och%20V%C3%A4stra%20G%C3%B6talandsregionen%20(VGR)%20g%C3%A4llande%20vuxenvistelser%20f%C3%B6r%20personer%20med%20s%C3%A4llsynta%20h%C3%A4lsotillst%C3%A5nd_diagnoser&fileSize=105319",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "373407",
+          "title": "26 - Förnyad och gemensam överenskommelse om idéburet offentligt partnerskap (IOP) med Ågrenska avseende familje- och vuxenvistelser",
+          "documents": [
+            {
+              "title": "Option för 2027 vuxenpsykiatrisk öppenvård i Göteborg WeMind AB",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4716199.PDF?fileName=Option%20f%C3%B6r%202027%20vuxenpsykiatrisk%20%C3%B6ppenv%C3%A5rd%20i%20G%C3%B6teborg%20WeMind%20AB&fileSize=105715",
+              "category": "Tjänsteutlåtande"
+            }
+          ]
+        },
+        {
+          "agendaId": "374773",
+          "title": "27 - Option för 2027 vuxenpsykiatrisk öppenvård i Göteborg WeMind AB",
+          "documents": [
+            {
+              "title": "Finansiering av uppdrag att upphandla en närakut",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4521338.PDF?fileName=Finansiering%20av%20uppdrag%20att%20upphandla%20en%20n%C3%A4rakut&fileSize=122208",
+              "category": "Tjänsteutlåtande"
+            }
+          ]
+        },
+        {
+          "agendaId": "373411",
+          "title": "28 - Finansiering av uppdrag att upphandla en närakut",
+          "documents": [
+            {
+              "title": "Plan för intern kontroll 2027 för operativa hälso- och sjukvårdsnämnden",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4713686.PDF?fileName=Plan%20f%C3%B6r%20intern%20kontroll%202027%20f%C3%B6r%20operativa%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mnden&fileSize=105964",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Plan för intern kontroll 2027 – Operativa hälso- och sjukvårdsnämnden",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753783.PDF?fileName=Plan%20f%C3%B6r%20intern%20kontroll%202027%20%E2%80%93%20Operativa%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mnden&fileSize=223884",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "369179",
+          "title": "29 - Plan för intern kontroll 2027 för operativa hälso- och sjukvårdsnämnden",
+          "documents": [
+            {
+              "title": "Medskick från mandatperioden 2023-2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4584858.PDF?fileName=Medskick%20fr%C3%A5n%20mandatperioden%202023-2026&fileSize=114648",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Medskick från mandatperioden 2023 – 2026, operativa hälso- och sjukvårdsnämnden",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4744442.PDF?fileName=Medskick%20fr%C3%A5n%20mandatperioden%202023%20%E2%80%93%202026%2C%20operativa%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mnden&fileSize=143060",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Presentation - workshop om medskick med OSN 2026-10-21",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4760705.PDF?fileName=Presentation%20-%20workshop%20om%20medskick%20med%20OSN%202026-10-21&fileSize=257086",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "374421",
+          "title": "30 - Medskick från mandatperioden 2023-2027",
+          "documents": []
+        },
+        {
+          "agendaId": "374422",
+          "title": "31 - Presidiet informerar",
+          "documents": []
+        },
+        {
+          "agendaId": "374423",
+          "title": "32 - Beredningen informerar",
+          "documents": []
+        },
+        {
+          "agendaId": "375011",
+          "title": "33 - Ansvarig tjänsteperson informerar",
+          "documents": [
+            {
+              "title": "Avtal om ny utbudspunkt Tandläkare Aleksandar Ivanov i avtal för barn- och ungdomstandvård 3-19 år med Praktikertjänst AB",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4715844.PDF?fileName=Avtal%20om%20ny%20utbudspunkt%20Tandl%C3%A4kare%20Aleksandar%20Ivanov%20i%20avtal%20f%C3%B6r%20barn-%20och%20ungdomstandv%C3%A5rd%203-19%20%C3%A5r%20med%20Praktikertj%C3%A4nst%20AB&fileSize=96647",
+              "category": "Delegeringsbeslut"
+            },
+            {
+              "title": "Tillägg till avtal om ny utbudspunkt Tandläkare Aleksandar Ivanov i avtal för barn- och ungdomstandvård 3-19 år",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4715882.PDF?fileName=Till%C3%A4gg%20till%20avtal%20om%20ny%20utbudspunkt%20Tandl%C3%A4kare%20Aleksandar%20Ivanov%20i%20avtal%20f%C3%B6r%20barn-%20och%20ungdomstandv%C3%A5rd%203-19%20%C3%A5r&fileSize=146504",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375167",
+          "title": "Avtal om ny utbudspunkt Tandläkare Aleksandar Ivanov i avtal för barn- och ungdomstandvård 3-19 år med Praktikertjänst AB",
+          "documents": [
+            {
+              "title": "Beslut om samverkansavtal enligt lag (1993:1652) om ersättning för fysioterapi mellan operativa hälso- och sjukvårdsnämnden och Annelie Magnusson, vårdgivarkod 4040",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4742357.PDF?fileName=Beslut%20om%20samverkansavtal%20enligt%20lag%20(1993%3A1652)%20om%20ers%C3%A4ttning%20f%C3%B6r%20fysioterapi%20mellan%20operativa%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mnden%20och%20Annelie%20Magnusson%2C%20v%C3%A5rdgivarkod%204040&fileSize=94892",
+              "category": "Delegeringsbeslut"
+            }
+          ]
+        },
+        {
+          "agendaId": "375333",
+          "title": "Beslut om samverkansavtal enligt lag (1993:1652) om ersättning för fysioterapi mellan operativa hälso- och sjukvårdsnämnden och Annelie Magnusson, vårdgivarkod 4040",
+          "documents": [
+            {
+              "title": "Beslut om samverkansavtal enligt lag\r\n(1993:1651) om läkarvårdsersättning inom hud- och\r\nkönssjukdomar mellan Operativa hälso- och\r\nsjukvårdsnämnden och Brenda Silva, vårdgivarkod 3534",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753916.PDF?fileName=Beslut%20om%20samverkansavtal%20enligt%20lag%0D%0A(1993%3A1651)%20om%20l%C3%A4karv%C3%A5rdsers%C3%A4ttning%20inom%20hud-%20och%0D%0Ak%C3%B6nssjukdomar%20mellan%20Operativa%20h%C3%A4lso-%20och%0D%0Asjukv%C3%A5rdsn%C3%A4mnden%20och%20Brenda%20Silva%2C%20v%C3%A5rdgivarkod%203534&fileSize=93836",
+              "category": "Delegeringsbeslut"
+            }
+          ]
+        },
+        {
+          "agendaId": "375166",
+          "title": "Beslut om samverkansavtal enligt lag\n(1993:1651) om läkarvårdsersättning inom hud- och\nkönssjukdomar mellan Operativa hälso- och\nsjukvårdsnämnden och Brenda Silva, vårdgivarkod 3534",
+          "documents": [
+            {
+              "title": "Förändringar i uppdrag 2026 inom ramen för tillgänglighetsarbetet",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4710539.PDF?fileName=F%C3%B6r%C3%A4ndringar%20i%20uppdrag%202026%20inom%20ramen%20f%C3%B6r%20tillg%C3%A4nglighetsarbetet&fileSize=139012",
+              "category": "Delegeringsbeslut"
+            },
+            {
+              "title": "Reviderad PK-bilaga SÄS 2026-11-25",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4729489.PDF?fileName=Reviderad%20PK-bilaga%20S%C3%84S%202026-11-25&fileSize=241517",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375168",
+          "title": "Förändringar i uppdrag 2026 inom ramen för tillgänglighetsarbetet",
+          "documents": [
+            {
+              "title": "Förändringar i uppdrag 2026 inom ramen för tillgänglighetsarbetet",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4743909.PDF?fileName=F%C3%B6r%C3%A4ndringar%20i%20uppdrag%202026%20inom%20ramen%20f%C3%B6r%20tillg%C3%A4nglighetsarbetet&fileSize=169229",
+              "category": "Delegeringsbeslut"
+            },
+            {
+              "title": "Reviderad PK-bilaga SÄS 2026-11-24",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4750479.PDF?fileName=Reviderad%20PK-bilaga%20S%C3%84S%202026-11-24&fileSize=282984",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375329",
+          "title": "Förändringar i uppdrag 2026 inom ramen för tillgänglighetsarbetet",
+          "documents": [
+            {
+              "title": "Ansökan om listningstak under avtalsperiod för Krav- och kvalitetsbok Vårdval vårdcentral 2027 för Vårdcentral Wästerläkarna, med avtalspart Wästerläkarna AB",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4738375.PDF?fileName=Ans%C3%B6kan%20om%20listningstak%20under%20avtalsperiod%20f%C3%B6r%20Krav-%20och%20kvalitetsbok%20V%C3%A5rdval%20v%C3%A5rdcentral%202027%20f%C3%B6r%20V%C3%A5rdcentral%20W%C3%A4sterl%C3%A4karna%2C%20med%20avtalspart%20W%C3%A4sterl%C3%A4karna%20AB&fileSize=151328",
+              "category": "Delegeringsbeslut"
+            },
+            {
+              "title": "Ansökan listningstak Wästerläkarna 261021",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4708351.PDF?fileName=Ans%C3%B6kan%20listningstak%20W%C3%A4sterl%C3%A4karna%20261021&fileSize=64088",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375330",
+          "title": "Ansökan om listningstak under avtalsperiod för Krav- och kvalitetsbok Vårdval vårdcentral 2027 för Vårdcentral Wästerläkarna, med avtalspart Wästerläkarna AB",
+          "documents": [
+            {
+              "title": "Ansökan om listningstak under \navtalsperiod för Krav- och \nkvalitetsbok vårdval vårdcentral \n2027 för Vårdcentralen \nWästerläkarna Redegatan med \navtalspart Wästerläkarna",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4738345.PDF?fileName=Ans%C3%B6kan%20om%20listningstak%20under%20%0Aavtalsperiod%20f%C3%B6r%20Krav-%20och%20%0Akvalitetsbok%20v%C3%A5rdval%20v%C3%A5rdcentral%20%0A2027%20f%C3%B6r%20V%C3%A5rdcentralen%20%0AW%C3%A4sterl%C3%A4karna%20Redegatan%20med%20%0Aavtalspart%20W%C3%A4sterl%C3%A4karna&fileSize=138553",
+              "category": "Delegeringsbeslut"
+            },
+            {
+              "title": "Ansökan listningstak Wästerläkarna Redegatan 261021",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4708340.PDF?fileName=Ans%C3%B6kan%20listningstak%20W%C3%A4sterl%C3%A4karna%20Redegatan%20261021&fileSize=64537",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375331",
+          "title": "Ansökan om listningstak under \navtalsperiod för Krav- och \nkvalitetsbok vårdval vårdcentral \n2027 för Vårdcentralen \nWästerläkarna Redegatan med \navtalspart Wästerläkarna",
+          "documents": [
+            {
+              "title": "Ansökan om listningstak under avtalsperiod för Krav- och kvalitetsbok Vårdval vårdcentral 2027 för Bräcke Vårdcentralen Centrum med avtalspart Bräcke Diakoni",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4732102.PDF?fileName=Ans%C3%B6kan%20om%20listningstak%20under%20avtalsperiod%20f%C3%B6r%20Krav-%20och%20kvalitetsbok%20V%C3%A5rdval%20v%C3%A5rdcentral%202027%20f%C3%B6r%20Br%C3%A4cke%20V%C3%A5rdcentralen%20Centrum%20med%20avtalspart%20Br%C3%A4cke%20Diakoni&fileSize=154827",
+              "category": "Delegeringsbeslut"
+            },
+            {
+              "title": "Ansökan om förlängning av listningstak",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4672744.PDF?fileName=Ans%C3%B6kan%20om%20f%C3%B6rl%C3%A4ngning%20av%20listningstak&fileSize=147937",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "374717",
+          "title": "Ansökan om listningstak under avtalsperiod för Krav- och kvalitetsbok Vårdval vårdcentral 2027 för Bräcke Vårdcentralen Centrum med avtalspart Bräcke Diakoni",
+          "documents": [
+            {
+              "title": "Beslut från regionfullmäktige 2026-11-03 § 200 - Motion av Cecilia Andersson (C) om att införa ett regionalt hälsovårdsprogram för äldre",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4739242.PDF?fileName=Beslut%20fr%C3%A5n%20regionfullm%C3%A4ktige%202026-11-03%20%C2%A7%20200%20-%20Motion%20av%20Cecilia%20Andersson%20(C)%20om%20att%20inf%C3%B6ra%20ett%20regionalt%20h%C3%A4lsov%C3%A5rdsprogram%20f%C3%B6r%20%C3%A4ldre&fileSize=85231",
+              "category": "Handling in"
+            },
+            {
+              "title": "Tjänsteutlåtande - Yttrande över motion av Cecilia Andersson (C) om att införa ett regionalt hälsovårdsprogram för äldre",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4739243.PDF?fileName=Tj%C3%A4nsteutl%C3%A5tande%20-%20Yttrande%20%C3%B6ver%20motion%20av%20Cecilia%20Andersson%20(C)%20om%20att%20inf%C3%B6ra%20ett%20regionalt%20h%C3%A4lsov%C3%A5rdsprogram%20f%C3%B6r%20%C3%A4ldre&fileSize=140049",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Följebrev",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4739244.PDF?fileName=F%C3%B6ljebrev&fileSize=96239",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "374718",
+          "title": "Beslut från regionfullmäktige 2026-11-03 § 200 - Motion av Cecilia Andersson (C) om att införa ett regionalt hälsovårdsprogram för äldre",
+          "documents": [
+            {
+              "title": "Beslut från regionfullmäktige 2026-11-03 § 197 - Delårsrapport augusti 2026 för Västra\nGötalandsregionen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4739093.PDF?fileName=Beslut%20fr%C3%A5n%20regionfullm%C3%A4ktige%202026-11-03%20%C2%A7%20197%20-%20Del%C3%A5rsrapport%20augusti%202026%20f%C3%B6r%20V%C3%A4stra%0AG%C3%B6talandsregionen&fileSize=93533",
+              "category": "Handling in"
+            },
+            {
+              "title": "Tjänsteutlåtande - Delårsrapport augusti 2026 för Västra Götalandsregionen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4739094.PDF?fileName=Tj%C3%A4nsteutl%C3%A5tande%20-%20Del%C3%A5rsrapport%20augusti%202026%20f%C3%B6r%20V%C3%A4stra%20G%C3%B6talandsregionen&fileSize=159212",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Delårsrapport augusti 2026 för Västra Götalandsregionen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4739095.PDF?fileName=Del%C3%A5rsrapport%20augusti%202026%20f%C3%B6r%20V%C3%A4stra%20G%C3%B6talandsregionen&fileSize=10689594",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Revisionens bedömning av delårsrapporten för 2026 (2026-10-21)",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4739096.PDF?fileName=Revisionens%20bedo%CC%88mning%20av%20dela%CC%8Arsrapporten%20fo%CC%88r%202026%20(2026-10-21)&fileSize=374796",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Yttrande_delårsrapport_VGR_2026 sign",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4739097.PDF?fileName=Yttrande_del%C3%A5rsrapport_VGR_2026%20sign&fileSize=608432",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Granskning av delårsbokslut och delårsrapport 2026 Västra Götalandsregionen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4739098.PDF?fileName=Granskning%20av%20del%C3%A5rsbokslut%20och%20del%C3%A5rsrapport%202026%20V%C3%A4stra%20G%C3%B6talandsregionen&fileSize=1183508",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "374719",
+          "title": "Beslut från regionfullmäktige 2026-11-03 § 197 - Delårsrapport augusti 2026 för Västra\nGötalandsregionen",
+          "documents": [
+            {
+              "title": "Beslut från regionfullmäktige 2026-11-03 § 204 - Motion av Mats Abrahamsson (M) om att införa flaggningssystem och stärk arbetsmiljön för ambulanspersonal",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4739300.PDF?fileName=Beslut%20fr%C3%A5n%20regionfullm%C3%A4ktige%202026-11-03%20%C2%A7%20204%20-%20Motion%20av%20Mats%20Abrahamsson%20(M)%20om%20att%20inf%C3%B6ra%20flaggningssystem%20och%20st%C3%A4rk%20arbetsmilj%C3%B6n%20f%C3%B6r%20ambulanspersonal&fileSize=105501",
+              "category": "Handling in"
+            },
+            {
+              "title": "Regionfullmäktige bilaga § 204a - Protokollsanteckning M",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4739301.PDF?fileName=Regionfullm%C3%A4ktige%20bilaga%20%C2%A7%20204a%20-%20Protokollsanteckning%20M&fileSize=54074",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Regionfullmäktige bilaga § 204b - Omröstningsprotokoll",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4739302.PDF?fileName=Regionfullm%C3%A4ktige%20bilaga%20%C2%A7%20204b%20-%20Omr%C3%B6stningsprotokoll&fileSize=87489",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "374720",
+          "title": "Beslut från regionfullmäktige 2026-11-03 § 204 - Motion av Mats Abrahamsson (M) om att införa flaggningssystem och stärk arbetsmiljön för ambulanspersonal",
+          "documents": [
+            {
+              "title": "Beslut från regionfullmäktige 2026-11-03 § 198 -\nSkattesats för 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4739131.PDF?fileName=Beslut%20fr%C3%A5n%20regionfullm%C3%A4ktige%202026-11-03%20%C2%A7%20198%20-%0ASkattesats%20f%C3%B6r%202027&fileSize=95163",
+              "category": "Handling in"
+            }
+          ]
+        },
+        {
+          "agendaId": "374721",
+          "title": "Beslut från regionfullmäktige 2026-11-03 § 198 -\nSkattesats för 2027",
+          "documents": [
+            {
+              "title": "Beslut från regionstyrelsen 2026-11-10 § 273 - Regiongemensam plan för kompetensförsörjning 2027–2030",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4739147.PDF?fileName=Beslut%20fr%C3%A5n%20regionstyrelsen%202026-11-10%20%C2%A7%20273%20-%20Regiongemensam%20plan%20f%C3%B6r%20kompetensf%C3%B6rs%C3%B6rjning%202027%E2%80%932030&fileSize=84440",
+              "category": "Handling in"
+            },
+            {
+              "title": "Tjänsteutlåtande - Regiongemensam plan för kompetensförsörjning 2027-2030",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4739148.PDF?fileName=Tj%C3%A4nsteutl%C3%A5tande%20-%20Regiongemensam%20plan%20f%C3%B6r%20kompetensf%C3%B6rs%C3%B6rjning%202027-2030&fileSize=159455",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Kompetensförsörjningsplan 2027-2030 Västra Götalandsregionen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4739149.PDF?fileName=Kompetensf%C3%B6rs%C3%B6rjningsplan%202027-2030%20V%C3%A4stra%20G%C3%B6talandsregionen&fileSize=1260367",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Kompetensförsörjningsplan-Västra Götalandsregionen 2027-2030-Bilaga 1 - Insatsområden-",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4739150.PDF?fileName=Kompetensf%C3%B6rs%C3%B6rjningsplan-V%C3%A4stra%20G%C3%B6talandsregionen%202027-2030-Bilaga%201%20-%20Insatsomr%C3%A5den-&fileSize=417968",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Kompetensförsörjningsplan-Västra Götalandsregionen 2027-2030-Bilaga 2 - Analys- och underlagsdel-",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4739151.PDF?fileName=Kompetensf%C3%B6rs%C3%B6rjningsplan-V%C3%A4stra%20G%C3%B6talandsregionen%202027-2030-Bilaga%202%20-%20Analys-%20och%20underlagsdel-&fileSize=299296",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "374722",
+          "title": "Beslut från regionstyrelsen 2026-11-10 § 273 - Regiongemensam plan för kompetensförsörjning 2027–2030",
+          "documents": [
+            {
+              "title": "Beslut från regionstyrelsen 2026-11-10 § 274 - Regional plan social ekonomi 2026–2029",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4739187.PDF?fileName=Beslut%20fr%C3%A5n%20regionstyrelsen%202026-11-10%20%C2%A7%20274%20-%20Regional%20plan%20social%20ekonomi%202026%E2%80%932029&fileSize=73769",
+              "category": "Handling in"
+            },
+            {
+              "title": "Tjänsteutlåtande - Regional plan social ekonomi 2026-2029",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4739188.PDF?fileName=Tj%C3%A4nsteutl%C3%A5tande%20-%20Regional%20plan%20social%20ekonomi%202026-2029&fileSize=123765",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Regional Plan social ekonomi 2026-2029 - Västra Götalandsregionen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4739189.PDF?fileName=Regional%20Plan%20social%20ekonomi%202026-2029%20-%20V%C3%A4stra%20G%C3%B6talandsregionen&fileSize=242297",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375505",
+          "title": "Beslut från regionstyrelsen 2026-11-10 § 274 - Regional plan social ekonomi 2026–2029",
+          "documents": [
+            {
+              "title": "Beslut från styrelsen för Sahlgrenska Universitetssjukhuset 2026-11-25 § 154 - Uppföljning av tillgängligheten vid könsidentitetsmottagningen Sahlgrenska Universitetssjukhuset, november 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4756533.PDF?fileName=Beslut%20fr%C3%A5n%20styrelsen%20f%C3%B6r%20Sahlgrenska%20Universitetssjukhuset%202026-11-25%20%C2%A7%20154%20-%20Uppf%C3%B6ljning%20av%20tillg%C3%A4ngligheten%20vid%20k%C3%B6nsidentitetsmottagningen%20Sahlgrenska%20Universitetssjukhuset%2C%20november%202026&fileSize=105312",
+              "category": "Handling in"
+            }
+          ]
+        },
+        {
+          "agendaId": "375159",
+          "title": "Beslut från styrelsen för Sahlgrenska Universitetssjukhuset 2026-11-25 § 154 - Uppföljning av tillgängligheten vid könsidentitetsmottagningen Sahlgrenska Universitetssjukhuset, november 2026",
+          "documents": [
+            {
+              "title": "Beslut från styrelsen för Habilitering & Hälsa 2026-11-17 § 60 - Konsekvenser av ökade kostnader för hjälpmedel",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4741696.PDF?fileName=Beslut%20fr%C3%A5n%20styrelsen%20f%C3%B6r%20Habilitering%20%26%20H%C3%A4lsa%202026-11-17%20%C2%A7%2060%20-%20Konsekvenser%20av%20%C3%B6kade%20kostnader%20f%C3%B6r%20hj%C3%A4lpmedel&fileSize=71524",
+              "category": "Handling in"
+            },
+            {
+              "title": "Konsekvenser av ökade kostnader för hjälpmedel",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4741697.PDF?fileName=Konsekvenser%20av%20%C3%B6kade%20kostnader%20f%C3%B6r%20hj%C3%A4lpmedel&fileSize=114267",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375504",
+          "title": "Beslut från styrelsen för Habilitering & Hälsa 2026-11-17 § 60 - Konsekvenser av ökade kostnader för hjälpmedel",
+          "documents": [
+            {
+              "title": "Beslut från styrelsen för Folktandvården 2026-11-25 § 83 - Återrapportering uppdrag tandvårdsdirektör att\ninleda dialog med beställaren avseende\nstrukturellt underfinansierade uppdrag enligt\nåtgärdspaket specialisttandvården",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4760306.PDF?fileName=Beslut%20fr%C3%A5n%20styrelsen%20f%C3%B6r%20Folktandv%C3%A5rden%202026-11-25%20%C2%A7%2083%20-%20%C3%85terrapportering%20uppdrag%20tandv%C3%A5rdsdirekt%C3%B6r%20att%0Ainleda%20dialog%20med%20best%C3%A4llaren%20avseende%0Astrukturellt%20underfinansierade%20uppdrag%20enligt%0A%C3%A5tg%C3%A4rdspaket%20specialisttandv%C3%A5rden&fileSize=81833",
+              "category": "Handling in"
+            },
+            {
+              "title": "Följebrev",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4760307.PDF?fileName=F%C3%B6ljebrev&fileSize=274563",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375460",
+          "title": "Beslut från styrelsen för Folktandvården 2026-11-25 § 83 - Återrapportering uppdrag tandvårdsdirektör att\ninleda dialog med beställaren avseende\nstrukturellt underfinansierade uppdrag enligt\nåtgärdspaket specialisttandvården",
+          "documents": [
+            {
+              "title": "Beslut från patientnämnd Göteborg 2026-11-17 § 33 -  Analysrapport: Digitalisering i vården, på vems villkor?",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4755727.PDF?fileName=Beslut%20fr%C3%A5n%20patientn%C3%A4mnd%20G%C3%B6teborg%202026-11-17%20%C2%A7%2033%20-%20%20Analysrapport%3A%20Digitalisering%20i%20v%C3%A5rden%2C%20p%C3%A5%20vems%20villkor%3F&fileSize=89112",
+              "category": "Handling in"
+            },
+            {
+              "title": "Analysrapport- Digitalisering i vården, på vems villkor-",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4755728.PDF?fileName=Analysrapport-%20Digitalisering%20i%20v%C3%A5rden%2C%20p%C3%A5%20vems%20villkor-&fileSize=114966",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Analysrapport- Digitalisering i vården, på vems villkor-",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4755729.PDF?fileName=Analysrapport-%20Digitalisering%20i%20v%C3%A5rden%2C%20p%C3%A5%20vems%20villkor-&fileSize=1590267",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Följebrev",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4755730.PDF?fileName=F%C3%B6ljebrev&fileSize=86431",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375010",
+          "title": "Beslut från patientnämnd Göteborg 2026-11-17 § 33 -  Analysrapport: Digitalisering i vården, på vems villkor?",
+          "documents": [
+            {
+              "title": "Beslut från arkivnämnden 2026-11-12 § 63 - Generellt bevarande- och gallringsbeslut för handlingar inom styrande verksamhet i Västra Götalandsregionen -\nRAR-2026-03011",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4742264.PDF?fileName=Beslut%20fr%C3%A5n%20arkivn%C3%A4mnden%202026-11-12%20%C2%A7%2063%20-%20Generellt%20bevarande-%20och%20gallringsbeslut%20f%C3%B6r%20handlingar%20inom%20styrande%20verksamhet%20i%20V%C3%A4stra%20G%C3%B6talandsregionen%20-%0ARAR-2026-03011&fileSize=513766",
+              "category": "Handling in"
+            },
+            {
+              "title": "Tjänsteutlåtande - Bevarande och gallring av handlingar inom verksamhetsområde 1 – Styra, planera och följa upp i Västra Götalandsregionen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4742265.PDF?fileName=Tj%C3%A4nsteutl%C3%A5tande%20-%20Bevarande%20och%20gallring%20av%20handlingar%20inom%20verksamhetsomr%C3%A5de%201%20%E2%80%93%20Styra%2C%20planera%20och%20f%C3%B6lja%20upp%20i%20V%C3%A4stra%20G%C3%B6talandsregionen&fileSize=166715",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Bilaga 1. Bevarande och gallring av handlingar om styrande verksamheter",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4742266.PDF?fileName=Bilaga%201.%20Bevarande%20och%20gallring%20av%20handlingar%20om%20styrande%20verksamheter&fileSize=385077",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Följebrev",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4742267.PDF?fileName=F%C3%B6ljebrev&fileSize=67939",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375506",
+          "title": "Beslut från arkivnämnden 2026-11-12 § 63 - Generellt bevarande- och gallringsbeslut för handlingar inom styrande verksamhet i Västra Götalandsregionen -\nRAR-2026-03011",
+          "documents": [
+            {
+              "title": "Beslut från arvodesberedningen 2026-11-20 § 35 - Uppräkning av grundarvode för regionråd per 1\njanuari 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4756644.PDF?fileName=Beslut%20fr%C3%A5n%20arvodesberedningen%202026-11-20%20%C2%A7%2035%20-%20Uppr%C3%A4kning%20av%20grundarvode%20f%C3%B6r%20regionr%C3%A5d%20per%201%0Ajanuari%202027&fileSize=76601",
+              "category": "Handling in"
+            }
+          ]
+        },
+        {
+          "agendaId": "374723",
+          "title": "Beslut från arvodesberedningen 2026-11-20 § 35 - Uppräkning av grundarvode för regionråd per 1\njanuari 2027",
+          "documents": [
+            {
+              "title": "Skrivelse ställd till operativa hälso- och sjukvårdsnämnden om sjukhusclowner på Drottning Silvias barnsjukhus",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4676928.PDF?fileName=Skrivelse%20st%C3%A4lld%20till%20operativa%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mnden%20om%20sjukhusclowner%20p%C3%A5%20Drottning%20Silvias%20barnsjukhus&fileSize=128261",
+              "category": "Handling in"
+            },
+            {
+              "title": "Rapport avseende förstärkning av Sjukhusclowner i Västra Götaland",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4676929.PDF?fileName=Rapport%20avseende%20f%C3%B6rst%C3%A4rkning%20av%20Sjukhusclowner%20i%20V%C3%A4stra%20G%C3%B6taland&fileSize=880155",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Hjärtlöst att ta bort clownerna på Drottning Silvias barnsjukhus _ Göteborgs-Posten",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4676930.PDF?fileName=Hj%C3%A4rtl%C3%B6st%20att%20ta%20bort%20clownerna%20p%C3%A5%20Drottning%20Silvias%20barnsjukhus%20_%20G%C3%B6teborgs-Posten&fileSize=238281",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Namnunderskrifter från Skiftet",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4676931.PDF?fileName=Namnunderskrifter%20fr%C3%A5n%20Skiftet&fileSize=20946670",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Samlade kommentarer från olika plattformar fram till juni 2026-",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4676932.PDF?fileName=Samlade%20kommentarer%20fr%C3%A5n%20olika%20plattformar%20fram%20till%20juni%202026-&fileSize=4212730",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Nu lämnar sjukhusclownerna Drottning Silvias barnsjukhus _ Göteborgs-Posten",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4676933.PDF?fileName=Nu%20l%C3%A4mnar%20sjukhusclownerna%20Drottning%20Silvias%20barnsjukhus%20_%20G%C3%B6teborgs-Posten&fileSize=2090762",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Barnsjukhuset tar bort sjukhusclownerna – men vi behövs _ Göteborgs-Posten",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4676934.PDF?fileName=Barnsjukhuset%20tar%20bort%20sjukhusclownerna%20%E2%80%93%20men%20vi%20beh%C3%B6vs%20_%20G%C3%B6teborgs-Posten&fileSize=773582",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375163",
+          "title": "Skrivelse ställd till operativa hälso- och sjukvårdsnämnden om sjukhusclowner på Drottning Silvias barnsjukhus",
+          "documents": [
+            {
+              "title": "Komplettering till skrivelse ställd till operativa hälso- och sjukvårdsnämnden från PrimÖR om förslag på bemanningskrav i det nya vårdvalet",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4750885.PDF?fileName=Komplettering%20till%20skrivelse%20st%C3%A4lld%20till%20operativa%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mnden%20fr%C3%A5n%20Prim%C3%96R%20om%20f%C3%B6rslag%20p%C3%A5%20bemanningskrav%20i%20det%20nya%20v%C3%A5rdvalet&fileSize=72159",
+              "category": "Handling in"
+            },
+            {
+              "title": "Följebrev",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4750886.PDF?fileName=F%C3%B6ljebrev&fileSize=152986",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "374724",
+          "title": "Komplettering till skrivelse ställd till operativa hälso- och sjukvårdsnämnden från PrimÖR om förslag på bemanningskrav i det nya vårdvalet",
+          "documents": [
+            {
+              "title": "Svar från Clownkliniken på tidigare skrivelse till operativa hälso- och sjukvårdsnämnden om sjukhusclowner vid Drottning Silvias barnsjukhus",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4693796.PDF?fileName=Svar%20fr%C3%A5n%20Clownkliniken%20p%C3%A5%20tidigare%20skrivelse%20till%20operativa%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mnden%20om%20sjukhusclowner%20vid%20Drottning%20Silvias%20barnsjukhus&fileSize=128308",
+              "category": "Handling in"
+            }
+          ]
+        },
+        {
+          "agendaId": "375009",
+          "title": "Svar från Clownkliniken på tidigare skrivelse till operativa hälso- och sjukvårdsnämnden om sjukhusclowner vid Drottning Silvias barnsjukhus",
+          "documents": [
+            {
+              "title": "Protokollsutdrag från samverkansnämndens sammanträde den 6 november 2026 - Region Hallands finansiering av Regionalt cancercentrum väst 2027 samt budget för samverkansnämnden västra sjukvårdsregionen 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4736385.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20samverkansn%C3%A4mndens%20sammantr%C3%A4de%20den%206%20november%202026%20-%20Region%20Hallands%20finansiering%20av%20Regionalt%20cancercentrum%20v%C3%A4st%202027%20samt%20budget%20f%C3%B6r%20samverkansn%C3%A4mnden%20v%C3%A4stra%20sjukv%C3%A5rdsregionen%202027&fileSize=63353",
+              "category": "Handling ut"
+            },
+            {
+              "title": "Protokollsutdrag från samverkansnämndens sammanträde den 6 november 2026 - Region Hallands finansiering av Regionalt cancercentrum väst 2027 sa...",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4736386.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20samverkansn%C3%A4mndens%20sammantr%C3%A4de%20den%206%20november%202026%20-%20Region%20Hallands%20finansiering%20av%20Regionalt%20cancercentrum%20v%C3%A4st%202027%20sa...&fileSize=89383",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375518",
+          "title": "Protokollsutdrag från samverkansnämndens sammanträde den 6 november 2026 - Region Hallands finansiering av Regionalt cancercentrum väst 2027 samt budget för samverkansnämnden västra sjukvårdsregionen 2027",
+          "documents": [
+            {
+              "title": "Verkställighetsbeslut från regiondirektören 2026-11-13 – tjänstekatalog och prislista IS/IT 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4759955.PDF?fileName=Verkst%C3%A4llighetsbeslut%20fr%C3%A5n%20regiondirekt%C3%B6ren%202026-11-13%20%E2%80%93%20tj%C3%A4nstekatalog%20och%20prislista%20IS%2FIT%202027&fileSize=125164",
+              "category": "Handling in"
+            },
+            {
+              "title": "Obligatoriska tjänster, förenklad prislista IS_IT 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4759956.PDF?fileName=Obligatoriska%20tj%C3%A4nster%2C%20f%C3%B6renklad%20prislista%20IS_IT%202027&fileSize=244163",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Volymtjänster prislista IS_IT 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4759957.PDF?fileName=Volymtj%C3%A4nster%20prislista%20IS_IT%202027&fileSize=243878",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Följebrev",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4759958.PDF?fileName=F%C3%B6ljebrev&fileSize=64320",
+              "category": "Bilaga"
+            }
+          ]
+        }
+      ]
+    },
     "222324|2026-11-27": {
       "meetingId": "3256337",
       "items": [
