@@ -1,5 +1,1736 @@
 {
   "meetings": {
+    "212458|2026-12-15": {
+      "meetingId": "3289025",
+      "items": [
+        {
+          "agendaId": "373822",
+          "title": "286 - Policy för Västra Götalandsregionens budgetprocess",
+          "documents": [
+            {
+              "title": "Policy för Västra Götalandsregionens budgetprocess",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4585643.PDF?fileName=Policy%20f%C3%B6r%20V%C3%A4stra%20G%C3%B6talandsregionens%20budgetprocess&fileSize=160858",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Policy för Västra Götalandsregionens budgetprocess",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4651177.PDF?fileName=Policy%20f%C3%B6r%20V%C3%A4stra%20G%C3%B6talandsregionens%20budgetprocess&fileSize=117628",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Sammanställning av inkomna remissvar på förslag till Policy för Västra Götalandsregionens budgetprocess",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4651095.PDF?fileName=Sammanst%C3%A4llning%20av%20inkomna%20remissvar%20p%C3%A5%20f%C3%B6rslag%20till%20Policy%20f%C3%B6r%20V%C3%A4stra%20G%C3%B6talandsregionens%20budgetprocess&fileSize=110175",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "373823",
+          "title": "287 - Inköpspolicy för Västra Götalandsregionen",
+          "documents": [
+            {
+              "title": "Inköpspolicy för Västra Götalandsregionen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4678649.PDF?fileName=Ink%C3%B6pspolicy%20f%C3%B6r%20V%C3%A4stra%20G%C3%B6talandsregionen&fileSize=130455",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Reviderad inköpspolicy för Västra Götalandsregionen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4712618.PDF?fileName=Reviderad%20ink%C3%B6pspolicy%20f%C3%B6r%20V%C3%A4stra%20G%C3%B6talandsregionen&fileSize=125230",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "373824",
+          "title": "288 - Avveckling av studio Västsvensk Konservering",
+          "documents": [
+            {
+              "title": "Avveckling av studio Västsvensk Konservering och säkerställande av konservatorskompetens inom Västra Götalandsregionen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4690272.PDF?fileName=Avveckling%20av%20studio%20V%C3%A4stsvensk%20Konservering%20och%20s%C3%A4kerst%C3%A4llande%20av%20konservatorskompetens%20inom%20V%C3%A4stra%20G%C3%B6talandsregionen&fileSize=160270",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Huvudmannaskap för Studio Västsvensk Konservering – Bakgrund och historik",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4687614.PDF?fileName=Huvudmannaskap%20f%C3%B6r%20Studio%20V%C3%A4stsvensk%20Konservering%20%E2%80%93%20Bakgrund%20och%20historik&fileSize=120434",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Skrivelse - Fackligt underlag avseende SVK 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4688419.PDF?fileName=Skrivelse%20-%20Fackligt%20underlag%20avseende%20SVK%202026&fileSize=316793",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Följebrev - Fackligt underlag avseende Studio Västsvensk konservering (SVK) – begäran om omprövning av beslut från 2019",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4688420.PDF?fileName=F%C3%B6ljebrev%20-%20Fackligt%20underlag%20avseende%20Studio%20V%C3%A4stsvensk%20konservering%20(SVK)%20%E2%80%93%20beg%C3%A4ran%20om%20ompr%C3%B6vning%20av%20beslut%20fr%C3%A5n%202019&fileSize=45399",
+              "category": "Bilaga"
+            },
+            {
+              "title": "MBL 2026-11-11 Protokoll",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4737201.PDF?fileName=MBL%202026-11-11%20Protokoll&fileSize=154331",
+              "category": "Bilaga"
+            },
+            {
+              "title": "MBL 2026-11-13 Protokoll",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4737202.PDF?fileName=MBL%202026-11-13%20Protokoll&fileSize=152827",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Protokollsanteckning Saco- bilaga 1",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4737203.PDF?fileName=Protokollsanteckning%20Saco-%20bilaga%201&fileSize=47417",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "374428",
+          "title": "289 - Yttrande över motion av Lars Holmin (M) med flera om strategi för upphandling av sjukvård",
+          "documents": [
+            {
+              "title": "Yttrande över motion av Lars Holmin (M) med flera om strategi för upphandling av sjukvård",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4554428.PDF?fileName=Yttrande%20%C3%B6ver%20motion%20av%20Lars%20Holmin%20(M)%20med%20flera%20om%20strategi%20f%C3%B6r%20upphandling%20av%20sjukv%C3%A5rd&fileSize=125389",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Beslut från strategiska hälso- och sjukvårdsnämnden 2026-09-25 § 166 - Yttrande över motion av Lars Holmin (M) med flera om strategi för upphandling av sjukvård",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4687285.PDF?fileName=Beslut%20fr%C3%A5n%20strategiska%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mnden%202026-09-25%20%C2%A7%20166%20-%20Yttrande%20%C3%B6ver%20motion%20av%20Lars%20Holmin%20(M)%20med%20flera%20om%20strategi%20f%C3%B6r%20upphandling%20av%20sjukv%C3%A5rd&fileSize=118016",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Bilaga § 166 Yrkande (M,C,KD,L) Yttrande över motion av Lars Holmin (M) med flera om strategi för upphandling av sjukvård",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4687293.PDF?fileName=Bilaga%20%C2%A7%20166%20Yrkande%20(M%2CC%2CKD%2CL)%20Yttrande%20%C3%B6ver%20motion%20av%20Lars%20Holmin%20(M)%20med%20flera%20om%20strategi%20f%C3%B6r%20upphandling%20av%20sjukv%C3%A5rd&fileSize=191403",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Beslut från operativa hälso- och sjukvårdsnämnden 2026-09-23 § 332 - Yttrande över motion av Lars Holmin (M) med flera om strategi för upphandling av sjukvård",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4693236.PDF?fileName=Beslut%20fr%C3%A5n%20operativa%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mnden%202026-09-23%20%C2%A7%20332%20-%20Yttrande%20%C3%B6ver%20motion%20av%20Lars%20Holmin%20(M)%20med%20flera%20om%20strategi%20f%C3%B6r%20upphandling%20av%20sjukv%C3%A5rd&fileSize=115104",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Yrkande från M KD C L",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4693237.PDF?fileName=Yrkande%20fr%C3%A5n%20M%20KD%20C%20L&fileSize=183467",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Beslut från styrelsen för Sahlgrenska Universitetssjukhuset 2026-04-22 § 57 - Yttrande över motion av Lars Holmin (M) med flera om strategi för upphandling av sjukvård",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4519184.PDF?fileName=Beslut%20fr%C3%A5n%20styrelsen%20f%C3%B6r%20Sahlgrenska%20Universitetssjukhuset%202026-04-22%20%C2%A7%2057%20-%20Yttrande%20%C3%B6ver%20motion%20av%20Lars%20Holmin%20(M)%20med%20flera%20om%20strategi%20f%C3%B6r%20upphandling%20av%20sjukv%C3%A5rd&fileSize=118828",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Yrkande SVMP Ärende 7 - Yttrande över motion av Lars Holmin (M) med flera om strategi för upphandling av sjukvård",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4519186.PDF?fileName=Yrkande%20SVMP%20%C3%84rende%207%20-%20Yttrande%20%C3%B6ver%20motion%20av%20Lars%20Holmin%20(M)%20med%20flera%20om%20strategi%20f%C3%B6r%20upphandling%20av%20sjukv%C3%A5rd&fileSize=143555",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Motion av Lars Holmin (M) med flera om strategi för upphandling av sjukvård",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4291580.PDF?fileName=Motion%20av%20Lars%20Holmin%20(M)%20med%20flera%20om%20strategi%20f%C3%B6r%20upphandling%20av%20sjukv%C3%A5rd&fileSize=146284",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "374426",
+          "title": "290 - Yttrande över motion av Lars Holmin (M) med flera om att öppna för upphandling enligt Lag (2008:962) om valfrihetssystem (LOV) inom endoskopi",
+          "documents": [
+            {
+              "title": "Yttrande över motion av Lars Holmin (M) med flera om att öppna för upphandling enligt Lag (2008:962) om valfrihetssystem (LOV) inom endoskopi",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4349637.PDF?fileName=Yttrande%20%C3%B6ver%20motion%20av%20Lars%20Holmin%20(M)%20med%20flera%20om%20att%20%C3%B6ppna%20f%C3%B6r%20upphandling%20enligt%20Lag%20(2008%3A962)%20om%20valfrihetssystem%20(LOV)%20inom%20endoskopi&fileSize=135529",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Protokollsutdrag från strategiska hälso- och sjukvårdsnämndens sammanträde den 17 juni 2026, § 133",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4618553.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20strategiska%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mndens%20sammantr%C3%A4de%20den%2017%20juni%202026%2C%20%C2%A7%20133&fileSize=110337",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Protokollsutdrag från operativa hälso- och sjukvårdsnämndens sammanträde den 29 maj 2026, § 173",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4584849.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20operativa%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mndens%20sammantr%C3%A4de%20den%2029%20maj%202026%2C%20%C2%A7%20173&fileSize=106598",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Protokollsutdrag från styrelsen för Sjukhusen i västers sammanträde den 27 mars 2026, § 35",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4584859.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20styrelsen%20f%C3%B6r%20Sjukhusen%20i%20v%C3%A4sters%20sammantr%C3%A4de%20den%2027%20mars%202026%2C%20%C2%A7%2035&fileSize=104279",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Yrkande från (M, L) - styrelsen för Sjukhusen i väster",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4584861.PDF?fileName=Yrkande%20fr%C3%A5n%20(M%2C%20L)%20-%20styrelsen%20f%C3%B6r%20Sjukhusen%20i%20v%C3%A4ster&fileSize=92360",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Protokollsutdrag från styrelsen för Sahlgrenska Universitetssjukhusets sammanträde den 25 mars 2026, § 42",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4584852.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20styrelsen%20f%C3%B6r%20Sahlgrenska%20Universitetssjukhusets%20sammantr%C3%A4de%20den%2025%20mars%202026%2C%20%C2%A7%2042&fileSize=136958",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Yrkande från (M, KD, C, L) - Styrelsen för Sahlgrenska Universitetssjukhuset",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4584855.PDF?fileName=Yrkande%20fr%C3%A5n%20(M%2C%20KD%2C%20C%2C%20L)%20-%20Styrelsen%20f%C3%B6r%20Sahlgrenska%20Universitetssjukhuset&fileSize=87585",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Motion av Lars Holmin (M) med flera om att öppna för upphandling om valfrihetssystem inom endoskopi",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4270631.PDF?fileName=Motion%20av%20Lars%20Holmin%20(M)%20med%20flera%20om%20att%20%C3%B6ppna%20f%C3%B6r%20upphandling%20om%20valfrihetssystem%20inom%20endoskopi&fileSize=105400",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "374427",
+          "title": "291 - Yttrande över motion av Lars Holmin (M) med flera om att öppna för upphandling enligt Lag (2008:962) om valfrihetssystem (LOV) inom höft- och knäprotesoperationer",
+          "documents": [
+            {
+              "title": "Yttrande över motion av Lars Holmin (M) med flera om att öppna för upphandling enligt Lag (2008:962) om valfrihetssystem (LOV) inom höft- och knäprotesoperationer",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4349673.PDF?fileName=Yttrande%20%C3%B6ver%20motion%20av%20Lars%20Holmin%20(M)%20med%20flera%20om%20att%20%C3%B6ppna%20f%C3%B6r%20upphandling%20enligt%20Lag%20(2008%3A962)%20om%20valfrihetssystem%20(LOV)%20inom%20h%C3%B6ft-%20och%20kn%C3%A4protesoperationer&fileSize=137778",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Protokollsutdrag från strategiska hälso- och sjukvårdsnämndens sammanträde den 17 juni 2026, § 134",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4618841.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20strategiska%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mndens%20sammantr%C3%A4de%20den%2017%20juni%202026%2C%20%C2%A7%20134&fileSize=111144",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Protokollsutdrag från operativa hälso- och sjukvårdsnämndens sammanträde den 29 maj 2026, § 174",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4584870.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20operativa%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mndens%20sammantr%C3%A4de%20den%2029%20maj%202026%2C%20%C2%A7%20174&fileSize=105363",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Protokollsutdrag från styrelsen för Sahlgrenska Universitetssjukhusets sammanträde den 25 mars 2026, § 41",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4584876.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20styrelsen%20f%C3%B6r%20Sahlgrenska%20Universitetssjukhusets%20sammantr%C3%A4de%20den%2025%20mars%202026%2C%20%C2%A7%2041&fileSize=92346",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Yrkande från (M, KD, C, L) - Styrelsen för Sahlgrenska Universitetssjukhuset",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4584878.PDF?fileName=Yrkande%20fr%C3%A5n%20(M%2C%20KD%2C%20C%2C%20L)%20-%20Styrelsen%20f%C3%B6r%20Sahlgrenska%20Universitetssjukhuset&fileSize=88008",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Protokollsutdrag från styrelsen för Södra Älvsborgs Sjukhus sammanträde den 27 februari 2026, § 17",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4584888.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20styrelsen%20f%C3%B6r%20S%C3%B6dra%20%C3%84lvsborgs%20Sjukhus%20sammantr%C3%A4de%20den%2027%20februari%202026%2C%20%C2%A7%2017&fileSize=87549",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Yrkande från (M, KD, C, L) - Styrelsen för Södra Älvsborgs Sjukhus",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4584891.PDF?fileName=Yrkande%20fr%C3%A5n%20(M%2C%20KD%2C%20C%2C%20L)%20-%20Styrelsen%20f%C3%B6r%20S%C3%B6dra%20%C3%84lvsborgs%20Sjukhus&fileSize=115011",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Motion av Lars Holmin (M) med flera om att öppna för upphandling om valfrihetssystem inom höft- och knäprotesoperationer",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4270665.PDF?fileName=Motion%20av%20Lars%20Holmin%20(M)%20med%20flera%20om%20att%20%C3%B6ppna%20f%C3%B6r%20upphandling%20om%20valfrihetssystem%20inom%20h%C3%B6ft-%20och%20kn%C3%A4protesoperationer&fileSize=115593",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "370800",
+          "title": "292 - Yttrande över motion av David Sahlsten (KD) om att utreda möjligheten att etablera en blodcentral på Torp köpcentrum i Uddevalla",
+          "documents": [
+            {
+              "title": "Yttrande över motion av David Sahlsten (KD) om att utreda möjligheten att etablera en blodcentral på Torp köpcentrum i Uddevalla",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4445129.PDF?fileName=Yttrande%20%C3%B6ver%20motion%20av%20David%20Sahlsten%20(KD)%20om%20att%20utreda%20m%C3%B6jligheten%20att%20etablera%20en%20blodcentral%20p%C3%A5%20Torp%20k%C3%B6pcentrum%20i%20Uddevalla&fileSize=127780",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Beslut från strategiska hälso- och sjukvårdsnämnden 2026-09-25 § 168 - Yttrande över motion av David Sahlsten (KD) om att etablera en blodcentral på Torp köpcentrum i Uddevalla",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4687320.PDF?fileName=Beslut%20fr%C3%A5n%20strategiska%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mnden%202026-09-25%20%C2%A7%20168%20-%20Yttrande%20%C3%B6ver%20motion%20av%20David%20Sahlsten%20(KD)%20om%20att%20etablera%20en%20blodcentral%20p%C3%A5%20Torp%20k%C3%B6pcentrum%20i%20Uddevalla&fileSize=90360",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Beslut från styrelsen för Sahlgrenska Universitetssjukhuset 2026-05-29 § 72 - Yttrande över motion av David Sahlsten (KD) om att etablera en blodcentral på Torp köpcentrum i Uddevalla",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4563986.PDF?fileName=Beslut%20fr%C3%A5n%20styrelsen%20f%C3%B6r%20Sahlgrenska%20Universitetssjukhuset%202026-05-29%20%C2%A7%2072%20-%20Yttrande%20%C3%B6ver%20motion%20av%20David%20Sahlsten%20(KD)%20om%20att%20etablera%20en%20blodcentral%20p%C3%A5%20Torp%20k%C3%B6pcentrum%20i%20Uddevalla&fileSize=75268",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Beslut från delregional nämnd norra 2026-05-28 § 45 - Yttrande över motion av David Sahlsten (KD) om att etablera en blodcentral på Torp köpcentrum i Uddevalla",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4557153.PDF?fileName=Beslut%20fr%C3%A5n%20delregional%20n%C3%A4mnd%20norra%202026-05-28%20%C2%A7%2045%20-%20Yttrande%20%C3%B6ver%20motion%20av%20David%20Sahlsten%20(KD)%20om%20att%20etablera%20en%20blodcentral%20p%C3%A5%20Torp%20k%C3%B6pcentrum%20i%20Uddevalla&fileSize=87634",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Beslut från styrelsen för NU-sjukvården 2026-05-20§ 42 -  Yttrande över motion av David Sahlsten (KD) om att utreda möjligheten att etablera en blodcentral på torp köpcentrum i Uddevalla",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4547478.PDF?fileName=Beslut%20fr%C3%A5n%20styrelsen%20f%C3%B6r%20NU-sjukv%C3%A5rden%202026-05-20%C2%A7%2042%20-%20%20Yttrande%20%C3%B6ver%20motion%20av%20David%20Sahlsten%20(KD)%20om%20att%20utreda%20m%C3%B6jligheten%20att%20etablera%20en%20blodcentral%20p%C3%A5%20torp%20k%C3%B6pcentrum%20i%20Uddevalla&fileSize=98438",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Motion av David Sahlsten (KD) om att etablera en blodcentral på Torp köpcentrum i Uddevalla",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4415712.PDF?fileName=Motion%20av%20David%20Sahlsten%20(KD)%20om%20att%20etablera%20en%20blodcentral%20p%C3%A5%20Torp%20k%C3%B6pcentrum%20i%20Uddevalla&fileSize=116633",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "370804",
+          "title": "293 - Yttrande över motion av Conny Brännberg (KD) om att motverka antisemitism",
+          "documents": [
+            {
+              "title": "Yttrande över motion av Conny Brännberg (KD) om att motverka antisemitism",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4426136.PDF?fileName=Yttrande%20%C3%B6ver%20motion%20av%20Conny%20Br%C3%A4nnberg%20(KD)%20om%20att%20motverka%20antisemitism&fileSize=143633",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Motion av Conny Brännberg (KD) om att motverka antisemitism",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4415719.PDF?fileName=Motion%20av%20Conny%20Br%C3%A4nnberg%20(KD)%20om%20att%20motverka%20antisemitism&fileSize=195999",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Protokollsutdrag från Kulturnämndens sammanträde den 9 juni 2026, § 63",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4619663.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20Kulturn%C3%A4mndens%20sammantr%C3%A4de%20den%209%20juni%202026%2C%20%C2%A7%2063&fileSize=86862",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Protokollsutdrag från styrelsen för Regionhälsans sammanträde den 23 juni 2026, § 70",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4619664.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20styrelsen%20f%C3%B6r%20Regionh%C3%A4lsans%20sammantr%C3%A4de%20den%2023%20juni%202026%2C%20%C2%A7%2070&fileSize=73675",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Beslut från delregional nämnd Göteborg 2026-09-24 § 54 - Yttrande över remiss gällande motion av Conny\nBrännberg (KD) om att motverka antisemitism",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4682916.PDF?fileName=Beslut%20fr%C3%A5n%20delregional%20n%C3%A4mnd%20G%C3%B6teborg%202026-09-24%20%C2%A7%2054%20-%20Yttrande%20%C3%B6ver%20remiss%20g%C3%A4llande%20motion%20av%20Conny%0ABr%C3%A4nnberg%20(KD)%20om%20att%20motverka%20antisemitism&fileSize=75798",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Bilaga § 54 Protokollsanteckning SD",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4682918.PDF?fileName=Bilaga%20%C2%A7%2054%20Protokollsanteckning%20SD&fileSize=146283",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "370801",
+          "title": "294 - Yttrande över motion av Tomas Brandberg (SD) med flera om att avsluta alla verksamheter som direkt eller indirekt syftar till att öka produktionen av vind- och solkraft",
+          "documents": [
+            {
+              "title": "Yttrande över motion av Tomas Brandberg (SD) med flera om att avsluta alla verksamheter som direkt eller indirekt syftar till att öka produktionen av vind- och solkraft",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4444612.PDF?fileName=Yttrande%20%C3%B6ver%20motion%20av%20Tomas%20Brandberg%20(SD)%20med%20flera%20om%20att%20avsluta%20alla%20verksamheter%20som%20direkt%20eller%20indirekt%20syftar%20till%20att%20%C3%B6ka%20produktionen%20av%20vind-%20och%20solkraft&fileSize=126254",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Beslut från styrelsen för fastighet, stöd och service 2026-06-12 § 85 - Yttrande över Motion av Tomas Brandberg (SD) med flera om att avsluta alla verksamheter som direkt eller indirekt syftar till att öka produktionen av vind- och solkraft",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4578104.PDF?fileName=Beslut%20fr%C3%A5n%20styrelsen%20f%C3%B6r%20fastighet%2C%20st%C3%B6d%20och%20service%202026-06-12%20%C2%A7%2085%20-%20Yttrande%20%C3%B6ver%20Motion%20av%20Tomas%20Brandberg%20(SD)%20med%20flera%20om%20att%20avsluta%20alla%20verksamheter%20som%20direkt%20eller%20indirekt%20syftar%20till%20att%20%C3%B6ka%20produktionen%20av%20vind-%20och%20solkraft&fileSize=77547",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Protokollsutdrag från miljö- och regionutvecklingsnämndens sammanträde den 28 maj 2026 - Yttrande över motion av Tomas Brandberg",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4570655.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20milj%C3%B6-%20och%20regionutvecklingsn%C3%A4mndens%20sammantr%C3%A4de%20den%2028%20maj%202026%20-%20Yttrande%20%C3%B6ver%20motion%20av%20Tomas%20Brandberg&fileSize=84810",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Bilaga § 90 - Yrkande SD",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4570656.PDF?fileName=Bilaga%20%C2%A7%2090%20-%20Yrkande%20SD&fileSize=156051",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Motion av Tomas Brandberg (SD) om att avsluta projekt inom vind- och solkraft",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4415724.PDF?fileName=Motion%20av%20Tomas%20Brandberg%20(SD)%20om%20att%20avsluta%20projekt%20inom%20vind-%20och%20solkraft&fileSize=137299",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "370802",
+          "title": "295 - Yttrande över motion av Maria Lindgren (SD) med flera om mottagning för postinfektiösa sjukdomar så som ME/CFS och postcovid",
+          "documents": [
+            {
+              "title": "Yttrande över motion av Maria Lindgren (SD) med flera om mottagning för postinfektiösa sjukdomar så som ME/CFS och postcovid",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4445152.PDF?fileName=Yttrande%20%C3%B6ver%20motion%20av%20Maria%20Lindgren%20(SD)%20med%20flera%20om%20mottagning%20f%C3%B6r%20postinfekti%C3%B6sa%20sjukdomar%20s%C3%A5%20som%20ME%2FCFS%20och%20postcovid&fileSize=125965",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Beslut från operativa hälso- och sjukvårdsnämnden 2026-06-17 § 231 - Yttrande över motion av Maria Lindgren (SD) med flera om mottagning för postinfektiösa sjukdomar så som ME/CFS och postcovid",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4601232.PDF?fileName=Beslut%20fr%C3%A5n%20operativa%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mnden%202026-06-17%20%C2%A7%20231%20-%20Yttrande%20%C3%B6ver%20motion%20av%20Maria%20Lindgren%20(SD)%20med%20flera%20om%20mottagning%20f%C3%B6r%20postinfekti%C3%B6sa%20sjukdomar%20s%C3%A5%20som%20ME%2FCFS%20och%20postcovid&fileSize=81474",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Protokollsutdrag från strategiska hälso- och sjukvårdsnämndens sammanträde den 17 juni 2026 - Yttrande över motion av Maria Lind",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4596588.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20strategiska%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mndens%20sammantr%C3%A4de%20den%2017%20juni%202026%20-%20Yttrande%20%C3%B6ver%20motion%20av%20Maria%20Lind&fileSize=97990",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Beslut från styrelsen för Sahlgrenska Universitetssjukhuset 2026-05-29 § 71 - Yttrande över motion av Maria Lindgren (SD) med flera om mottagning för postinfektiösa sjukdomar så som ME/CFS och postcovid",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4563922.PDF?fileName=Beslut%20fr%C3%A5n%20styrelsen%20f%C3%B6r%20Sahlgrenska%20Universitetssjukhuset%202026-05-29%20%C2%A7%2071%20-%20Yttrande%20%C3%B6ver%20motion%20av%20Maria%20Lindgren%20(SD)%20med%20flera%20om%20mottagning%20f%C3%B6r%20postinfekti%C3%B6sa%20sjukdomar%20s%C3%A5%20som%20ME%2FCFS%20och%20postcovid&fileSize=88647",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Motion av Maria Lindgren (SD) om mottagning för postinfektiösa sjukdomar så som ME-CFS och postcovid",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4415734.PDF?fileName=Motion%20av%20Maria%20Lindgren%20(SD)%20om%20mottagning%20f%C3%B6r%20postinfekti%C3%B6sa%20sjukdomar%20s%C3%A5%20som%20ME-CFS%20och%20postcovid&fileSize=173438",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "370803",
+          "title": "296 - Yttrande över motion av Elin Härling (SD) med flera om krav på ökat ansvar och tillförlitlighet i Västtrafiks trafikförsörjning i landsbygdskommuner",
+          "documents": [
+            {
+              "title": "Yttrande över motion av Elin Härling (SD) med flera om krav på ökat ansvar och tillförlitlighet i Västtrafiks trafikförsörjning i landsbygdskommuner",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4576211.PDF?fileName=Yttrande%20%C3%B6ver%20motion%20av%20Elin%20H%C3%A4rling%20(SD)%20med%20flera%20om%20krav%20p%C3%A5%20%C3%B6kat%20ansvar%20och%20tillf%C3%B6rlitlighet%20i%20V%C3%A4sttrafiks%20trafikf%C3%B6rs%C3%B6rjning%20i%20landsbygdskommuner&fileSize=119724",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Beslut nr 9 från Styrelsen för Västtrafik AB",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4626116.PDF?fileName=Beslut%20nr%209%20fr%C3%A5n%20Styrelsen%20f%C3%B6r%20V%C3%A4sttrafik%20AB&fileSize=352270",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Beslut från Styrelsen för Västtrafik AB 2026-06-12 - Yttrande över motion av Elin Härling (SD) med flera om krav på ökat ansvar och tillförlitlighet i Västtrafiks trafikförsörjning i landsbygdskommuner",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4575634.PDF?fileName=Beslut%20fr%C3%A5n%20Styrelsen%20f%C3%B6r%20V%C3%A4sttrafik%20AB%202026-06-12%20-%20Yttrande%20%C3%B6ver%20motion%20av%20Elin%20H%C3%A4rling%20(SD)%20med%20flera%20om%20krav%20p%C3%A5%20%C3%B6kat%20ansvar%20och%20tillf%C3%B6rlitlighet%20i%20V%C3%A4sttrafiks%20trafikf%C3%B6rs%C3%B6rjning%20i%20landsbygdskommuner&fileSize=475822",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Beslut från infrastruktur- och kollektivtrafiknämnden 2026-05-22 § 56 - Yttrande över motion av Elin Härling (SD) med flera om krav på att ökat ansvar och tillförliglighet i Västtrafiks trafiksörjning i landsbygdskommuner",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4552190.PDF?fileName=Beslut%20fr%C3%A5n%20infrastruktur-%20och%20kollektivtrafikn%C3%A4mnden%202026-05-22%20%C2%A7%2056%20-%20Yttrande%20%C3%B6ver%20motion%20av%20Elin%20H%C3%A4rling%20(SD)%20med%20flera%20om%20krav%20p%C3%A5%20att%20%C3%B6kat%20ansvar%20och%20tillf%C3%B6rliglighet%20i%20V%C3%A4sttrafiks%20trafiks%C3%B6rjning%20i%20landsbygdskommuner&fileSize=99217",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Motion av Elin Härling (SD) om krav på ökat ansvar och tillförlitlighet i Västtrafiks trafikförsörjning i landsbygdskommuner",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4415754.PDF?fileName=Motion%20av%20Elin%20H%C3%A4rling%20(SD)%20om%20krav%20p%C3%A5%20%C3%B6kat%20ansvar%20och%20tillf%C3%B6rlitlighet%20i%20V%C3%A4sttrafiks%20trafikf%C3%B6rs%C3%B6rjning%20i%20landsbygdskommuner&fileSize=194590",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375061",
+          "title": "297 - Regionstyrelsens detaljbudget 2027",
+          "documents": [
+            {
+              "title": "Regionstyrelsens detaljbudget 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4748054.PDF?fileName=Regionstyrelsens%20detaljbudget%202027&fileSize=112954",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Detaljbudget 2027 och utblick 2028-2029",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4759305.PDF?fileName=Detaljbudget%202027%20och%20utblick%202028-2029&fileSize=539890",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Bilaga 1. Hållbarhetsutskottets fördelning av budgetmedel 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4757101.PDF?fileName=Bilaga%201.%20H%C3%A5llbarhetsutskottets%20f%C3%B6rdelning%20av%20budgetmedel%202027&fileSize=202977",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Bilaga 2 - Personalpolitiska anslaget 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4757102.PDF?fileName=Bilaga%202%20-%20Personalpolitiska%20anslaget%202027&fileSize=211243",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Bilaga 3. Fördelning statlig ersättning inom säkerhet och civil beredskap",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4757103.PDF?fileName=Bilaga%203.%20F%C3%B6rdelning%20statlig%20ers%C3%A4ttning%20inom%20s%C3%A4kerhet%20och%20civil%20beredskap&fileSize=28166",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Bilaga 4. Fördelning av statsbidrag till förvaltningar och bolag för grunduppdrag inom civil beredskap",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4757104.PDF?fileName=Bilaga%204.%20F%C3%B6rdelning%20av%20statsbidrag%20till%20f%C3%B6rvaltningar%20och%20bolag%20f%C3%B6r%20grunduppdrag%20inom%20civil%20beredskap&fileSize=43497",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "373837",
+          "title": "298 - Fullmakt att företräda Västra Götalandsregionen inför domstol och andra myndigheter 2027",
+          "documents": [
+            {
+              "title": "Fullmakt att företräda Västra Götalandsregionen inför domstol och andra myndigheter 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4701792.PDF?fileName=Fullmakt%20att%20f%C3%B6retr%C3%A4da%20V%C3%A4stra%20G%C3%B6talandsregionen%20inf%C3%B6r%20domstol%20och%20andra%20myndigheter%202027&fileSize=101654",
+              "category": "Tjänsteutlåtande"
+            }
+          ]
+        },
+        {
+          "agendaId": "373838",
+          "title": "299 - Dispens från dygnsviloregler 2027 ambulanshelikoptern",
+          "documents": [
+            {
+              "title": "Dispens från dygnsviloregler 2027 ambulanshelikoptern",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4704974.PDF?fileName=Dispens%20fr%C3%A5n%20dygnsviloregler%202027%20ambulanshelikoptern&fileSize=132281",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Dispensansökan Ambulanshelikoptern 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4720083.PDF?fileName=Dispensans%C3%B6kan%20Ambulanshelikoptern%202027&fileSize=146544",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375051",
+          "title": "300 - Redovisning av regionstyrelsens uppdrag till utskott och regiondirektör",
+          "documents": [
+            {
+              "title": "Redovisning av regionstyrelsens uppdrag till utskott och regiondirektör",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4747392.PDF?fileName=Redovisning%20av%20regionstyrelsens%20uppdrag%20till%20utskott%20och%20regiondirekt%C3%B6r&fileSize=124792",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "avslutade uppdrag december 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4754456.PDF?fileName=avslutade%20uppdrag%20december%202026&fileSize=201036",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Nya uppdrag december 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4754457.PDF?fileName=Nya%20uppdrag%20december%202026&fileSize=203962",
+              "category": "Bilaga"
+            },
+            {
+              "title": "pågående uppdrag december 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4754458.PDF?fileName=p%C3%A5g%C3%A5ende%20uppdrag%20december%202026&fileSize=222886",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375052",
+          "title": "301 - Uppgiftsbeskrivningar för regionstyrelsens utskott och beredningar",
+          "documents": [
+            {
+              "title": "Uppgiftsbeskrivningar för regionstyrelsens utskott och beredningar",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4748272.PDF?fileName=Uppgiftsbeskrivningar%20f%C3%B6r%20regionstyrelsens%20utskott%20och%20beredningar&fileSize=118013",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Uppgiftsbeskrivning BHU - under arbete",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753253.PDF?fileName=Uppgiftsbeskrivning%20BHU%20-%20under%20arbete&fileSize=161100",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Uppgiftsbeskrivning digitaliseringsutskottet till RS  - med spåra ändringar",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4763530.PDF?fileName=Uppgiftsbeskrivning%20digitaliseringsutskottet%20till%20RS%20%20-%20med%20sp%C3%A5ra%20%C3%A4ndringar&fileSize=120942",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Uppgiftsbeskrivning ägarutskottet till RS - med spåra ändringar",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4763531.PDF?fileName=Uppgiftsbeskrivning%20%C3%A4garutskottet%20till%20RS%20-%20med%20sp%C3%A5ra%20%C3%A4ndringar&fileSize=185719",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Uppgiftsbeskrivning beredningen för mänskliga rättigheter till RS - med spåra ändringar",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4763532.PDF?fileName=Uppgiftsbeskrivning%20beredningen%20f%C3%B6r%20m%C3%A4nskliga%20r%C3%A4ttigheter%20till%20RS%20-%20med%20sp%C3%A5ra%20%C3%A4ndringar&fileSize=128582",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Uppgiftsbeskrivning hållbarhetsutskottet till RS - med spåra ändringar",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4763533.PDF?fileName=Uppgiftsbeskrivning%20h%C3%A5llbarhetsutskottet%20till%20RS%20-%20med%20sp%C3%A5ra%20%C3%A4ndringar&fileSize=123431",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Uppgiftsbeskrivning personalutskottet - med spåra ändringar",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4763534.PDF?fileName=Uppgiftsbeskrivning%20personalutskottet%20-%20med%20sp%C3%A5ra%20%C3%A4ndringar&fileSize=152880",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "373830",
+          "title": "302 - Nästa steg för minskad internhandel i Västra Götalandsregionen",
+          "documents": [
+            {
+              "title": "Nästa steg för minskad internhandel i Västra Götalandsregionen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4646740.PDF?fileName=N%C3%A4sta%20steg%20f%C3%B6r%20minskad%20internhandel%20i%20V%C3%A4stra%20G%C3%B6talandsregionen&fileSize=228645",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Bilaga 1 - uppskattade växlingar av regionbidrag per nämnd och styrelse",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4668914.PDF?fileName=Bilaga%201%20-%20uppskattade%20v%C3%A4xlingar%20av%20regionbidrag%20per%20n%C3%A4mnd%20och%20styrelse&fileSize=164023",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "371382",
+          "title": "303 - Göteborgs botaniska trädgård i Västra Götalandsregionens varumärkesarkitektur",
+          "documents": [
+            {
+              "title": "Göteborgs botaniska trädgård i Västra Götalandsregionens varumärkesarkitektur",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4642018.PDF?fileName=G%C3%B6teborgs%20botaniska%20tr%C3%A4dg%C3%A5rd%20i%20V%C3%A4stra%20G%C3%B6talandsregionens%20varum%C3%A4rkesarkitektur&fileSize=121164",
+              "category": "Tjänsteutlåtande"
+            }
+          ]
+        },
+        {
+          "agendaId": "373825",
+          "title": "304 - Genomförandebeslut - Hållplatstak Korsvägen",
+          "documents": [
+            {
+              "title": "Genomförandebeslut hållplatstak Korsvägen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4703256.PDF?fileName=Genomf%C3%B6randebeslut%20h%C3%A5llplatstak%20Korsv%C3%A4gen&fileSize=187199",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "HPL Korsvägen Programhandling",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4496590.PDF?fileName=HPL%20Korsv%C3%A4gen%20Programhandling&fileSize=7785167",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Beslut från Styrelsen för Västtrafik AB 2026-04-29 - Nybyggnation hållplatstak Korsvägen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4519044.PDF?fileName=Beslut%20fr%C3%A5n%20Styrelsen%20f%C3%B6r%20V%C3%A4sttrafik%20AB%202026-04-29%20-%20Nybyggnation%20h%C3%A5llplatstak%20Korsv%C3%A4gen&fileSize=188831",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Protokollsutdrag från styrelsen för fastighet, stöd och services sammanträde den 17 april 2026 - Västtrafik Nybyggnation hållpla",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4496587.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20styrelsen%20f%C3%B6r%20fastighet%2C%20st%C3%B6d%20och%20services%20sammantr%C3%A4de%20den%2017%20april%202026%20-%20V%C3%A4sttrafik%20Nybyggnation%20h%C3%A5llpla&fileSize=85631",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "373836",
+          "title": "305 - Genomförandebeslut - ombyggnad infektionsklinik, Skaraborgs sjukhus Skövde hus 04, 06 och 24,\nprojektnummer 21233",
+          "documents": [
+            {
+              "title": "Genomförandebeslut - ombyggnad infektionsklinik, Skaraborgs sjukhus Skövde hus 04, 06 och 24, projektnummer 21233",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4703251.PDF?fileName=Genomf%C3%B6randebeslut%20-%20ombyggnad%20infektionsklinik%2C%20Skaraborgs%20sjukhus%20Sk%C3%B6vde%20hus%2004%2C%2006%20och%2024%2C%20projektnummer%2021233&fileSize=210907",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Systemrapport - Ombyggnad infektionsklinik, Skaraborgs sjukhus Skövde, projektnummer 21233",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4692344.PDF?fileName=Systemrapport%20-%20Ombyggnad%20infektionsklinik%2C%20Skaraborgs%20sjukhus%20Sk%C3%B6vde%2C%20projektnummer%2021233&fileSize=8427673",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Beslut från Styrelsen för fastighet, stöd och service 2026-10-27 § 126 - Ombyggnad infektionsklinik, Skaraborgs sjukhus Skövde hus 04, 06 och 24, projektnummer 21233",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4724010.PDF?fileName=Beslut%20fr%C3%A5n%20Styrelsen%20f%C3%B6r%20fastighet%2C%20st%C3%B6d%20och%20service%202026-10-27%20%C2%A7%20126%20-%20Ombyggnad%20infektionsklinik%2C%20Skaraborgs%20sjukhus%20Sk%C3%B6vde%20hus%2004%2C%2006%20och%2024%2C%20projektnummer%2021233&fileSize=98150",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Protokollsutdrag från styrelsen för Skaraborgs Sjukhus sammanträde den 30 oktober 2026 - Systemrapport ombyggnad infektionsklini",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4727425.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20styrelsen%20f%C3%B6r%20Skaraborgs%20Sjukhus%20sammantr%C3%A4de%20den%2030%20oktober%202026%20-%20Systemrapport%20ombyggnad%20infektionsklini&fileSize=117610",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "373839",
+          "title": "306 - Genomförandebeslut - uppgradering av ombordsystemet\nERTMS på tåg",
+          "documents": [
+            {
+              "title": "Genomförandebelsut - uppgradering av ombordsystemet ERTMS på tåg",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4707217.PDF?fileName=Genomf%C3%B6randebelsut%20-%20uppgradering%20av%20ombordsystemet%20ERTMS%20p%C3%A5%20t%C3%A5g&fileSize=123864",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "NR 12.2_bilaga Coradia X61 ERTMS baseline 3.4_KLAR",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4707452.PDF?fileName=NR%2012.2_bilaga%20Coradia%20X61%20ERTMS%20baseline%203.4_KLAR&fileSize=210967",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Beslut från Västtrafik 2026-10-23 - Uppgradering av ERTMS-ombordsystem på Coradia X61",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4714342.PDF?fileName=Beslut%20fr%C3%A5n%20V%C3%A4sttrafik%202026-10-23%20-%20Uppgradering%20av%20ERTMS-ombordsystem%20p%C3%A5%20Coradia%20X61&fileSize=212280",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "370813",
+          "title": "307 - Skyddad: OSL 18 kap 8 § Säkerhets- eller bevakningsåtgärd",
+          "documents": [
+            {
+              "title": "Bemyndiganden och fullmakter avseende finansverksamheten och moderförvaltningen samt Västra Götalandsregionens anknutna stiftelser 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4700996.PDF?fileName=Bemyndiganden%20och%20fullmakter%20avseende%20finansverksamheten%20och%20moderf%C3%B6rvaltningen%20samt%20V%C3%A4stra%20G%C3%B6talandsregionens%20anknutna%20stiftelser%202027&fileSize=189440",
+              "category": "Tjänsteutlåtande"
+            }
+          ]
+        },
+        {
+          "agendaId": "373831",
+          "title": "308 - Bemyndiganden och fullmakter avseende finansverksamheten och moderförvaltningen samt Västra Götalandsregionens anknutna stiftelser 2027",
+          "documents": [
+            {
+              "title": "Iakttagelse från beredningen för mänskliga rättigheters samråd nationella minoriteter om utökat stöd till romer",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4519908.PDF?fileName=Iakttagelse%20fr%C3%A5n%20beredningen%20f%C3%B6r%20m%C3%A4nskliga%20r%C3%A4ttigheters%20samr%C3%A5d%20nationella%20minoriteter%20om%20ut%C3%B6kat%20st%C3%B6d%20till%20romer&fileSize=131591",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Mötesanteckningar samråd nationella minoriteter 260126",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4422546.PDF?fileName=M%C3%B6tesanteckningar%20samr%C3%A5d%20nationella%20minoriteter%20260126&fileSize=9008365",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Mötesanteckningar samråd nationella minoriteter 260330 (2)",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4535523.PDF?fileName=M%C3%B6tesanteckningar%20samr%C3%A5d%20nationella%20minoriteter%20260330%20(2)&fileSize=838399",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "370812",
+          "title": "309 - Iakttagelse från beredningen för mänskliga rättigheters samråd nationella minoriteter om utökat stöd till romer",
+          "documents": [
+            {
+              "title": "Systemisk mastocytos som nationell högspecialiserad vård",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4648409.PDF?fileName=Systemisk%20mastocytos%20som%20nationell%20h%C3%B6gspecialiserad%20v%C3%A5rd&fileSize=176233",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Regional konsekvensbeskrivning NHV Systemisk mastocytos",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4683005.PDF?fileName=Regional%20konsekvensbeskrivning%20NHV%20Systemisk%20mastocytos&fileSize=594118",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Protokollsutdrag från strategiska hälso- och sjukvårdsnämndens sammanträde den 4 november 2026 - Systemisk mastocytos som nation",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4734870.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20strategiska%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mndens%20sammantr%C3%A4de%20den%204%20november%202026%20-%20Systemisk%20mastocytos%20som%20nation&fileSize=117316",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Beslut från styrelsen för Sahlgrenska Universitetssjukhuset 2026-10-23 § 140 Yttrande om att inte ansöka om att få bedriva nationell högspecialiserad vård beträffande Mastocytos",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4735229.PDF?fileName=Beslut%20fr%C3%A5n%20styrelsen%20f%C3%B6r%20Sahlgrenska%20Universitetssjukhuset%202026-10-23%20%C2%A7%20140%20Yttrande%20om%20att%20inte%20ans%C3%B6ka%20om%20att%20f%C3%A5%20bedriva%20nationell%20h%C3%B6gspecialiserad%20v%C3%A5rd%20betr%C3%A4ffande%20Mastocytos&fileSize=100294",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "374991",
+          "title": "310 - Systemisk mastocytos som nationell högspecialiserad vård",
+          "documents": [
+            {
+              "title": "Ändrat sammanträdesdatum för regionstyrelsen mars 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4744781.PDF?fileName=%C3%84ndrat%20sammantr%C3%A4desdatum%20f%C3%B6r%20regionstyrelsen%20mars%202027&fileSize=96723",
+              "category": "Tjänsteutlåtande"
+            }
+          ]
+        },
+        {
+          "agendaId": "374431",
+          "title": "311 - Ändrat sammanträdesdatum för regionstyrelsen mars 2027",
+          "documents": [
+            {
+              "title": "Protokollsutdrag regionstyrelsen 2026-11-10 - § 282 HPV-vaccination på arbetstid för manliga medarbetare 18-26 år i Västra Götalandsregionen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4737063.PDF?fileName=Protokollsutdrag%20regionstyrelsen%202026-11-10%20-%20%C2%A7%20282%20HPV-vaccination%20p%C3%A5%20arbetstid%20f%C3%B6r%20manliga%20medarbetare%2018-26%20%C3%A5r%20i%20V%C3%A4stra%20G%C3%B6talandsregionen&fileSize=87734",
+              "category": "Protokollsutdrag"
+            }
+          ]
+        },
+        {
+          "agendaId": "373833",
+          "title": "312 - HPV-vaccination på arbetstid för manliga medarbetare 18-26 år i Västra Götalandsregionen",
+          "documents": [
+            {
+              "title": "Yttrande över remiss Identifiering av barn i behov av stöd för att utveckla sina färdigheter i svenska språket (Ds 2026:17)",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4670311.PDF?fileName=Yttrande%20%C3%B6ver%20remiss%20Identifiering%20av%20barn%20i%20behov%20av%20st%C3%B6d%20f%C3%B6r%20att%20utveckla%20sina%20f%C3%A4rdigheter%20i%20svenska%20spr%C3%A5ket%20(Ds%202026%3A17)&fileSize=117527",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Identifiering av barn i behov av stöd för att utveckla sina färdigheter i svenska språket (Ds 2026:17)",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4670509.PDF?fileName=Identifiering%20av%20barn%20i%20behov%20av%20st%C3%B6d%20f%C3%B6r%20att%20utveckla%20sina%20f%C3%A4rdigheter%20i%20svenska%20spr%C3%A5ket%20(Ds%202026%3A17)&fileSize=143286",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "373835",
+          "title": "313 - Yttrande över remiss Identifiering av barn i behov av stöd för att utveckla sina färdigheter i svenska språket (Ds 2026:17)",
+          "documents": [
+            {
+              "title": "Val av representanter till regionstyrelsens arbete med intern kontroll 2027-2030",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4673969.PDF?fileName=Val%20av%20representanter%20till%20regionstyrelsens%20arbete%20med%20intern%20kontroll%202027-2030&fileSize=126330",
+              "category": "Tjänsteutlåtande"
+            }
+          ]
+        },
+        {
+          "agendaId": "375050",
+          "title": "314 - Val av representanter till regionstyrelsens arbete med intern kontroll 2027-2030",
+          "documents": [
+            {
+              "title": "Val av ledamöter till beredningen för hållbar utveckling",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4747402.PDF?fileName=Val%20av%20ledam%C3%B6ter%20till%20beredningen%20f%C3%B6r%20h%C3%A5llbar%20utveckling&fileSize=118133",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Protokollsutdrag från regionstyrelsens sammanträde den 13 december 2022 - Val av ledamöter och ersättare till regionstyrelsens beredningar",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/3240338.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20regionstyrelsens%20sammantr%C3%A4de%20den%2013%20december%202022%20-%20Val%20av%20ledam%C3%B6ter%20och%20ers%C3%A4ttare%20till%20regionstyrelsens%20beredningar&fileSize=198637",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375049",
+          "title": "315 - Val av ledamöter till beredningen för hållbar utveckling",
+          "documents": [
+            {
+              "title": "Fyllnadsval av ledamot och ersättare till beredningen för\r\nmänskliga rättigheter",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4749250.PDF?fileName=Fyllnadsval%20av%20ledamot%20och%20ers%C3%A4ttare%20till%20beredningen%20f%C3%B6r%0D%0Am%C3%A4nskliga%20r%C3%A4ttigheter&fileSize=104934",
+              "category": "Tjänsteutlåtande"
+            }
+          ]
+        },
+        {
+          "agendaId": "375520",
+          "title": "316 - Fyllnadsval av ledamot och ersättare till beredningen för\nmänskliga rättigheter",
+          "documents": [
+            {
+              "title": "Tillförordnad ansvarig tjänsteperson för regionstyrelsens \nberedning för mänskliga rättigheter under perioden 2026-10-26 till och med 2026-12-31",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4715888.PDF?fileName=Tillf%C3%B6rordnad%20ansvarig%20tj%C3%A4nsteperson%20f%C3%B6r%20regionstyrelsens%20%0Aberedning%20f%C3%B6r%20m%C3%A4nskliga%20r%C3%A4ttigheter%20under%20perioden%202026-10-26%20till%20och%20med%202026-12-31&fileSize=104017",
+              "category": "Delegeringsbeslut"
+            }
+          ]
+        },
+        {
+          "agendaId": "375521",
+          "title": "Tillförordnad ansvarig tjänsteperson för regionstyrelsens \nberedning för mänskliga rättigheter under perioden 2026-10-26 till och med 2027-08-31",
+          "documents": [
+            {
+              "title": "Ansvarig tjänsteperson för delregional nämnd norra 2026-12-10 till och med 2027-03-09",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4759035.PDF?fileName=Ansvarig%20tj%C3%A4nsteperson%20f%C3%B6r%20delregional%20n%C3%A4mnd%20norra%202026-12-10%20till%20och%20med%202027-03-09&fileSize=104718",
+              "category": "Delegeringsbeslut"
+            }
+          ]
+        },
+        {
+          "agendaId": "375525",
+          "title": "Ansvarig tjänsteperson för delregional nämnd norra 2026-12-10 till och med 2027-03-09",
+          "documents": [
+            {
+              "title": "Beslut om säkerhetsskyddschef - 2026-11-26",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4751483.PDF?fileName=Beslut%20om%20s%C3%A4kerhetsskyddschef%20-%202026-11-26&fileSize=105237",
+              "category": "Delegeringsbeslut"
+            }
+          ]
+        },
+        {
+          "agendaId": "375526",
+          "title": "Beslut om säkerhetsskyddschef - 2026-12-01",
+          "documents": [
+            {
+              "title": "Arkivbeskrivning och beskrivning av allmänna handlingar Smittskydd Västra Götaland",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4758731.PDF?fileName=Arkivbeskrivning%20och%20beskrivning%20av%20allm%C3%A4nna%20handlingar%20Smittskydd%20V%C3%A4stra%20G%C3%B6taland&fileSize=102239",
+              "category": "Delegeringsbeslut"
+            },
+            {
+              "title": "Arkivbeskrivning och beskrivning av allmänna handlingar Smittskydd Västra Götaland",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4758730.PDF?fileName=Arkivbeskrivning%20och%20beskrivning%20av%20allm%C3%A4nna%20handlingar%20Smittskydd%20V%C3%A4stra%20G%C3%B6taland&fileSize=275554",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375527",
+          "title": "Arkivbeskrivning och beskrivning av allmänna handlingar Smittskydd Västra Götaland",
+          "documents": [
+            {
+              "title": "Beslut om avtal för Filspari",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4743854.PDF?fileName=Beslut%20om%20avtal%20f%C3%B6r%20Filspari&fileSize=100021",
+              "category": "Delegeringsbeslut"
+            }
+          ]
+        },
+        {
+          "agendaId": "375533",
+          "title": "Beslut om avtal för Filspari",
+          "documents": [
+            {
+              "title": "Beslut om avtal för Nemluvio",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4743892.PDF?fileName=Beslut%20om%20avtal%20f%C3%B6r%20Nemluvio&fileSize=100104",
+              "category": "Delegeringsbeslut"
+            }
+          ]
+        },
+        {
+          "agendaId": "375528",
+          "title": "Beslut om avtal för Nemluvio",
+          "documents": [
+            {
+              "title": "Beslut om avslag på begäran om utlämnande av allmän handling – Advania Sverige AB",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4727327.PDF?fileName=Beslut%20om%20avslag%20p%C3%A5%20beg%C3%A4ran%20om%20utl%C3%A4mnande%20av%20allm%C3%A4n%20handling%20%E2%80%93%20Advania%20Sverige%20AB&fileSize=154790",
+              "category": "Delegeringsbeslut"
+            }
+          ]
+        },
+        {
+          "agendaId": "375534",
+          "title": "Beslut om avslag på begäran om utlämnande av allmän handling – Advania Sverige AB",
+          "documents": [
+            {
+              "title": "Avslag på begäran om utfående av allmän handling",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4714802.PDF?fileName=Avslag%20p%C3%A5%20beg%C3%A4ran%20om%20utf%C3%A5ende%20av%20allm%C3%A4n%20handling&fileSize=151130",
+              "category": "Delegeringsbeslut"
+            }
+          ]
+        },
+        {
+          "agendaId": "375530",
+          "title": "Skyddad",
+          "documents": [
+            {
+              "title": "Beslut om avslag på begäran om utlämnande av allmän handling",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4714881.PDF?fileName=Beslut%20om%20avslag%20p%C3%A5%20beg%C3%A4ran%20om%20utl%C3%A4mnande%20av%20allm%C3%A4n%20handling&fileSize=178131",
+              "category": "Delegeringsbeslut"
+            }
+          ]
+        },
+        {
+          "agendaId": "375531",
+          "title": "Avslag på begäran om utfående av allmän handling",
+          "documents": [
+            {
+              "title": "Genomförandebeslut Ombyggnation av Stora Änggården, Göteborgs Botaniska Trädgård",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4709982.PDF?fileName=Genomf%C3%B6randebeslut%20Ombyggnation%20av%20Stora%20%C3%84ngg%C3%A5rden%2C%20G%C3%B6teborgs%20Botaniska%20Tr%C3%A4dg%C3%A5rd&fileSize=172437",
+              "category": "Delegeringsbeslut"
+            },
+            {
+              "title": "Genomförandeplanering Mindre ägarstyrda fastighetsinvesteringar",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4059697.PDF?fileName=Genomf%C3%B6randeplanering%20Mindre%20%C3%A4garstyrda%20fastighetsinvesteringar&fileSize=145687",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Beslut från styrelsen för fastighet, stöd och service 2026-09-25 § 111 - Program- och Systemrapport, Botaniska\nträdgården 5754, Ombyggnation Stora Änggården, Projektnummer 11385",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4693705.PDF?fileName=Beslut%20fr%C3%A5n%20styrelsen%20f%C3%B6r%20fastighet%2C%20st%C3%B6d%20och%20service%202026-09-25%20%C2%A7%20111%20-%20Program-%20och%20Systemrapport%2C%20Botaniska%0Atr%C3%A4dg%C3%A5rden%205754%2C%20Ombyggnation%20Stora%20%C3%84ngg%C3%A5rden%2C%20Projektnummer%2011385&fileSize=88690",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375532",
+          "title": "Beslut om avslag på begäran om utlämnande av allmän handling",
+          "documents": [
+            {
+              "title": "Påbörja genomförandeplanering Mindre ägarstyrda fastighetsinvesteringar omgång 2 – 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4725721.PDF?fileName=P%C3%A5b%C3%B6rja%20genomf%C3%B6randeplanering%20Mindre%20%C3%A4garstyrda%20fastighetsinvesteringar%20omg%C3%A5ng%202%20%E2%80%93%202026&fileSize=244847",
+              "category": "Delegeringsbeslut"
+            },
+            {
+              "title": "Beslut från styrelsen för fastighet, stöd och service 2026-09-25 § 109 - Om- och tillbyggnad kliniskt fysiologiskt\nlaboratorium och hjärtmottagning, Skaraborgs\nsjukhus Skövde hus 24, projektnummer 22378",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4693598.PDF?fileName=Beslut%20fr%C3%A5n%20styrelsen%20f%C3%B6r%20fastighet%2C%20st%C3%B6d%20och%20service%202026-09-25%20%C2%A7%20109%20-%20Om-%20och%20tillbyggnad%20kliniskt%20fysiologiskt%0Alaboratorium%20och%20hj%C3%A4rtmottagning%2C%20Skaraborgs%0Asjukhus%20Sk%C3%B6vde%20hus%2024%2C%20projektnummer%2022378&fileSize=90596",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Beslut från styrelsen för fastighet, stöd och service 2026-09-25 § 110 - Ombyggnation av lokaler för administration, Skaraborgs sjukhus Skövde hus 3,\nprojektnummer 22186",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4693621.PDF?fileName=Beslut%20fr%C3%A5n%20styrelsen%20f%C3%B6r%20fastighet%2C%20st%C3%B6d%20och%20service%202026-09-25%20%C2%A7%20110%20-%20Ombyggnation%20av%20lokaler%20f%C3%B6r%20administration%2C%20Skaraborgs%20sjukhus%20Sk%C3%B6vde%20hus%203%2C%0Aprojektnummer%2022186&fileSize=90164",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375535",
+          "title": "Genomförande - Ombyggnation av Stora Änggården, Göteborgs Botaniska Trädgård",
+          "documents": [
+            {
+              "title": "Ansökan om permutation två anknutna stiftelser -Stiftelsen Landstingets Skaraborgs samfond för patienter vid Skara sjukhus",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4696613.PDF?fileName=Ans%C3%B6kan%20om%20permutation%20tv%C3%A5%20anknutna%20stiftelser%20-Stiftelsen%20Landstingets%20Skaraborgs%20samfond%20f%C3%B6r%20patienter%20vid%20Skara%20sjukhus&fileSize=124914",
+              "category": "Delegeringsbeslut"
+            }
+          ]
+        },
+        {
+          "agendaId": "375537",
+          "title": "Påbörja genomförandeplanering Mindre ägarstyrda fastighetsinvesteringar omgång 2 – 2026",
+          "documents": [
+            {
+              "title": "Permutation Stiftelsen Singoalla Carlssons donationsfond",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4730266.PDF?fileName=Permutation%20Stiftelsen%20Singoalla%20Carlssons%20donationsfond&fileSize=105654",
+              "category": "Delegeringsbeslut"
+            }
+          ]
+        },
+        {
+          "agendaId": "375536",
+          "title": "Ansökan om permutation två anknutna stiftelser",
+          "documents": [
+            {
+              "title": "Redovisning av tillsvidareanställningar på koncernkontoret juli-sept 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4692883.PDF?fileName=Redovisning%20av%20tillsvidareanst%C3%A4llningar%20p%C3%A5%20koncernkontoret%20juli-sept%202026&fileSize=133879",
+              "category": "Delegeringsbeslut"
+            }
+          ]
+        },
+        {
+          "agendaId": "375538",
+          "title": "Permutation Stiftelsen Singoalla Carlssons donationsfond",
+          "documents": [
+            {
+              "title": "Förhandlingsprotokoll avseende brott mot medbestämmandelagen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4738243.PDF?fileName=F%C3%B6rhandlingsprotokoll%20avseende%20brott%20mot%20medbest%C3%A4mmandelagen&fileSize=107531",
+              "category": "Delegeringsbeslut"
+            },
+            {
+              "title": "Förhandlingsprotokoll avseende brott mot medbestämmandelagen RS 2026-04146",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4738242.PDF?fileName=F%C3%B6rhandlingsprotokoll%20avseende%20brott%20mot%20medbest%C3%A4mmandelagen%20RS%202026-04146&fileSize=88002",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375540",
+          "title": "Tillsvidareanställningar på koncernkontoret juli-sept 2026",
+          "documents": [
+            {
+              "title": "Förhandlingsprotokoll avseende brott mot medbestämmandelagen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4738087.PDF?fileName=F%C3%B6rhandlingsprotokoll%20avseende%20brott%20mot%20medbest%C3%A4mmandelagen&fileSize=105325",
+              "category": "Delegeringsbeslut"
+            },
+            {
+              "title": "Förhandlingsprotokoll avseende brott mot medbestämmandelagen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4738095.PDF?fileName=F%C3%B6rhandlingsprotokoll%20avseende%20brott%20mot%20medbest%C3%A4mmandelagen&fileSize=45223",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375548",
+          "title": "Förhandlingsprotokoll avseende brott mot medbestämmandelagen",
+          "documents": [
+            {
+              "title": "Delegeringsbeslut Särskild avtalspension (SAP)",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4758781.PDF?fileName=Delegeringsbeslut%20S%C3%A4rskild%20avtalspension%20(SAP)&fileSize=90172",
+              "category": "Handling upprättad"
+            }
+          ]
+        },
+        {
+          "agendaId": "375549",
+          "title": "Skyddad",
+          "documents": [
+            {
+              "title": "Delegeringsbeslut Särskild avtalspension (SAP)",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4759015.PDF?fileName=Delegeringsbeslut%20S%C3%A4rskild%20avtalspension%20(SAP)&fileSize=89779",
+              "category": "Handling upprättad"
+            }
+          ]
+        },
+        {
+          "agendaId": "375613",
+          "title": "Förhandlingsprotokoll avseende brott mot medbestämmandelagen",
+          "documents": [
+            {
+              "title": "delegeringsprotokoll tvisteförhandling RS 2026-04149",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4737890.PDF?fileName=delegeringsprotokoll%20tvistef%C3%B6rhandling%20RS%202026-04149&fileSize=89161",
+              "category": "Handling upprättad"
+            }
+          ]
+        },
+        {
+          "agendaId": "375577",
+          "title": "Delegeringsbeslut Särskild avtalspension (SAP)",
+          "documents": [
+            {
+              "title": "Beslut från Styrelsen för fastighet, stöd och service 2026-10-27 § 121 - Rutin för lokalbehovsplanering",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4723910.PDF?fileName=Beslut%20fr%C3%A5n%20Styrelsen%20f%C3%B6r%20fastighet%2C%20st%C3%B6d%20och%20service%202026-10-27%20%C2%A7%20121%20-%20Rutin%20f%C3%B6r%20lokalbehovsplanering&fileSize=61401",
+              "category": "Handling in"
+            },
+            {
+              "title": "Tjänsteutlåtande - Rutin för lokalbehovsplanering",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4723911.PDF?fileName=Tj%C3%A4nsteutl%C3%A5tande%20-%20Rutin%20f%C3%B6r%20lokalbehovsplanering&fileSize=114523",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Rutin för lokalbehovsplanering",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4723912.PDF?fileName=Rutin%20f%C3%B6r%20lokalbehovsplanering&fileSize=187046",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375578",
+          "title": "Delegeringsbeslut Särskild avtalspension (SAP)",
+          "documents": [
+            {
+              "title": "Beslut från Styrelsen för fastighet, stöd och service 2026-10-27 § 127 - Reviderat förslag till regler för sjukresor efter remiss",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4728075.PDF?fileName=Beslut%20fr%C3%A5n%20Styrelsen%20f%C3%B6r%20fastighet%2C%20st%C3%B6d%20och%20service%202026-10-27%20%C2%A7%20127%20-%20Reviderat%20f%C3%B6rslag%20till%20regler%20f%C3%B6r%20sjukresor%20efter%20remiss&fileSize=91427",
+              "category": "Handling in"
+            },
+            {
+              "title": "Reviderat förslag till regler för sjukresor efter remiss",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4728076.PDF?fileName=Reviderat%20f%C3%B6rslag%20till%20regler%20f%C3%B6r%20sjukresor%20efter%20remiss&fileSize=147517",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Regler för sjukresor",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4728077.PDF?fileName=Regler%20f%C3%B6r%20sjukresor&fileSize=287369",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Översikt av föreslagna förändringar av regler för sjukresor - reviderad efter remissutskick",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4728078.PDF?fileName=%C3%96versikt%20av%20f%C3%B6reslagna%20f%C3%B6r%C3%A4ndringar%20av%20regler%20f%C3%B6r%20sjukresor%20-%20reviderad%20efter%20remissutskick&fileSize=539477",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375588",
+          "title": "delegeringsprotokoll tvisteförhandling RS 2026-04149",
+          "documents": [
+            {
+              "title": "Protokollsutdrag från styrelsen för Skaraborgs Sjukhus sammanträde den 30 oktober 2026 - Överenskommelse mellan Skaraborgs Sjukh",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4729621.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20styrelsen%20f%C3%B6r%20Skaraborgs%20Sjukhus%20sammantr%C3%A4de%20den%2030%20oktober%202026%20-%20%C3%96verenskommelse%20mellan%20Skaraborgs%20Sjukh&fileSize=80982",
+              "category": "Handling in"
+            },
+            {
+              "title": "Följebrev",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4729622.PDF?fileName=F%C3%B6ljebrev&fileSize=62080",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375580",
+          "title": "Skyddad",
+          "documents": [
+            {
+              "title": "Beslut från miljö- och regionutvecklingsnämnden 2026-10-22 § 176 - Detaljbudget 2027 miljö- och regionutvecklingsnämnden",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4722801.PDF?fileName=Beslut%20fr%C3%A5n%20milj%C3%B6-%20och%20regionutvecklingsn%C3%A4mnden%202026-10-22%20%C2%A7%20176%20-%20Detaljbudget%202027%20milj%C3%B6-%20och%20regionutvecklingsn%C3%A4mnden&fileSize=108505",
+              "category": "Handling in"
+            },
+            {
+              "title": "Detaljbudget 2027 med utblick 2028-2029 - beslutad 2026-10-22",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4722802.PDF?fileName=Detaljbudget%202027%20med%20utblick%202028-2029%20-%20beslutad%202026-10-22&fileSize=515371",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Bilaga §176a - yrkande MKDL",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4722803.PDF?fileName=Bilaga%20%C2%A7176a%20-%20yrkande%20MKDL&fileSize=233440",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Bilaga §176b - yrkande M+KD",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4722804.PDF?fileName=Bilaga%20%C2%A7176b%20-%20yrkande%20M%2BKD&fileSize=236210",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Bilaga §176c - yrkande MP, S, C",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4722805.PDF?fileName=Bilaga%20%C2%A7176c%20-%20yrkande%20MP%2C%20S%2C%20C&fileSize=151150",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375581",
+          "title": "Skyddad",
+          "documents": [
+            {
+              "title": "Protokollsutdrag från strategiska hälso- och sjukvårdsnämndens sammanträde den 4 november 2026 - Strategisk inriktning för cance",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4731773.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20strategiska%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mndens%20sammantr%C3%A4de%20den%204%20november%202026%20-%20Strategisk%20inriktning%20f%C3%B6r%20cance&fileSize=82145",
+              "category": "Handling in"
+            },
+            {
+              "title": "Strategisk inriktning för cancervården i Västra Götalandsregionen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4731774.PDF?fileName=Strategisk%20inriktning%20f%C3%B6r%20cancerv%C3%A5rden%20i%20V%C3%A4stra%20G%C3%B6talandsregionen&fileSize=484091",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Strategisk inriktning för cancervården i Västra Götalandsregionen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4731775.PDF?fileName=Strategisk%20inriktning%20f%C3%B6r%20cancerv%C3%A5rden%20i%20V%C3%A4stra%20G%C3%B6talandsregionen&fileSize=129496",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375582",
+          "title": "Beslut från Styrelsen för fastighet, stöd och service 2026-10-27 § 121 - Rutin för lokalbehovsplanering",
+          "documents": [
+            {
+              "title": "Protokollsutdrag från strategiska hälso- och sjukvårdsnämndens sammanträde den 4 november 2026 - Reviderad genomförandeplan 2024",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4731784.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20strategiska%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mndens%20sammantr%C3%A4de%20den%204%20november%202026%20-%20Reviderad%20genomf%C3%B6randeplan%202024&fileSize=83688",
+              "category": "Handling in"
+            },
+            {
+              "title": "Bilaga Genomförandeplan 2027 Effektmål-Aktiviteter-Indikatorer - arbetsmaterial",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4731785.PDF?fileName=Bilaga%20Genomf%C3%B6randeplan%202027%20Effektm%C3%A5l-Aktiviteter-Indikatorer%20-%20arbetsmaterial&fileSize=575538",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Reviderad genomförandeplan 2024 – 2027 för omställning av hälso- --och sjukvård, november 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4731786.PDF?fileName=Reviderad%20genomf%C3%B6randeplan%202024%20%E2%80%93%202027%20f%C3%B6r%20omst%C3%A4llning%20av%20h%C3%A4lso-%20--och%20sjukv%C3%A5rd%2C%20november%202026&fileSize=134563",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Genomförandeplan för omställningsstrategin 2026-2027 - revidering",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4731787.PDF?fileName=Genomf%C3%B6randeplan%20f%C3%B6r%20omst%C3%A4llningsstrategin%202026-2027%20-%20revidering&fileSize=251055",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375583",
+          "title": "Beslut från Styrelsen för fastighet, stöd och service 2026-10-27 § 127 - Reviderat förslag till regler för sjukresor efter remiss",
+          "documents": [
+            {
+              "title": "Protokollsutdrag från strategiska hälso- och sjukvårdsnämndens sammanträde den 4 november 2026 - Regional handlingsplan för ökad",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4731803.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20strategiska%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mndens%20sammantr%C3%A4de%20den%204%20november%202026%20-%20Regional%20handlingsplan%20f%C3%B6r%20%C3%B6kad&fileSize=84308",
+              "category": "Handling in"
+            },
+            {
+              "title": "Handlingsplan för ökad patientsäkerhet 2027–2029",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4731804.PDF?fileName=Handlingsplan%20f%C3%B6r%20%C3%B6kad%20patients%C3%A4kerhet%202027%E2%80%932029&fileSize=691727",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Regional handlingsplan för ökad -patientsäkerhet 2027-2029",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4731805.PDF?fileName=Regional%20handlingsplan%20f%C3%B6r%20%C3%B6kad%20-patients%C3%A4kerhet%202027-2029&fileSize=120817",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375585",
+          "title": "Skyddad: OSL 18 kap 8 § Säkerhets- eller bevakningsåtgärd",
+          "documents": [
+            {
+              "title": "Protokollsutdrag från strategiska hälso- och sjukvårdsnämndens sammanträde den 4 november 2026 - Vårdorganisatoriska gränser och",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4731809.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20strategiska%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mndens%20sammantr%C3%A4de%20den%204%20november%202026%20-%20V%C3%A5rdorganisatoriska%20gr%C3%A4nser%20och&fileSize=95408",
+              "category": "Handling in"
+            },
+            {
+              "title": "Vårdorganisatoriska gränser och dess påverkan på invånares tillgång till hälso- och sjukvård",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4731810.PDF?fileName=V%C3%A5rdorganisatoriska%20gr%C3%A4nser%20och%20dess%20p%C3%A5verkan%20p%C3%A5%20inv%C3%A5nares%20tillg%C3%A5ng%20till%20h%C3%A4lso-%20och%20sjukv%C3%A5rd&fileSize=150963",
+              "category": "Bilaga"
+            },
+            {
+              "title": "§ 200 Yrkande (SSN) Vårdorganisatoriska gränser och dess påverkan på invånares tillgång till hälso- och sjukvård",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4731811.PDF?fileName=%C2%A7%20200%20Yrkande%20(SSN)%20V%C3%A5rdorganisatoriska%20gr%C3%A4nser%20och%20dess%20p%C3%A5verkan%20p%C3%A5%20inv%C3%A5nares%20tillg%C3%A5ng%20till%20h%C3%A4lso-%20och%20sjukv%C3%A5rd&fileSize=196168",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375584",
+          "title": "Beslut från styrelsen för Skaraborgs Sjukhus 2026-10-30 § 88 - Överenskommelse mellan Skaraborgs Sjukhus\noch Sahlgrenska Universitetssjukhuset 2027",
+          "documents": [
+            {
+              "title": "Protokollsutdrag från strategiska hälso- och sjukvårdsnämndens sammanträde den 4 november 2026 - Kostnadsuppräkning av taxor för",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4731822.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20strategiska%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mndens%20sammantr%C3%A4de%20den%204%20november%202026%20-%20Kostnadsuppr%C3%A4kning%20av%20taxor%20f%C3%B6r&fileSize=92593",
+              "category": "Handling in"
+            },
+            {
+              "title": "Kostnadsuppräkning av taxor för intygsskrivning med mera 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4731823.PDF?fileName=Kostnadsuppr%C3%A4kning%20av%20taxor%20f%C3%B6r%20intygsskrivning%20med%20mera%202027&fileSize=184180",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375586",
+          "title": "Beslut från miljö- och regionutvecklingsnämnden 2026-10-22 § 176 - Detaljbudget 2027 miljö- och regionutvecklingsnämnden",
+          "documents": [
+            {
+              "title": "Protokollsutdrag från strategiska hälso- och sjukvårdsnämndens sammanträde den 4 november 2026 - Högkostnadsskyddet i öppen häls",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4731836.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20strategiska%20h%C3%A4lso-%20och%20sjukv%C3%A5rdsn%C3%A4mndens%20sammantr%C3%A4de%20den%204%20november%202026%20-%20H%C3%B6gkostnadsskyddet%20i%20%C3%B6ppen%20h%C3%A4ls&fileSize=83561",
+              "category": "Handling in"
+            },
+            {
+              "title": "Information om högkostnadsskyddsbelopp för vårdavgifter till regionerna och för läkemedel från och med den 1 januari 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4731837.PDF?fileName=Information%20om%20h%C3%B6gkostnadsskyddsbelopp%20f%C3%B6r%20v%C3%A5rdavgifter%20till%20regionerna%20och%20f%C3%B6r%20l%C3%A4kemedel%20fr%C3%A5n%20och%20med%20den%201%20januari%202027&fileSize=276263",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Högkostnadsskyddet i öppen hälso- och sjukvård och slutenvårdsavgiften 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4731838.PDF?fileName=H%C3%B6gkostnadsskyddet%20i%20%C3%B6ppen%20h%C3%A4lso-%20och%20sjukv%C3%A5rd%20och%20slutenv%C3%A5rdsavgiften%202027&fileSize=118230",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375587",
+          "title": "Beslut från strategiska hälso- och sjukvårdsnämnden 2026-11-04 § 197 - Strategisk inriktning för cancervården i Västra Götalandsregionen",
+          "documents": [
+            {
+              "title": "Beslut från delregional nämnd norra 2026-11-20 § 84 - Detaljbudget 2027 med utblick 2028-2029 för delregional nämnd norra",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4761252.PDF?fileName=Beslut%20fr%C3%A5n%20delregional%20n%C3%A4mnd%20norra%202026-11-20%20%C2%A7%2084%20-%20Detaljbudget%202027%20med%20utblick%202028-2029%20f%C3%B6r%20delregional%20n%C3%A4mnd%20norra&fileSize=102933",
+              "category": "Handling in"
+            }
+          ]
+        },
+        {
+          "agendaId": "375589",
+          "title": "Beslut från strategiska hälso- och sjukvårdsnämnden 2026-11-04 § 198 - Reviderad genomförandeplan 2024-2027 för omställning av hälso- och sjukvård, november\n2026",
+          "documents": [
+            {
+              "title": "Protokollsutdrag från patientnämnd Göteborgs sammanträde den 17 november 2026 - Överlämnande av allmänna handlingar från patient",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4740629.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20patientn%C3%A4mnd%20G%C3%B6teborgs%20sammantr%C3%A4de%20den%2017%20november%202026%20-%20%C3%96verl%C3%A4mnande%20av%20allm%C3%A4nna%20handlingar%20fr%C3%A5n%20patient&fileSize=89739",
+              "category": "Handling in"
+            },
+            {
+              "title": "Överlämnande av allmänna handlingar från patientnämnd Göteborg till patientnämnd Fyrbodal-Skaraborg-Sjuhärad och patientnämnd Gö",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4740630.PDF?fileName=%C3%96verl%C3%A4mnande%20av%20allm%C3%A4nna%20handlingar%20fr%C3%A5n%20patientn%C3%A4mnd%20G%C3%B6teborg%20till%20patientn%C3%A4mnd%20Fyrbodal-Skaraborg-Sjuh%C3%A4rad%20och%20patientn%C3%A4mnd%20G%C3%B6&fileSize=106316",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Klassificeringsstruktur",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4740631.PDF?fileName=Klassificeringsstruktur&fileSize=445013",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Inventering av allmänna handlingar inför överlämnande mellan patientnämnderna",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4740632.PDF?fileName=Inventering%20av%20allm%C3%A4nna%20handlingar%20inf%C3%B6r%20%C3%B6verl%C3%A4mnande%20mellan%20patientn%C3%A4mnderna&fileSize=97383",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375590",
+          "title": "Beslut från strategiska hälso- och sjukvårdsnämnden 2026-11-04 § 199 - Regional handlingsplan för ökad patientsäkerhet 2027-2029",
+          "documents": [
+            {
+              "title": "Protokollsutdrag från patientnämnd Göteborgs sammanträde den 17 november 2026 - Patientnämndernas uppföljning av plan för intern",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4740639.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20patientn%C3%A4mnd%20G%C3%B6teborgs%20sammantr%C3%A4de%20den%2017%20november%202026%20-%20Patientn%C3%A4mndernas%20uppf%C3%B6ljning%20av%20plan%20f%C3%B6r%20intern&fileSize=107449",
+              "category": "Handling in"
+            },
+            {
+              "title": "Uppföljning Plan för intern kontroll oktober 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4740640.PDF?fileName=Uppf%C3%B6ljning%20Plan%20f%C3%B6r%20intern%20kontroll%20oktober%202026&fileSize=164344",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Patientnämndernas uppföljning av plan för intern kontroll per oktober 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4740641.PDF?fileName=Patientn%C3%A4mndernas%20uppf%C3%B6ljning%20av%20plan%20f%C3%B6r%20intern%20kontroll%20per%20oktober%202026&fileSize=121426",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375597",
+          "title": "Beslut från strategiska hälso- och sjukvårdsnämnden 2026-11-04 § 200 - Vårdorganisatoriska gränser och dess påverkan på invånares tillgång till hälso- och sjukvård",
+          "documents": [
+            {
+              "title": "Beslut från patientnämnd Göteborg 2026-11-17 § 35 - Preliminärt bokslut 2026 för patientnämnderna",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4740870.PDF?fileName=Beslut%20fr%C3%A5n%20patientn%C3%A4mnd%20G%C3%B6teborg%202026-11-17%20%C2%A7%2035%20-%20Prelimin%C3%A4rt%20bokslut%202026%20f%C3%B6r%20patientn%C3%A4mnderna&fileSize=75602",
+              "category": "Handling in"
+            },
+            {
+              "title": "Tjänsteutlåtande - Preliminärt bokslut 2026 för patientnämnderna",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4740871.PDF?fileName=Tj%C3%A4nsteutl%C3%A5tande%20-%20Prelimin%C3%A4rt%20bokslut%202026%20f%C3%B6r%20patientn%C3%A4mnderna&fileSize=101437",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Preliminärt bokslut för patientnämnderna 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4740872.PDF?fileName=Prelimin%C3%A4rt%20bokslut%20f%C3%B6r%20patientn%C3%A4mnderna%202026&fileSize=237236",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Noter 2026-10",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4740873.PDF?fileName=Noter%202026-10&fileSize=354936",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Bokslutsdokumentation 2026-10",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4740874.PDF?fileName=Bokslutsdokumentation%202026-10&fileSize=157951",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375591",
+          "title": "Beslut från strategiska hälso- och sjukvårdsnämnden 2026-11-04 § 205 - Kostnadsuppräkning av taxor för intygsskrivning med mera 2027",
+          "documents": [
+            {
+              "title": "Beslut från patientnämnd västra 2026-11-18 § 30 - Överlämnande av allmänna handlingar från patientnämnd västra till patientnämnd Fyrbodal-\nSkaraborg-Sjuhärad och patientnämnd Göteborgsregionen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4744618.PDF?fileName=Beslut%20fr%C3%A5n%20patientn%C3%A4mnd%20v%C3%A4stra%202026-11-18%20%C2%A7%2030%20-%20%C3%96verl%C3%A4mnande%20av%20allm%C3%A4nna%20handlingar%20fr%C3%A5n%20patientn%C3%A4mnd%20v%C3%A4stra%20till%20patientn%C3%A4mnd%20Fyrbodal-%0ASkaraborg-Sjuh%C3%A4rad%20och%20patientn%C3%A4mnd%20G%C3%B6teborgsregionen&fileSize=77626",
+              "category": "Handling in"
+            },
+            {
+              "title": "Tjänsteutlåtande - Överlämnande och införlivande av\nallmänna handlingar från patientnämnd västra till\npatientnämnd Fyrbodal-Skaraborg-Sjuhärad och\npatientnämnd Göteborgsregionen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4744619.PDF?fileName=Tj%C3%A4nsteutl%C3%A5tande%20-%20%C3%96verl%C3%A4mnande%20och%20inf%C3%B6rlivande%20av%0Aallm%C3%A4nna%20handlingar%20fr%C3%A5n%20patientn%C3%A4mnd%20v%C3%A4stra%20till%0Apatientn%C3%A4mnd%20Fyrbodal-Skaraborg-Sjuh%C3%A4rad%20och%0Apatientn%C3%A4mnd%20G%C3%B6teborgsregionen&fileSize=106337",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Inventering av allmänna handlingar inför överlämnande mellan patientnämnderna",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4744620.PDF?fileName=Inventering%20av%20allm%C3%A4nna%20handlingar%20inf%C3%B6r%20%C3%B6verl%C3%A4mnande%20mellan%20patientn%C3%A4mnderna&fileSize=97383",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Klassificeringsstruktur",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4744621.PDF?fileName=Klassificeringsstruktur&fileSize=445013",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375592",
+          "title": "Beslut från strategiska hälso- och sjukvårdsnämnden 2026-11-04 § 214 - Högkostnadsskyddet i öppen hälso- och sjukvård och slutenvårdsavgiften 2027",
+          "documents": [
+            {
+              "title": "Beslut från patientnämnd västra 2026-11-18 § 31 - Patientnämndernas uppföljning av plan för intern kontroll per oktober 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4746753.PDF?fileName=Beslut%20fr%C3%A5n%20patientn%C3%A4mnd%20v%C3%A4stra%202026-11-18%20%C2%A7%2031%20-%20Patientn%C3%A4mndernas%20uppf%C3%B6ljning%20av%20plan%20f%C3%B6r%20intern%20kontroll%20per%20oktober%202026&fileSize=94903",
+              "category": "Handling in"
+            },
+            {
+              "title": "Tjänsteutlåtande - Patientnämndernas uppföljning av\nplan för intern kontroll per oktober 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4746754.PDF?fileName=Tj%C3%A4nsteutl%C3%A5tande%20-%20Patientn%C3%A4mndernas%20uppf%C3%B6ljning%20av%0Aplan%20f%C3%B6r%20intern%20kontroll%20per%20oktober%202026&fileSize=121407",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Uppföljning Plan för intern kontroll oktober 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4746755.PDF?fileName=Uppf%C3%B6ljning%20Plan%20f%C3%B6r%20intern%20kontroll%20oktober%202026&fileSize=164350",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375596",
+          "title": "Beslut från delregional nämnd norra 2026-11-20 § 84 - Detaljbudget 2027 med utblick 2028-2029 för delregional nämnd norra",
+          "documents": [
+            {
+              "title": "Beslut från patientnämnd västra 2026-11-18 § 34 - Preliminärt bokslut 2026 för patientnämnderna",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4744569.PDF?fileName=Beslut%20fr%C3%A5n%20patientn%C3%A4mnd%20v%C3%A4stra%202026-11-18%20%C2%A7%2034%20-%20Prelimin%C3%A4rt%20bokslut%202026%20f%C3%B6r%20patientn%C3%A4mnderna&fileSize=75607",
+              "category": "Handling in"
+            },
+            {
+              "title": "Tjänsteutlåtande - Preliminärt bokslut 2026 för\npatientnämnderna",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4744570.PDF?fileName=Tj%C3%A4nsteutl%C3%A5tande%20-%20Prelimin%C3%A4rt%20bokslut%202026%20f%C3%B6r%0Apatientn%C3%A4mnderna&fileSize=101400",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Preliminärt bokslut för patientnämnderna 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4744571.PDF?fileName=Prelimin%C3%A4rt%20bokslut%20f%C3%B6r%20patientn%C3%A4mnderna%202026&fileSize=237247",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Bokslutsdokumentation 2026-10",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4744572.PDF?fileName=Bokslutsdokumentation%202026-10&fileSize=157951",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Noter 2026-10",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4744573.PDF?fileName=Noter%202026-10&fileSize=354936",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375593",
+          "title": "Beslut från patientnämnd Göteborg 2026-11-17 § 31 - Överlämnande av allmänna handlingar från\npatientnämnd Göteborg till patientnämnd\nFyrbodal-Skaraborg-Sjuhärad och patientnämnd\nGöteborgsregionen",
+          "documents": [
+            {
+              "title": "Beslut från patientnämnd norra 2026-11-23 § 31 - Överlämnande av allmänna handlingar från patientnämnd norra till patientnämnd Fyrbodal- Skaraborg-Sjuhärad och patientnämnd Göteborgsregionen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753258.PDF?fileName=Beslut%20fr%C3%A5n%20patientn%C3%A4mnd%20norra%202026-11-23%20%C2%A7%2031%20-%20%C3%96verl%C3%A4mnande%20av%20allm%C3%A4nna%20handlingar%20fr%C3%A5n%20patientn%C3%A4mnd%20norra%20till%20patientn%C3%A4mnd%20Fyrbodal-%20Skaraborg-Sjuh%C3%A4rad%20och%20patientn%C3%A4mnd%20G%C3%B6teborgsregionen&fileSize=77578",
+              "category": "Handling in"
+            },
+            {
+              "title": "Tjänsteutlåtande - Överlämnande och införlivande av\nallmänna handlingar från patientnämnd norra till\npatientnämnd Fyrbodal-Skaraborg-Sjuhärad och\npatientnämnd Göteborgsregionen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753259.PDF?fileName=Tj%C3%A4nsteutl%C3%A5tande%20-%20%C3%96verl%C3%A4mnande%20och%20inf%C3%B6rlivande%20av%0Aallm%C3%A4nna%20handlingar%20fr%C3%A5n%20patientn%C3%A4mnd%20norra%20till%0Apatientn%C3%A4mnd%20Fyrbodal-Skaraborg-Sjuh%C3%A4rad%20och%0Apatientn%C3%A4mnd%20G%C3%B6teborgsregionen&fileSize=106329",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Inventering av allmänna handlingar inför överlämnande mellan patientnämnderna",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753260.PDF?fileName=Inventering%20av%20allm%C3%A4nna%20handlingar%20inf%C3%B6r%20%C3%B6verl%C3%A4mnande%20mellan%20patientn%C3%A4mnderna&fileSize=97383",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Klassificeringsstruktur",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753261.PDF?fileName=Klassificeringsstruktur&fileSize=445013",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375594",
+          "title": "Beslut från patientnämnd Göteborg 2026-11-17 § 32 - Patientnämndernas uppföljning av plan för\nintern kontroll per oktober 2026",
+          "documents": [
+            {
+              "title": "Beslut från patientnämnd norra 2026-11-23 § 32 - Patientnämndernas uppföljning av plan för intern kontroll per oktober 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753233.PDF?fileName=Beslut%20fr%C3%A5n%20patientn%C3%A4mnd%20norra%202026-11-23%20%C2%A7%2032%20-%20Patientn%C3%A4mndernas%20uppf%C3%B6ljning%20av%20plan%20f%C3%B6r%20intern%20kontroll%20per%20oktober%202026&fileSize=94728",
+              "category": "Handling in"
+            },
+            {
+              "title": "Tjänsteutlåtande - Patientnämndernas uppföljning av\nplan för intern kontroll per oktober 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753234.PDF?fileName=Tj%C3%A4nsteutl%C3%A5tande%20-%20Patientn%C3%A4mndernas%20uppf%C3%B6ljning%20av%0Aplan%20f%C3%B6r%20intern%20kontroll%20per%20oktober%202026&fileSize=121390",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Uppföljning Plan för intern kontroll oktober 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753235.PDF?fileName=Uppf%C3%B6ljning%20Plan%20f%C3%B6r%20intern%20kontroll%20oktober%202026&fileSize=164347",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375595",
+          "title": "Beslut från patientnämnd Göteborg 2026-11-17 § 35 - Preliminärt bokslut 2026 för patientnämnderna",
+          "documents": [
+            {
+              "title": "Beslut från patientnämnd norra 2026-11-23 § 35 - Preliminärt bokslut 2026 för patientnämnderna",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753211.PDF?fileName=Beslut%20fr%C3%A5n%20patientn%C3%A4mnd%20norra%202026-11-23%20%C2%A7%2035%20-%20Prelimin%C3%A4rt%20bokslut%202026%20f%C3%B6r%20patientn%C3%A4mnderna&fileSize=75794",
+              "category": "Handling in"
+            },
+            {
+              "title": "Tjänsteutlåtande - Preliminärt bokslut 2026 för\npatientnämnderna",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753212.PDF?fileName=Tj%C3%A4nsteutl%C3%A5tande%20-%20Prelimin%C3%A4rt%20bokslut%202026%20f%C3%B6r%0Apatientn%C3%A4mnderna&fileSize=101394",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Preliminärt bokslut för patientnämnderna 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753213.PDF?fileName=Prelimin%C3%A4rt%20bokslut%20f%C3%B6r%20patientn%C3%A4mnderna%202026&fileSize=237239",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Bokslutsdokumentation 2026-10",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753214.PDF?fileName=Bokslutsdokumentation%202026-10&fileSize=157951",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Noter 2026-10",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753215.PDF?fileName=Noter%202026-10&fileSize=354936",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375601",
+          "title": "Beslut från patientnämnd västra 2026-11-18 § 30 - Överlämnande av allmänna handlingar från patientnämnd västra till patientnämnd Fyrbodal-\nSkaraborg-Sjuhärad och patientnämnd Göteborgsregionen",
+          "documents": [
+            {
+              "title": "Beslut från patientnämnd östra 2026-11-16 § 29 - Överlämnande av allmänna handlingar från\npatientnämnd östra till patientnämnd Fyrbodal-\nSkaraborg-Sjuhärad och patientnämnd Göteborgsregionen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753269.PDF?fileName=Beslut%20fr%C3%A5n%20patientn%C3%A4mnd%20%C3%B6stra%202026-11-16%20%C2%A7%2029%20-%20%C3%96verl%C3%A4mnande%20av%20allm%C3%A4nna%20handlingar%20fr%C3%A5n%0Apatientn%C3%A4mnd%20%C3%B6stra%20till%20patientn%C3%A4mnd%20Fyrbodal-%0ASkaraborg-Sjuh%C3%A4rad%20och%20patientn%C3%A4mnd%20G%C3%B6teborgsregionen&fileSize=77653",
+              "category": "Handling in"
+            },
+            {
+              "title": "Tjänsteutlåtande - Överlämnande och införlivande av\nallmänna handlingar från patientnämnd östra till\npatientnämnd Fyrbodal-Skaraborg-Sjuhärad och\npatientnämnd Göteborgsregionen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753270.PDF?fileName=Tj%C3%A4nsteutl%C3%A5tande%20-%20%C3%96verl%C3%A4mnande%20och%20inf%C3%B6rlivande%20av%0Aallm%C3%A4nna%20handlingar%20fr%C3%A5n%20patientn%C3%A4mnd%20%C3%B6stra%20till%0Apatientn%C3%A4mnd%20Fyrbodal-Skaraborg-Sjuh%C3%A4rad%20och%0Apatientn%C3%A4mnd%20G%C3%B6teborgsregionen&fileSize=106324",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Inventering av allmänna handlingar inför överlämnande mellan patientnämnderna",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753271.PDF?fileName=Inventering%20av%20allm%C3%A4nna%20handlingar%20inf%C3%B6r%20%C3%B6verl%C3%A4mnande%20mellan%20patientn%C3%A4mnderna&fileSize=97383",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Klassificeringsstruktur",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753272.PDF?fileName=Klassificeringsstruktur&fileSize=445013",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375599",
+          "title": "Beslut från patientnämnd västra 2026-11-18 § 31 - Patientnämndernas uppföljning av plan för intern kontroll per oktober 2026",
+          "documents": [
+            {
+              "title": "Beslut från patientnämnd östra 2026-11-16 § 30 - Patientnämndernas uppföljning av plan för intern kontroll per oktober 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753292.PDF?fileName=Beslut%20fr%C3%A5n%20patientn%C3%A4mnd%20%C3%B6stra%202026-11-16%20%C2%A7%2030%20-%20Patientn%C3%A4mndernas%20uppf%C3%B6ljning%20av%20plan%20f%C3%B6r%20intern%20kontroll%20per%20oktober%202026&fileSize=94853",
+              "category": "Handling in"
+            },
+            {
+              "title": "Tjänsteutlåtande - Patientnämndernas uppföljning av\nplan för intern kontroll per oktober 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753293.PDF?fileName=Tj%C3%A4nsteutl%C3%A5tande%20-%20Patientn%C3%A4mndernas%20uppf%C3%B6ljning%20av%0Aplan%20f%C3%B6r%20intern%20kontroll%20per%20oktober%202026&fileSize=121410",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Uppföljning Plan för intern kontroll oktober 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753294.PDF?fileName=Uppf%C3%B6ljning%20Plan%20f%C3%B6r%20intern%20kontroll%20oktober%202026&fileSize=164349",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375600",
+          "title": "Beslut från patientnämnd västra 2026-11-18 § 34 - Preliminärt bokslut 2026 för patientnämnderna",
+          "documents": [
+            {
+              "title": "Beslut från patientnämnd östra 2026-11-16 § 33 - Preliminärt bokslut 2026 för patientnämnderna",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753282.PDF?fileName=Beslut%20fr%C3%A5n%20patientn%C3%A4mnd%20%C3%B6stra%202026-11-16%20%C2%A7%2033%20-%20Prelimin%C3%A4rt%20bokslut%202026%20f%C3%B6r%20patientn%C3%A4mnderna&fileSize=75363",
+              "category": "Handling in"
+            },
+            {
+              "title": "Tjänsteutlåtande - Preliminärt bokslut 2026 för\npatientnämnderna",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753283.PDF?fileName=Tj%C3%A4nsteutl%C3%A5tande%20-%20Prelimin%C3%A4rt%20bokslut%202026%20f%C3%B6r%0Apatientn%C3%A4mnderna&fileSize=101413",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Preliminärt bokslut för patientnämnderna 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753284.PDF?fileName=Prelimin%C3%A4rt%20bokslut%20f%C3%B6r%20patientn%C3%A4mnderna%202026&fileSize=237233",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Bokslutsdokumentation 2026-10",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753285.PDF?fileName=Bokslutsdokumentation%202026-10&fileSize=157951",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Noter 2026-10",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753286.PDF?fileName=Noter%202026-10&fileSize=354936",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375598",
+          "title": "Beslut från patientnämnd norra 2026-11-23 § 31 - Överlämnande av allmänna handlingar från patientnämnd norra till patientnämnd Fyrbodal- Skaraborg-Sjuhärad och patientnämnd Göteborgsregionen",
+          "documents": [
+            {
+              "title": "Beslut från patientnämnd södra 2026-11-25 § 29 - Överlämnande av allmänna handlingar från patientnämnd södra till patientnämnd Fyrbodal- Skaraborg-Sjuhärad och patientnämnd Göteborgsregionen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4757215.PDF?fileName=Beslut%20fr%C3%A5n%20patientn%C3%A4mnd%20s%C3%B6dra%202026-11-25%20%C2%A7%2029%20-%20%C3%96verl%C3%A4mnande%20av%20allm%C3%A4nna%20handlingar%20fr%C3%A5n%20patientn%C3%A4mnd%20s%C3%B6dra%20till%20patientn%C3%A4mnd%20Fyrbodal-%20Skaraborg-Sjuh%C3%A4rad%20och%20patientn%C3%A4mnd%20G%C3%B6teborgsregionen&fileSize=77650",
+              "category": "Handling in"
+            },
+            {
+              "title": "Tjänsteutlåtande - Överlämnande och införlivande av\nallmänna handlingar från patientnämnd södra till\npatientnämnd Fyrbodal-Skaraborg-Sjuhärad och\npatientnämnd Göteborgsregionen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4757216.PDF?fileName=Tj%C3%A4nsteutl%C3%A5tande%20-%20%C3%96verl%C3%A4mnande%20och%20inf%C3%B6rlivande%20av%0Aallm%C3%A4nna%20handlingar%20fr%C3%A5n%20patientn%C3%A4mnd%20s%C3%B6dra%20till%0Apatientn%C3%A4mnd%20Fyrbodal-Skaraborg-Sjuh%C3%A4rad%20och%0Apatientn%C3%A4mnd%20G%C3%B6teborgsregionen&fileSize=106321",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Inventering av allmänna handlingar inför överlämnande mellan patientnämnderna",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4757217.PDF?fileName=Inventering%20av%20allm%C3%A4nna%20handlingar%20inf%C3%B6r%20%C3%B6verl%C3%A4mnande%20mellan%20patientn%C3%A4mnderna&fileSize=97383",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Klassificeringsstruktur",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4757218.PDF?fileName=Klassificeringsstruktur&fileSize=445013",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375602",
+          "title": "Beslut från patientnämnd norra 2026-11-23 § 32 - Patientnämndernas uppföljning av plan för intern kontroll per oktober 2026",
+          "documents": [
+            {
+              "title": "Beslut från patientnämnd södra 2026-11-25 § 30 - Patientnämndernas uppföljning av plan för intern kontroll per oktober 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4758125.PDF?fileName=Beslut%20fr%C3%A5n%20patientn%C3%A4mnd%20s%C3%B6dra%202026-11-25%20%C2%A7%2030%20-%20Patientn%C3%A4mndernas%20uppf%C3%B6ljning%20av%20plan%20f%C3%B6r%20intern%20kontroll%20per%20oktober%202026&fileSize=94541",
+              "category": "Handling in"
+            },
+            {
+              "title": "Tjänsteutlåtande - Patientnämndernas uppföljning av\nplan för intern kontroll per oktober 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4758126.PDF?fileName=Tj%C3%A4nsteutl%C3%A5tande%20-%20Patientn%C3%A4mndernas%20uppf%C3%B6ljning%20av%0Aplan%20f%C3%B6r%20intern%20kontroll%20per%20oktober%202026&fileSize=121385",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Uppföljning Plan för intern kontroll oktober 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4758127.PDF?fileName=Uppf%C3%B6ljning%20Plan%20f%C3%B6r%20intern%20kontroll%20oktober%202026&fileSize=164300",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375603",
+          "title": "Beslut från patientnämnd norra 2026-11-23 § 35 - Preliminärt bokslut 2026 för patientnämnderna",
+          "documents": [
+            {
+              "title": "Beslut från patientnämnd södra 2026-11-25 § 33 - Preliminärt bokslut 2026 för patientnämnderna",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4758621.PDF?fileName=Beslut%20fr%C3%A5n%20patientn%C3%A4mnd%20s%C3%B6dra%202026-11-25%20%C2%A7%2033%20-%20Prelimin%C3%A4rt%20bokslut%202026%20f%C3%B6r%20patientn%C3%A4mnderna&fileSize=75707",
+              "category": "Handling in"
+            },
+            {
+              "title": "Tjänsteutlåtande - Preliminärt bokslut 2026 för\npatientnämnderna",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4758622.PDF?fileName=Tj%C3%A4nsteutl%C3%A5tande%20-%20Prelimin%C3%A4rt%20bokslut%202026%20f%C3%B6r%0Apatientn%C3%A4mnderna&fileSize=101329",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Preliminärt bokslut för patientnämnderna 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4758623.PDF?fileName=Prelimin%C3%A4rt%20bokslut%20f%C3%B6r%20patientn%C3%A4mnderna%202026&fileSize=237165",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Bokslutsdokumentation 2026-10",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4758624.PDF?fileName=Bokslutsdokumentation%202026-10&fileSize=157951",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Noter 2026-10",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4758625.PDF?fileName=Noter%202026-10&fileSize=354936",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375604",
+          "title": "Beslut från patientnämnd östra 2026-11-16 § 29 - Överlämnande av allmänna handlingar från\npatientnämnd östra till patientnämnd Fyrbodal-\nSkaraborg-Sjuhärad och patientnämnd Göteborgsregionen",
+          "documents": [
+            {
+              "title": "Beslut från styrelsen för Göteborgs botaniska trädgård 2026-11-17 § 44 - Detaljbudget 2027 och utblick 2028- 2029 för Göteborgs botaniska trädgård",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4752931.PDF?fileName=Beslut%20fr%C3%A5n%20styrelsen%20f%C3%B6r%20G%C3%B6teborgs%20botaniska%20tr%C3%A4dg%C3%A5rd%202026-11-17%20%C2%A7%2044%20-%20Detaljbudget%202027%20och%20utblick%202028-%202029%20f%C3%B6r%20G%C3%B6teborgs%20botaniska%20tr%C3%A4dg%C3%A5rd&fileSize=85128",
+              "category": "Handling in"
+            },
+            {
+              "title": "Detaljbudget 2027 och utblick 2028-2029 för Göteborgs botaniska trädgård",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4752932.PDF?fileName=Detaljbudget%202027%20och%20utblick%202028-2029%20f%C3%B6r%20G%C3%B6teborgs%20botaniska%20tr%C3%A4dg%C3%A5rd&fileSize=607350",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Följebrev",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4752933.PDF?fileName=F%C3%B6ljebrev&fileSize=93563",
+              "category": "Följebrev"
+            }
+          ]
+        },
+        {
+          "agendaId": "375605",
+          "title": "Beslut från patientnämnd östra 2026-11-16 § 30 - Patientnämndernas uppföljning av plan för intern kontroll per oktober 2026",
+          "documents": [
+            {
+              "title": "Beslut från arkivnämnden 2026-11-12 § 63 - Generellt bevarande- och gallringsbeslut för handlingar inom styrande verksamhet i Västra Götalandsregionen -\nRAR-2026-03011",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4744040.PDF?fileName=Beslut%20fr%C3%A5n%20arkivn%C3%A4mnden%202026-11-12%20%C2%A7%2063%20-%20Generellt%20bevarande-%20och%20gallringsbeslut%20f%C3%B6r%20handlingar%20inom%20styrande%20verksamhet%20i%20V%C3%A4stra%20G%C3%B6talandsregionen%20-%0ARAR-2026-03011&fileSize=513766",
+              "category": "Handling in"
+            },
+            {
+              "title": "Tjänsteutlåtande - Bevarande och gallring av handlingar inom verksamhetsområde 1 – Styra, planera och följa upp i Västra Götalandsregionen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4744041.PDF?fileName=Tj%C3%A4nsteutl%C3%A5tande%20-%20Bevarande%20och%20gallring%20av%20handlingar%20inom%20verksamhetsomr%C3%A5de%201%20%E2%80%93%20Styra%2C%20planera%20och%20f%C3%B6lja%20upp%20i%20V%C3%A4stra%20G%C3%B6talandsregionen&fileSize=166715",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Bilaga 1. Bevarande och gallring av handlingar om styrande verksamheter",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4744042.PDF?fileName=Bilaga%201.%20Bevarande%20och%20gallring%20av%20handlingar%20om%20styrande%20verksamheter&fileSize=385077",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Följebrev",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4744043.PDF?fileName=F%C3%B6ljebrev&fileSize=67939",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375606",
+          "title": "Beslut från patientnämnd östra 2026-11-16 § 33 - Preliminärt bokslut 2026 för patientnämnderna",
+          "documents": [
+            {
+              "title": "Manadskommentar 2026-10 Regionstyrelsen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4745097.PDF?fileName=Manadskommentar%202026-10%20Regionstyrelsen&fileSize=125331",
+              "category": "Handling upprättad"
+            }
+          ]
+        },
+        {
+          "agendaId": "375607",
+          "title": "Beslut från patientnämnd södra 2026-11-25 § 29 - Överlämnande av allmänna handlingar från patientnämnd södra till patientnämnd Fyrbodal- Skaraborg-Sjuhärad och patientnämnd Göteborgsregionen",
+          "documents": [
+            {
+              "title": "Skrivelse angående förslag om avveckling av Studio Västsvensk Konservering (SVK)",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4752141.PDF?fileName=Skrivelse%20ang%C3%A5ende%20f%C3%B6rslag%20om%20avveckling%20av%20Studio%20V%C3%A4stsvensk%20Konservering%20(SVK)&fileSize=68639",
+              "category": "Handling in"
+            },
+            {
+              "title": "Skrivelse angående förslag om avveckling av SVK 20261122",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4752142.PDF?fileName=Skrivelse%20ang%C3%A5ende%20f%C3%B6rslag%20om%20avveckling%20av%20SVK%2020261122&fileSize=271529",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375608",
+          "title": "Beslut från patientnämnd södra 2026-11-25 § 30 - Patientnämndernas uppföljning av plan för intern kontroll per oktober 2026",
+          "documents": [
+            {
+              "title": "Verksamhetsplan och budget för Samordningsförbundet Södra Vänern 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753394.PDF?fileName=Verksamhetsplan%20och%20budget%20f%C3%B6r%20Samordningsf%C3%B6rbundet%20S%C3%B6dra%20V%C3%A4nern%202027&fileSize=598697",
+              "category": "Handling in"
+            },
+            {
+              "title": "Följebrev",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4753395.PDF?fileName=F%C3%B6ljebrev&fileSize=135369",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375609",
+          "title": "Beslut från patientnämnd södra 2026-11-25 § 33 - Preliminärt bokslut 2026 för patientnämnderna",
+          "documents": [
+            {
+              "title": "Regional samlad lägesbild Västra Götalands län, vecka 44",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4754231.PDF?fileName=Regional%20samlad%20l%C3%A4gesbild%20V%C3%A4stra%20G%C3%B6talands%20l%C3%A4n%2C%20vecka%2044&fileSize=772014",
+              "category": "Handling in"
+            }
+          ]
+        },
+        {
+          "agendaId": "375610",
+          "title": "Beslut från styrelsen för Göteborgs botaniska trädgård 2026-11-17 § 44 - Detaljbudget 2027 och utblick 2028- 2029 för Göteborgs botaniska trädgård",
+          "documents": []
+        },
+        {
+          "agendaId": "375611",
+          "title": "Beslut från arkivnämnden 2026-11-12 § 63 - Generellt bevarande- och gallringsbeslut för handlingar inom styrande verksamhet i Västra Götalandsregionen -\nRAR-2026-03011",
+          "documents": []
+        },
+        {
+          "agendaId": "375612",
+          "title": "Månadskommentar 2026-10 Regionstyrelsen",
+          "documents": []
+        }
+      ]
+    },
     "222299|2026-12-11": {
       "meetingId": "3192005",
       "items": [

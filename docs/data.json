@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:31:56.681Z",
+  "generatedAt": "2026-12-08T20:49:06.255Z",
   "siteName": "VGR Möten",
   "boards": [
     {
@@ -1538,15 +1538,20 @@
     },
     {
       "key": "212458|2026-12-15",
-      "meetingId": "",
+      "meetingId": "3289025",
       "boardId": "212458",
       "board": "regionstyrelsen",
       "date": "2026-12-15",
       "status": "Publisert",
-      "published": false,
-      "url": "https://opengov.360online.com/Meetings/vgregion/Boards/Details/212458",
-      "documents": [],
-      "agendaDocCount": 0
+      "published": true,
+      "url": "https://opengov.360online.com/Meetings/vgregion/Meetings/Details/3289025",
+      "documents": [
+        {
+          "title": "Kallelse regionstyrelsen 2026-12-15",
+          "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4769914.PDF?fileName=Kallelse%20regionstyrelsen%202026-12-15&fileSize=150284"
+        }
+      ],
+      "agendaDocCount": 245
     },
     {
       "key": "209231|2026-12-11",
