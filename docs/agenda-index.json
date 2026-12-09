@@ -1,5 +1,584 @@
 {
   "meetings": {
+    "222324|2026-12-16": {
+      "meetingId": "3256342",
+      "items": [
+        {
+          "agendaId": "375855",
+          "title": "155 - Information från presidiet för styrelsen för fastighet, stöd och service",
+          "documents": [
+            {
+              "title": "Information från presidiet för styrelsen för fastighet, stöd och service",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4768459.PDF?fileName=Information%20fr%C3%A5n%20presidiet%20f%C3%B6r%20styrelsen%20f%C3%B6r%20fastighet%2C%20st%C3%B6d%20och%20service&fileSize=79616",
+              "category": "Tjänsteutlåtande"
+            }
+          ]
+        },
+        {
+          "agendaId": "375854",
+          "title": "156 - Information från förvaltningsdirektören för fastighet, stöd och service",
+          "documents": [
+            {
+              "title": "Information från förvaltningsdirektören för fastighet, stöd och service",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4768454.PDF?fileName=Information%20fr%C3%A5n%20f%C3%B6rvaltningsdirekt%C3%B6ren%20f%C3%B6r%20fastighet%2C%20st%C3%B6d%20och%20service&fileSize=79587",
+              "category": "Tjänsteutlåtande"
+            }
+          ]
+        },
+        {
+          "agendaId": "375851",
+          "title": "157 - Månadskommentar november 2026, Styrelsen för fastighet, stöd och service",
+          "documents": [
+            {
+              "title": "Månadskommentar november 2026, Styrelsen för fastighet, stöd och service",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4768444.PDF?fileName=M%C3%A5nadskommentar%20november%202026%2C%20Styrelsen%20f%C3%B6r%20fastighet%2C%20st%C3%B6d%20och%20service&fileSize=92505",
+              "category": "Tjänsteutlåtande"
+            }
+          ]
+        },
+        {
+          "agendaId": "375102",
+          "title": "158 - Internkontrollplan 2027, Styrelsen för fastighet, stöd och service",
+          "documents": [
+            {
+              "title": "Internkontrollplan 2027, Styrelsen för fastighet, stöd och service",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4660660.PDF?fileName=Internkontrollplan%202027%2C%20Styrelsen%20f%C3%B6r%20fastighet%2C%20st%C3%B6d%20och%20service&fileSize=103507",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Plan för intern kontroll 2027 Styrelsen för Fastighet, stöd och service",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4754396.PDF?fileName=Plan%20f%C3%B6r%20intern%20kontroll%202027%20Styrelsen%20f%C3%B6r%20Fastighet%2C%20st%C3%B6d%20och%20service&fileSize=255608",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "374983",
+          "title": "159 - Skyddad: OSL 18 kap 8 § Säkerhets- eller bevakningsåtgärd",
+          "documents": [
+            {
+              "title": "Relokalisering nuklearmedicin, Skaraborgs sjukhus Skövde hus 25, projektnummer 22297",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4725745.PDF?fileName=Relokalisering%20nuklearmedicin%2C%20Skaraborgs%20sjukhus%20Sk%C3%B6vde%20hus%2025%2C%20projektnummer%2022297&fileSize=170357",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Förstudierapport - Relokalisering nuklearmedicin, Skaraborgs sjukhus Skövde",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4740793.PDF?fileName=F%C3%B6rstudierapport%20-%20Relokalisering%20nuklearmedicin%2C%20Skaraborgs%20sjukhus%20Sk%C3%B6vde&fileSize=623142",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375135",
+          "title": "160 - Relokalisering nuklearmedicin, Skaraborgs sjukhus Skövde hus 25, projektnummer 22297",
+          "documents": [
+            {
+              "title": "Ombyggnad sjukvårdsapotek, Skaraborgs sjukhus Skövde hus 2 plan 1, Projektnummer 22286",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4733165.PDF?fileName=Ombyggnad%20sjukv%C3%A5rdsapotek%2C%20Skaraborgs%20sjukhus%20Sk%C3%B6vde%20hus%202%20plan%201%2C%20Projektnummer%2022286&fileSize=170842",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Förstudierapport - Ombyggnad Sjukvårdsapotek, Skaraborgs sjukhus Skövde",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4740738.PDF?fileName=F%C3%B6rstudierapport%20-%20Ombyggnad%20Sjukv%C3%A5rdsapotek%2C%20Skaraborgs%20sjukhus%20Sk%C3%B6vde&fileSize=1049960",
+              "category": "Bilaga"
+            },
+            {
+              "title": "hållbarhet i förstudie",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4742562.PDF?fileName=h%C3%A5llbarhet%20i%20f%C3%B6rstudie&fileSize=626246",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "374982",
+          "title": "161 - Ombyggnad sjukvårdsapotek, Skaraborgs sjukhus Skövde hus 2 plan 1, Projektnummer 22286",
+          "documents": [
+            {
+              "title": "Sahlgrenska Universitetssjukhuset - linjäraccelerator 4 i Borås, projektnummer 22462",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4727095.PDF?fileName=Sahlgrenska%20Universitetssjukhuset%20-%20linj%C3%A4raccelerator%204%20i%20Bor%C3%A5s%2C%20projektnummer%2022462&fileSize=165582",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Förstudierapport Sahlgrenska Universitetssjukhuset - Linjäraccelerator 4 i Borås",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4739374.PDF?fileName=F%C3%B6rstudierapport%20Sahlgrenska%20Universitetssjukhuset%20-%20Linj%C3%A4raccelerator%204%20i%20Bor%C3%A5s&fileSize=2417683",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "374981",
+          "title": "162 - Sahlgrenska Universitetssjukhuset - linjäraccelerator 4 i Borås, projektnummer 22462",
+          "documents": [
+            {
+              "title": "Norra Älvsborgs Länssjukhus, borrhålslager, projektnummer 22493 - genomförandebeslut",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4711766.PDF?fileName=Norra%20%C3%84lvsborgs%20L%C3%A4nssjukhus%2C%20borrh%C3%A5lslager%2C%20projektnummer%2022493%20-%20genomf%C3%B6randebeslut&fileSize=158338",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Systemrapport Norra Älvsborgs Länssjukhus, borrhålslager, projektnummer 22493",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4735576.PDF?fileName=Systemrapport%20Norra%20%C3%84lvsborgs%20L%C3%A4nssjukhus%2C%20borrh%C3%A5lslager%2C%20projektnummer%2022493&fileSize=652044",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "374978",
+          "title": "163 - Norra Älvsborgs Länssjukhus, borrhålslager, projektnummer 22493 - genomförandebeslut",
+          "documents": [
+            {
+              "title": "Sahlgrenska Universitetssjukhuset Östra sjukhuset, Samlad kvinnosjukvård, projektnummer 11508",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4691787.PDF?fileName=Sahlgrenska%20Universitetssjukhuset%20%C3%96stra%20sjukhuset%2C%20Samlad%20kvinnosjukv%C3%A5rd%2C%20projektnummer%2011508&fileSize=231980",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Förstudierapport, Samlad kvinnosjukvård Sahlgrenska Universitetssjukhuset Östra sjukhuset, projektnummer 11508, 2026-11-09",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4727851.PDF?fileName=F%C3%B6rstudierapport%2C%20Samlad%20kvinnosjukv%C3%A5rd%20Sahlgrenska%20Universitetssjukhuset%20%C3%96stra%20sjukhuset%2C%20projektnummer%2011508%2C%202026-11-09&fileSize=4653091",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375139",
+          "title": "164 - Sahlgrenska Universitetssjukhuset Östra sjukhuset, Samlad kvinnosjukvård, projektnummer 11508",
+          "documents": [
+            {
+              "title": "Östra sjukhuset 4230 Infektionskliniken, Tak och fasadbyte karantänbyggnad, projektnummer 12257",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4723014.PDF?fileName=%C3%96stra%20sjukhuset%204230%20Infektionskliniken%2C%20Tak%20och%20fasadbyte%20karant%C3%A4nbyggnad%2C%20projektnummer%2012257&fileSize=186979",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Förstudierapport - Östra Sjukhuset 4230 Infektionskliniken, Tak och fasadbyte karantänbyggnad, projektnummer 12257",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4734157.PDF?fileName=F%C3%B6rstudierapport%20-%20%C3%96stra%20Sjukhuset%204230%20Infektionskliniken%2C%20Tak%20och%20fasadbyte%20karant%C3%A4nbyggnad%2C%20projektnummer%2012257&fileSize=640068",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375137",
+          "title": "165 - Östra sjukhuset 4230 Infektionskliniken, Tak och fasadbyte karantänbyggnad, projektnummer 12257",
+          "documents": [
+            {
+              "title": "Sahlgrenska Sjukhuset byggnad 5078, Ombyggnation till administrativa lokaler, projektnummer 12133",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4631299.PDF?fileName=Sahlgrenska%20Sjukhuset%20byggnad%205078%2C%20Ombyggnation%20till%20administrativa%20lokaler%2C%20projektnummer%2012133&fileSize=178556",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Förstudierapport SS 5078 Ombyggnation plan 4 för adminstration",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4712612.PDF?fileName=F%C3%B6rstudierapport%20SS%205078%20Ombyggnation%20plan%204%20f%C3%B6r%20adminstration&fileSize=651400",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375344",
+          "title": "166 - Sahlgrenska Sjukhuset byggnad 5078, Ombyggnation till administrativa lokaler, projektnummer 12133",
+          "documents": [
+            {
+              "title": "Remissyttrande från styrelsen för fastighet, stöd och service avseende Policy för informationsförvaltning 2026–2030 och riktlinje för Regiongemensam informationsstyrning 2026-2030",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4756346.PDF?fileName=Remissyttrande%20fr%C3%A5n%20styrelsen%20f%C3%B6r%20fastighet%2C%20st%C3%B6d%20och%20service%20avseende%20Policy%20f%C3%B6r%20informationsf%C3%B6rvaltning%202026%E2%80%932030%20och%20riktlinje%20f%C3%B6r%20Regiongemensam%20informationsstyrning%202026-2030&fileSize=104427",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Riktlinje Regiongemensam informationsstyrning 2026-2030",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4701256.PDF?fileName=Riktlinje%20Regiongemensam%20informationsstyrning%202026-2030&fileSize=291631",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Policy för informationsförvaltning 2026-2030",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4701257.PDF?fileName=Policy%20f%C3%B6r%20informationsf%C3%B6rvaltning%202026-2030&fileSize=232067",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375939",
+          "title": "167 - Remissyttrande från styrelsen för fastighet, stöd och service avseende Policy för informationsförvaltning 2026–2030 och riktlinje för Regiongemensam informationsstyrning 2026-2030",
+          "documents": [
+            {
+              "title": "Politiskt bokslut - en tillbakablick och utvärdering av mandatperioden",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4768469.PDF?fileName=Politiskt%20bokslut%20-%20en%20tillbakablick%20och%20utv%C3%A4rdering%20av%20mandatperioden&fileSize=80003",
+              "category": "Tjänsteutlåtande"
+            }
+          ]
+        },
+        {
+          "agendaId": "374977",
+          "title": "168 - Politiskt bokslut - en tillbakablick och utvärdering av mandatperioden",
+          "documents": [
+            {
+              "title": "Slutredovisning - Skaraborgs sjukhus Skövde hus 6 plan 3 reinvesteringsåtgärder vårdavdelning projektnummer 21954",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4644692.PDF?fileName=Slutredovisning%20-%20Skaraborgs%20sjukhus%20Sk%C3%B6vde%20hus%206%20plan%203%20reinvesterings%C3%A5tg%C3%A4rder%20v%C3%A5rdavdelning%20projektnummer%2021954&fileSize=102182",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Protokollsutdrag från styrelsen för fastighet, stöd och services sammanträde den 25 april 2024 - Skaraborgs sjukhus Skövde hus 6 plan 3 reinvesteringsåtgärder vårdavdelning projektnummer 21954",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/3729663.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20styrelsen%20f%C3%B6r%20fastighet%2C%20st%C3%B6d%20och%20services%20sammantr%C3%A4de%20den%2025%20april%202024%20-%20Skaraborgs%20sjukhus%20Sk%C3%B6vde%20hus%206%20plan%203%20reinvesterings%C3%A5tg%C3%A4rder%20v%C3%A5rdavdelning%20projektnummer%2021954&fileSize=100286",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "374976",
+          "title": "169 - Slutredovisning - Skaraborgs sjukhus Skövde hus 6 plan 3 reinvesteringsåtgärder vårdavdelning projektnummer 21954",
+          "documents": [
+            {
+              "title": "Slutredovisning - Norra Älvsborgs Länssjukhus, ombyggnad tak etapp 3, projektnummer 30635",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4642229.PDF?fileName=Slutredovisning%20-%20Norra%20%C3%84lvsborgs%20L%C3%A4nssjukhus%2C%20ombyggnad%20tak%20etapp%203%2C%20projektnummer%2030635&fileSize=107356",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Protokollsutdrag från regionstyrelsens sammanträde den 19 september 2023 - Ombyggnad av tak på Norra Älvsborgs Länssjukhus etapp-3 5",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4643169.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20regionstyrelsens%20sammantr%C3%A4de%20den%2019%20september%202023%20-%20Ombyggnad%20av%20tak%20p%C3%A5%20Norra%20%C3%84lvsborgs%20L%C3%A4nssjukhus%20etapp-3%205&fileSize=101274",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375982",
+          "title": "170 - Slutredovisning - Norra Älvsborgs Länssjukhus, ombyggnad tak etapp 3, projektnummer 30635",
+          "documents": [
+            {
+              "title": "Ordförandebeslut om deltagande vid förhandsvisning av Botaniska trädgårdens nya växthus, 2 eller 4 mars 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4768578.PDF?fileName=Ordf%C3%B6randebeslut%20om%20deltagande%20vid%20f%C3%B6rhandsvisning%20av%20Botaniska%20tr%C3%A4dg%C3%A5rdens%20nya%20v%C3%A4xthus%2C%202%20eller%204%20mars%202027&fileSize=233024",
+              "category": "Delegeringsbeslut"
+            }
+          ]
+        },
+        {
+          "agendaId": "375954",
+          "title": "Ordförandebeslut om deltagande vid förhandsvisning av Botaniska trädgårdens nya växthus, 2 eller 4 mars 2027",
+          "documents": [
+            {
+              "title": "Redovisning av beslut enligt förvaltningsdirektörens vidaredelegering - oktober 2026 Stödtjänster och regional samordning",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4751167.PDF?fileName=Redovisning%20av%20beslut%20enligt%20f%C3%B6rvaltningsdirekt%C3%B6rens%20vidaredelegering%20-%20oktober%202026%20St%C3%B6dtj%C3%A4nster%20och%20regional%20samordning&fileSize=665150",
+              "category": "Delegeringsbeslut"
+            }
+          ]
+        },
+        {
+          "agendaId": "375981",
+          "title": "Redovisning av beslut enligt förvaltningsdirektörens vidaredelegering - oktober 2026 Stödtjänster och regional samordning",
+          "documents": [
+            {
+              "title": "Redovisning av beslut enligt förvaltningsdirektörens vidaredelegering oktober 2026, Västfastigheter drift",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4748433.PDF?fileName=Redovisning%20av%20beslut%20enligt%20f%C3%B6rvaltningsdirekt%C3%B6rens%20vidaredelegering%20oktober%202026%2C%20V%C3%A4stfastigheter%20drift&fileSize=177257",
+              "category": "Handling upprättad"
+            }
+          ]
+        },
+        {
+          "agendaId": "375953",
+          "title": "Redovisning av beslut enligt förvaltningsdirektörens vidaredelegering oktober 2026, Västfastigheter drift",
+          "documents": [
+            {
+              "title": "Redovisning av tillsättningsbeslut för tillsvidareanställda för november 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4759372.PDF?fileName=Redovisning%20av%20tills%C3%A4ttningsbeslut%20f%C3%B6r%20tillsvidareanst%C3%A4llda%20f%C3%B6r%20november%202026&fileSize=402562",
+              "category": "Handling upprättad"
+            }
+          ]
+        },
+        {
+          "agendaId": "375960",
+          "title": "Redovisning av tillsättningsbeslut för tillsvidareanställda för november 2026",
+          "documents": [
+            {
+              "title": "Mölndals sjukhus byggnad 4417, Modernisering av sänghissar i hus K, Projekt 12211",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4743498.PDF?fileName=M%C3%B6lndals%20sjukhus%20byggnad%204417%2C%20Modernisering%20av%20s%C3%A4nghissar%20i%20hus%20K%2C%20Projekt%2012211&fileSize=102168",
+              "category": "Delegeringsbeslut"
+            }
+          ]
+        },
+        {
+          "agendaId": "375961",
+          "title": "Mölndals sjukhus byggnad 4417, Modernisering av sänghissar i hus K, Projekt 12211",
+          "documents": [
+            {
+              "title": "Mölndals sjukhus 4418 Hus M, Takbyte, Projektnummer 12223",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4764368.PDF?fileName=M%C3%B6lndals%20sjukhus%204418%20Hus%20M%2C%20Takbyte%2C%20Projektnummer%2012223&fileSize=110622",
+              "category": "Delegeringsbeslut"
+            }
+          ]
+        },
+        {
+          "agendaId": "375966",
+          "title": "Mölndals sjukhus 4418 Hus M Takbyte, Projekt 12223",
+          "documents": [
+            {
+              "title": "Uppförande av ny brandcellsgräns Mölndals sjukhus, byggnad 4414, projekt 12413",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4767978.PDF?fileName=Uppf%C3%B6rande%20av%20ny%20brandcellsgr%C3%A4ns%20M%C3%B6lndals%20sjukhus%2C%20byggnad%204414%2C%20projekt%2012413&fileSize=106851",
+              "category": "Delegeringsbeslut"
+            }
+          ]
+        },
+        {
+          "agendaId": "375962",
+          "title": "Uppförande av ny brandcellsgräns Mölndals sjukhus, byggnad 4414, projekt 12413",
+          "documents": []
+        },
+        {
+          "agendaId": "375964",
+          "title": "Norra Älvsborgs Länssjukhus, vattenförsörjning etapp 1, projektnummer 22558",
+          "documents": [
+            {
+              "title": "Byggnadsanpassningar B6 BUP Medicinsk mottagning, Uddevalla sjukhus, projektnummer 22594",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4726085.PDF?fileName=Byggnadsanpassningar%20B6%20BUP%20Medicinsk%20mottagning%2C%20Uddevalla%20sjukhus%2C%20projektnummer%2022594&fileSize=109256",
+              "category": "Delegeringsbeslut"
+            }
+          ]
+        },
+        {
+          "agendaId": "375965",
+          "title": "Uddevalla sjukhus B6 BUP Medicinsk mottagning Projektnummer 22594",
+          "documents": [
+            {
+              "title": "Uddevalla sjukhus, utbyte av belysning i block B, projektnummer 22595",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4721084.PDF?fileName=Uddevalla%20sjukhus%2C%20utbyte%20av%20belysning%20i%20block%20B%2C%20projektnummer%2022595&fileSize=104615",
+              "category": "Delegeringsbeslut"
+            }
+          ]
+        },
+        {
+          "agendaId": "375963",
+          "title": "Uddevalla sjukhus B6 Belysning Projektnummer 22595",
+          "documents": [
+            {
+              "title": "Brinkåsen, utbyte belysning avdelning 91, etapp 1, projektnummer 22587",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4668241.PDF?fileName=Brink%C3%A5sen%2C%20utbyte%20belysning%20avdelning%2091%2C%20etapp%201%2C%20projektnummer%2022587&fileSize=110478",
+              "category": "Delegeringsbeslut"
+            }
+          ]
+        },
+        {
+          "agendaId": "375958",
+          "title": "Brinkåsen Belysning avd 91 projektnummer 22587",
+          "documents": [
+            {
+              "title": "Naturbruk Uddetorp Mjölkrobot, projektnummer 40245, delprojekt till huvudprojekt 22005.",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4721339.PDF?fileName=Naturbruk%20Uddetorp%20Mj%C3%B6lkrobot%2C%20projektnummer%2040245%2C%20delprojekt%20till%20huvudprojekt%2022005.&fileSize=124768",
+              "category": "Delegeringsbeslut"
+            }
+          ]
+        },
+        {
+          "agendaId": "375968",
+          "title": "Naturbruk Uddetorp Mjölkrobot, projektnummer 40245, delprojekt till huvudprojekt 22005.",
+          "documents": [
+            {
+              "title": "Investering i teknisk säkerhetsanläggning TSA Folktandvården Krokslätt, Fredåsgatan 13 Mölndal, Nya dörrmiljöer med passagesystem samt överfallslarm, Projektnummer 45399",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4755716.PDF?fileName=Investering%20i%20teknisk%20s%C3%A4kerhetsanl%C3%A4ggning%20TSA%20Folktandv%C3%A5rden%20Kroksl%C3%A4tt%2C%20Fred%C3%A5sgatan%2013%20M%C3%B6lndal%2C%20Nya%20d%C3%B6rrmilj%C3%B6er%20med%20passagesystem%20samt%20%C3%B6verfallslarm%2C%20Projektnummer%2045399&fileSize=115883",
+              "category": "Delegeringsbeslut"
+            }
+          ]
+        },
+        {
+          "agendaId": "375967",
+          "title": "Skyddad: OSL 18 kap 8 § Säkerhets- eller bevakningsåtgärd",
+          "documents": [
+            {
+              "title": "Investering i teknisk säkerhetsanläggning TSA - Regionhälsan Barn och ungdomsmedicinsk mottagning i Borås, nytt kallelsesystem, projektnummer 45421",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4720252.PDF?fileName=Investering%20i%20teknisk%20s%C3%A4kerhetsanl%C3%A4ggning%20TSA%20-%20Regionh%C3%A4lsan%20Barn%20och%20ungdomsmedicinsk%20mottagning%20i%20Bor%C3%A5s%2C%20nytt%20kallelsesystem%2C%20projektnummer%2045421&fileSize=116373",
+              "category": "Delegeringsbeslut"
+            }
+          ]
+        },
+        {
+          "agendaId": "375959",
+          "title": "Investering i teknisk säkerhetsanläggning TSA Folktandvården  Krokslätt, Fredåsgatan 13 Mölndal. Nya dörrmiljöer med passagesystem samt överfallslarm. Projektnummer 45399.",
+          "documents": [
+            {
+              "title": "Slutredovisning Brinkåsen Kallelsesignalanläggning/patientlarm Projektnummer: 22117",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4003633.PDF?fileName=Slutredovisning%20Brink%C3%A5sen%20Kallelsesignalanl%C3%A4ggning%2Fpatientlarm%20Projektnummer%3A%2022117&fileSize=96322",
+              "category": "Delegeringsbeslut"
+            },
+            {
+              "title": "Brinkåsen Kallelsesignalanläggning/patientlarm Projektnummer: 22117",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/3779738.PDF?fileName=Brink%C3%A5sen%20Kallelsesignalanl%C3%A4ggning%2Fpatientlarm%20Projektnummer%3A%2022117&fileSize=136351",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375969",
+          "title": "Investering i teknisk säkerhetsanläggning TSA Barn och ungdomsmedicinsk mottagning, Borås. Nytt kallelsesystm. Projekt 45421.",
+          "documents": [
+            {
+              "title": "Samlad slutredovisning nov 2026 (april 2026)",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4747429.PDF?fileName=Samlad%20slutredovisning%20nov%202026%20(april%202026)&fileSize=113102",
+              "category": "Delegeringsbeslut"
+            },
+            {
+              "title": "Samlad slutredovisning nov 2026 (april 2026).",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4747427.PDF?fileName=Samlad%20slutredovisning%20nov%202026%20(april%202026).&fileSize=62661",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375970",
+          "title": "Slutredovisning Brinkåsen Kallelsesignalanläggning/patientlarm Projektnummer: 22117",
+          "documents": [
+            {
+              "title": "Återredovisning projekt samlad slutredovisning november 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4747468.PDF?fileName=%C3%85terredovisning%20projekt%20samlad%20slutredovisning%20november%202026&fileSize=103529",
+              "category": "Delegeringsbeslut"
+            },
+            {
+              "title": "Återredovisning projekt samlad slutredovisning dec 2026",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4747467.PDF?fileName=%C3%85terredovisning%20projekt%20samlad%20slutredovisning%20dec%202026&fileSize=63268",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375974",
+          "title": "Samlad slutredovisning nov 2026 (april 2026)",
+          "documents": [
+            {
+              "title": "Protokollsutdrag från ägarutskottets sammanträde den 17 november 2026 - Laddning av elfordon vid egna verksamheter med hjälp av externa leverantörer",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4751083.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20%C3%A4garutskottets%20sammantr%C3%A4de%20den%2017%20november%202026%20-%20Laddning%20av%20elfordon%20vid%20egna%20verksamheter%20med%20hj%C3%A4lp%20av%20externa%20leverant%C3%B6rer&fileSize=65954",
+              "category": "Handling in"
+            }
+          ]
+        },
+        {
+          "agendaId": "375975",
+          "title": "Återredovisning projekt samlad slutredovisning november 2026",
+          "documents": [
+            {
+              "title": "Protokollsutdrag från ägarutskottets sammanträde den 17 november 2026 - Information om möjliga ersättningslokaler för Campus Nya Varvet",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4751122.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20%C3%A4garutskottets%20sammantr%C3%A4de%20den%2017%20november%202026%20-%20Information%20om%20m%C3%B6jliga%20ers%C3%A4ttningslokaler%20f%C3%B6r%20Campus%20Nya%20Varvet&fileSize=78245",
+              "category": "Handling in"
+            }
+          ]
+        },
+        {
+          "agendaId": "375979",
+          "title": "Skyddad: OSL 18 kap 8 § Säkerhets- eller bevakningsåtgärd",
+          "documents": [
+            {
+              "title": "Protokollsutdrag från arvodesberedningens sammanträde den 20 november 2026 - Justeringar av arvodesbestämmelserna 2026-2030",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4767552.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20arvodesberedningens%20sammantr%C3%A4de%20den%2020%20november%202026%20-%20Justeringar%20av%20arvodesbest%C3%A4mmelserna%202026-2030&fileSize=85644",
+              "category": "Handling in"
+            }
+          ]
+        },
+        {
+          "agendaId": "375976",
+          "title": "Beslut från ägarutskottets sammanträde den 17 november 2026 - § 84 Laddning av elfordon vid egna verksamheter med hjälp av externa leverantörer",
+          "documents": [
+            {
+              "title": "Protokollsutdrag från arvodesberedningens sammanträde den 20 november 2026 - Uppräkning av grundarvode för regionråd per 1 januari 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4756274.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20arvodesberedningens%20sammantr%C3%A4de%20den%2020%20november%202026%20-%20Uppr%C3%A4kning%20av%20grundarvode%20f%C3%B6r%20regionr%C3%A5d%20per%201%20januari%202027&fileSize=76601",
+              "category": "Handling in"
+            }
+          ]
+        },
+        {
+          "agendaId": "375977",
+          "title": "Beslut från ägarutskottet den 17 november 2026 - § 86\nInformation om möjliga ersättningslokaler för Campus Nya Varvet",
+          "documents": [
+            {
+              "title": "Protokollsutdrag från regionfullmäktiges sammanträde den 24 november 2026 - Fastställande av budget 2027 och plan för 2028-2029 för Västra Götalandsregionen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4767121.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20regionfullm%C3%A4ktiges%20sammantr%C3%A4de%20den%2024%20november%202026%20-%20Fastst%C3%A4llande%20av%20budget%202027%20och%20plan%20f%C3%B6r%202028-2029%20f%C3%B6r%20V%C3%A4stra%20G%C3%B6talandsregionen&fileSize=104881",
+              "category": "Handling in"
+            },
+            {
+              "title": "Bilaga § 219 - Protokollsanteckning SD",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4767128.PDF?fileName=Bilaga%20%C2%A7%20219%20-%20Protokollsanteckning%20SD&fileSize=595722",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Budgetförslag 2027 - (S), (V), (C) och (MP)",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4767129.PDF?fileName=Budgetf%C3%B6rslag%202027%20-%20(S)%2C%20(V)%2C%20(C)%20och%20(MP)&fileSize=386315",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375978",
+          "title": "Beslut från arvodesberedningens sammanträde den 20 november 2026 - § 33 Justeringar av arvodesbestämmelserna 2026-2030",
+          "documents": [
+            {
+              "title": "Protokollsutdrag från regionfullmäktiges sammanträde den 24 november 2026 - Reglementen för nämnder och styrelser 2027-2030",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4768927.PDF?fileName=Protokollsutdrag%20fr%C3%A5n%20regionfullm%C3%A4ktiges%20sammantr%C3%A4de%20den%2024%20november%202026%20-%20Reglementen%20f%C3%B6r%20n%C3%A4mnder%20och%20styrelser%202027-2030&fileSize=82857",
+              "category": "Handling in"
+            },
+            {
+              "title": "Reglementen för nämnder och styrelser 2027-2030",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4768930.PDF?fileName=Reglementen%20f%C3%B6r%20n%C3%A4mnder%20och%20styrelser%202027-2030&fileSize=141709",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Reglementen för nämnder och styrelser 2027-2030 beslutad version",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4768931.PDF?fileName=Reglementen%20f%C3%B6r%20n%C3%A4mnder%20och%20styrelser%202027-2030%20beslutad%20version&fileSize=900857",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Arkivnämnden beslutad version",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4768934.PDF?fileName=Arkivn%C3%A4mnden%20beslutad%20version&fileSize=207474",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Revisorskollegiet beslutad version",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4768935.PDF?fileName=Revisorskollegiet%20beslutad%20version&fileSize=195827",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375971",
+          "title": "Beslut från arvodesberedningen den 20 november 2026 -  § 35 Uppräkning av grundarvode för regionråd per 1 januari 2027",
+          "documents": [
+            {
+              "title": "Tjänstekatalog och prislista IS-IT 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4759475.PDF?fileName=Tj%C3%A4nstekatalog%20och%20prislista%20IS-IT%202027&fileSize=125164",
+              "category": "Handling in"
+            },
+            {
+              "title": "Obligatoriska tjänster, förenklad prislista IS_IT 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4759478.PDF?fileName=Obligatoriska%20tj%C3%A4nster%2C%20f%C3%B6renklad%20prislista%20IS_IT%202027&fileSize=244163",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Volymtjänster prislista IS_IT 2027",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4759479.PDF?fileName=Volymtj%C3%A4nster%20prislista%20IS_IT%202027&fileSize=243878",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375973",
+          "title": "Beslut från regionfullmäktige 24 november 2026 - § 219 Fastställande av budget 2027 och plan för 2028-2029 för Västra Götalandsregionen",
+          "documents": [
+            {
+              "title": "Mötesanteckningar presidiedialog styrelsen för Göteborgs Botaniska trädgård och styrelsen för fastighet, stöd och service 2026-11-13",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4759168.PDF?fileName=M%C3%B6tesanteckningar%20presidiedialog%20styrelsen%20f%C3%B6r%20G%C3%B6teborgs%20Botaniska%20tr%C3%A4dg%C3%A5rd%20och%20styrelsen%20f%C3%B6r%20fastighet%2C%20st%C3%B6d%20och%20service%202026-11-13&fileSize=191421",
+              "category": "Handling in"
+            },
+            {
+              "title": "Bilaga 1 - Status projekt Nya växthus och besökscentrum",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4759169.PDF?fileName=Bilaga%201%20-%20Status%20projekt%20Nya%20v%C3%A4xthus%20och%20bes%C3%B6kscentrum&fileSize=868555",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Bilaga 2 - Inflyttning och idrifttagande etapp två växthus",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4759170.PDF?fileName=Bilaga%202%20-%20Inflyttning%20och%20idrifttagande%20etapp%20tv%C3%A5%20v%C3%A4xthus&fileSize=659409",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Bilaga 3 - Gemensam studieresa",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4759171.PDF?fileName=Bilaga%203%20-%20Gemensam%20studieresa&fileSize=775670",
+              "category": "Bilaga"
+            },
+            {
+              "title": "Bilaga 4 - Behov av Marinbotan för utveckling av Botaniska fröbank för vilda växter",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4759172.PDF?fileName=Bilaga%204%20-%20Behov%20av%20Marinbotan%20f%C3%B6r%20utveckling%20av%20Botaniska%20fr%C3%B6bank%20f%C3%B6r%20vilda%20v%C3%A4xter&fileSize=2433925",
+              "category": "Bilaga"
+            }
+          ]
+        }
+      ]
+    },
     "212458|2026-12-15": {
       "meetingId": "3289025",
       "items": [
