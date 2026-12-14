@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T05:06:08.687Z",
+  "generatedAt": "2026-12-14T22:45:55.784Z",
   "siteName": "VGR Möten",
   "boards": [
     {
@@ -180,6 +180,10 @@
     },
     {
       "id": "218808",
+      "name": "samverkansnämnden"
+    },
+    {
+      "id": "227673",
       "name": "samverkansnämnden"
     },
     {
@@ -1576,6 +1580,10 @@
         {
           "title": "Kallelse kulturnämnden 2026-12-11",
           "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4765238.PDF?fileName=Kallelse%20kulturn%C3%A4mnden%202026-12-11&fileSize=166788"
+        },
+        {
+          "title": "Protokoll  kulturnämnden 2026-12-11 omedelbar justering",
+          "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4776012.PDF?fileName=Protokoll%20%20kulturn%C3%A4mnden%202026-12-11%20omedelbar%20justering&fileSize=325640"
         }
       ],
       "agendaDocCount": 0
