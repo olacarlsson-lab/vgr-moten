@@ -196,8 +196,24 @@
           ]
         },
         {
-          "agendaId": "375939",
+          "agendaId": "376267",
           "title": "167 - Remissyttrande från styrelsen för fastighet, stöd och service avseende Policy för informationsförvaltning 2026–2030 och riktlinje för Regiongemensam informationsstyrning 2026-2030",
+          "documents": [
+            {
+              "title": "Förvärv av fastigheterna Bengtsfors Enet 1:57, Enet 1:308 och Dingelvik 1:62",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4721200.PDF?fileName=F%C3%B6rv%C3%A4rv%20av%20fastigheterna%20Bengtsfors%20Enet%201%3A57%2C%20Enet%201%3A308%20och%20Dingelvik%201%3A62&fileSize=108856",
+              "category": "Tjänsteutlåtande"
+            },
+            {
+              "title": "Förslag till köpeavtal avseende fastigheterna Bengtsfors Enet 1:57, Enet 1:308 och Dingelvik 1:62",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4782225.PDF?fileName=F%C3%B6rslag%20till%20k%C3%B6peavtal%20avseende%20fastigheterna%20Bengtsfors%20Enet%201%3A57%2C%20Enet%201%3A308%20och%20Dingelvik%201%3A62&fileSize=279856",
+              "category": "Bilaga"
+            }
+          ]
+        },
+        {
+          "agendaId": "375939",
+          "title": "168 - Förvärv av fastigheterna Bengtsfors Enet 1:57, Enet 1:308 och Dingelvik 1:62",
           "documents": [
             {
               "title": "Politiskt bokslut - en tillbakablick och utvärdering av mandatperioden",
@@ -208,7 +224,7 @@
         },
         {
           "agendaId": "374977",
-          "title": "168 - Politiskt bokslut - en tillbakablick och utvärdering av mandatperioden",
+          "title": "169 - Politiskt bokslut - en tillbakablick och utvärdering av mandatperioden",
           "documents": [
             {
               "title": "Slutredovisning - Skaraborgs sjukhus Skövde hus 6 plan 3 reinvesteringsåtgärder vårdavdelning projektnummer 21954",
@@ -224,7 +240,7 @@
         },
         {
           "agendaId": "374976",
-          "title": "169 - Slutredovisning - Skaraborgs sjukhus Skövde hus 6 plan 3 reinvesteringsåtgärder vårdavdelning projektnummer 21954",
+          "title": "170 - Slutredovisning - Skaraborgs sjukhus Skövde hus 6 plan 3 reinvesteringsåtgärder vårdavdelning projektnummer 21954",
           "documents": [
             {
               "title": "Slutredovisning - Norra Älvsborgs Länssjukhus, ombyggnad tak etapp 3, projektnummer 30635",
@@ -239,8 +255,13 @@
           ]
         },
         {
+          "agendaId": "376296",
+          "title": "171 - Slutredovisning - Norra Älvsborgs Länssjukhus, ombyggnad tak etapp 3, projektnummer 30635",
+          "documents": []
+        },
+        {
           "agendaId": "375982",
-          "title": "170 - Slutredovisning - Norra Älvsborgs Länssjukhus, ombyggnad tak etapp 3, projektnummer 30635",
+          "title": "172 - Tillkommande ärende: Utredning avseende ägande av modullösningar",
           "documents": [
             {
               "title": "Ordförandebeslut om deltagande vid förhandsvisning av Botaniska trädgårdens nya växthus, 2 eller 4 mars 2027",
@@ -1294,7 +1315,7 @@
             },
             {
               "title": "Identifiering av barn i behov av stöd för att utveckla sina färdigheter i svenska språket (Ds 2026:17)",
-              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4670509.PDF?fileName=Identifiering%20av%20barn%20i%20behov%20av%20st%C3%B6d%20f%C3%B6r%20att%20utveckla%20sina%20f%C3%A4rdigheter%20i%20svenska%20spr%C3%A5ket%20(Ds%202026%3A17)&fileSize=143286",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4670509.PDF?fileName=Identifiering%20av%20barn%20i%20behov%20av%20st%C3%B6d%20f%C3%B6r%20att%20utveckla%20sina%20f%C3%A4rdigheter%20i%20svenska%20spr%C3%A5ket%20(Ds%202026%3A17)&fileSize=6925034",
               "category": "Bilaga"
             }
           ]
@@ -1338,8 +1359,13 @@
           ]
         },
         {
-          "agendaId": "375520",
+          "agendaId": "376237",
           "title": "316 - Fyllnadsval av ledamot och ersättare till beredningen för\nmänskliga rättigheter",
+          "documents": []
+        },
+        {
+          "agendaId": "375520",
+          "title": "317 - Prövning av Västra Götalandsregionens kris- och krigsorganisation",
           "documents": [
             {
               "title": "Tillförordnad ansvarig tjänsteperson för regionstyrelsens \nberedning för mänskliga rättigheter under perioden 2026-10-26 till och med 2026-12-31",
@@ -2304,18 +2330,51 @@
           ]
         },
         {
-          "agendaId": "375610",
+          "agendaId": "376225",
           "title": "Beslut från styrelsen för Göteborgs botaniska trädgård 2026-11-17 § 44 - Detaljbudget 2027 och utblick 2028- 2029 för Göteborgs botaniska trädgård",
+          "documents": [
+            {
+              "title": "Manadskommentar 2026-11 Regionstyrelsen",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4775277.PDF?fileName=Manadskommentar%202026-11%20Regionstyrelsen&fileSize=103651",
+              "category": "Handling upprättad"
+            }
+          ]
+        },
+        {
+          "agendaId": "376226",
+          "title": "Beslut från arkivnämnden 2026-11-12 § 63 - Generellt bevarande- och gallringsbeslut för handlingar inom styrande verksamhet i Västra Götalandsregionen -\nRAR-2026-03011",
+          "documents": [
+            {
+              "title": "Protokoll  hållbarhetsutskottet 2026-12-02",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4760118.PDF?fileName=Protokoll%20%20h%C3%A5llbarhetsutskottet%202026-12-02&fileSize=1344892",
+              "category": "Protokoll"
+            }
+          ]
+        },
+        {
+          "agendaId": "376227",
+          "title": "Månadskommentar 2026-10 Regionstyrelsen",
+          "documents": [
+            {
+              "title": "Protokoll digitaliseringsutskottet 2026-12-04",
+              "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4765939.PDF?fileName=Protokoll%20digitaliseringsutskottet%202026-12-04&fileSize=434618",
+              "category": "Protokoll"
+            }
+          ]
+        },
+        {
+          "agendaId": "375610",
+          "title": "Skrivelse från Nordiska konservatorförbundet Sveriges (NKF-S) angående förslag om avveckling av Studio Västsvensk Konservering (SVK)",
           "documents": []
         },
         {
           "agendaId": "375611",
-          "title": "Beslut från arkivnämnden 2026-11-12 § 63 - Generellt bevarande- och gallringsbeslut för handlingar inom styrande verksamhet i Västra Götalandsregionen -\nRAR-2026-03011",
+          "title": "Verksamhetsplan och budget för Samordningsförbundet Södra Vänern 2027",
           "documents": []
         },
         {
           "agendaId": "375612",
-          "title": "Månadskommentar 2026-10 Regionstyrelsen",
+          "title": "Regional samlad lägesbild Västra Götalands län, vecka 44",
           "documents": []
         }
       ]
