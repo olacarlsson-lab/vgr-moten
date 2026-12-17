@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:45:56.349Z",
+  "generatedAt": "2026-12-17T22:38:52.349Z",
   "siteName": "VGR Möten",
   "boards": [
     {
@@ -1546,9 +1546,13 @@
         {
           "title": "Kallelse styrelsen för fastighet, stöd och service 2026-12-16",
           "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4771923.PDF?fileName=Kallelse%20styrelsen%20f%C3%B6r%20fastighet%2C%20st%C3%B6d%20och%20service%202026-12-16&fileSize=139279"
+        },
+        {
+          "title": "Protokoll 1 av 2 styrelsen för fastighet, stöd och service 2026-12-16",
+          "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4783455.PDF?fileName=Protokoll%201%20av%202%20styrelsen%20f%C3%B6r%20fastighet%2C%20st%C3%B6d%20och%20service%202026-12-16&fileSize=969883"
         }
       ],
-      "agendaDocCount": 70
+      "agendaDocCount": 87
     },
     {
       "key": "212458|2026-12-15",
@@ -1584,6 +1588,10 @@
         {
           "title": "Protokoll  kulturnämnden 2026-12-11 omedelbar justering",
           "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4776012.PDF?fileName=Protokoll%20%20kulturn%C3%A4mnden%202026-12-11%20omedelbar%20justering&fileSize=325640"
+        },
+        {
+          "title": "Protokoll  kulturnämnden 2026-12-11",
+          "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4782772.PDF?fileName=Protokoll%20%20kulturn%C3%A4mnden%202026-12-11&fileSize=1763924"
         }
       ],
       "agendaDocCount": 0
@@ -1656,6 +1664,10 @@
         {
           "title": "Kallelse beredningen för hållbar utveckling 2026-12-04",
           "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4744780.PDF?fileName=Kallelse%20beredningen%20f%C3%B6r%20h%C3%A5llbar%20utveckling%202026-12-04&fileSize=162466"
+        },
+        {
+          "title": "Protokoll  beredningen för hållbar utveckling 2026-12-04",
+          "url": "https://opengov.360online.com/Meetings/vgregion/File/Details/4756199.PDF?fileName=Protokoll%20%20beredningen%20f%C3%B6r%20h%C3%A5llbar%20utveckling%202026-12-04&fileSize=472288"
         }
       ],
       "agendaDocCount": 0
