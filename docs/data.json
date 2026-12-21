@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T07:20:45.993Z",
+  "generatedAt": "2026-12-21T17:09:43.652Z",
   "siteName": "VGR Möten",
   "boards": [
     {
@@ -1505,11 +1505,11 @@
       "agendaDocCount": 0
     },
     {
-      "key": "212458|2027-01-12",
+      "key": "212458|2027-01-13",
       "meetingId": "",
       "boardId": "212458",
       "board": "regionstyrelsen",
-      "date": "2027-01-12",
+      "date": "2027-01-13",
       "status": "Publisert",
       "published": false,
       "url": "https://opengov.360online.com/Meetings/vgregion/Boards/Details/212458",
